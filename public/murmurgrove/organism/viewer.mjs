@@ -19,7 +19,7 @@ import {LIVED_KINDS,makeLivedDraft,validateSealedLivedEvidence,verifyLivedIndex,
 import {LIFE_RULE_VERSION,deriveLifeMorphology,lifeRecordMap,applyLifeOffset,eventReconstructionTimes} from './life-morphology.mjs';
 import {verifyLifeStateIndex,verifyLifeCapture} from './life-checkpoints.mjs';
 import {verifyWithdrawalIndex,withdrawalSet,filterWithdrawnEvidence,lifeCaptureIncludesWithdrawal} from './withdrawals.mjs';
-import {readCurrentResearch,placeCurrentResearch,currentProjection,drawCurrentResearch,edgeKey,organicPosition,paintCachedHalo} from './research-current-overlay.mjs?legibility=2-mobile-performance';
+import {readCurrentResearch,placeCurrentResearch,currentProjection,drawCurrentResearch,edgeKey,organicPosition,paintCachedHalo} from './research-current-overlay.mjs?legibility=3-perf-20261130';
 const $=id=>document.getElementById(id);
 const canvas=$('stage'),ctx=canvas.getContext('2d',{alpha:false}),roles={
  concept:['Direction field',EMERALD.roles.concept],exhibition:['Observation chamber',EMERALD.roles.exhibition],
@@ -202,7 +202,8 @@ function saveMemory(){if(relationJourney)return;try{
  }catch{}}
 function preprocess(){
  records=nav.records.filter(r=>!r.quarantined);
- nodes=snapshot.nodes.map(n=>({...n,record:records.find(r=>r.id===n.id)}));nodeMap=new Map(nodes.map(n=>[n.id,n]));nodeIndex=new Map(nodes.map((n,i)=>[n.id,i]));
+ const recordById=new Map(records.map(r=>[r.id,r]));
+ nodes=snapshot.nodes.map(n=>({...n,record:recordById.get(n.id)}));nodeMap=new Map(nodes.map(n=>[n.id,n]));nodeIndex=new Map(nodes.map((n,i)=>[n.id,i]));
  links=nav.metadataLinks.filter(l=>nodeMap.has(l.from)&&nodeMap.has(l.to)&&!l.activated);
  observationLedger=datedExhibitionLedger(records);observationGroups=observationMonthGroups(observationLedger);
  components=componentGroups(nodes,links);mainIds=new Set(components[0]);isolated=new Set(components.filter(g=>g.length===1).flat());
@@ -286,9 +287,18 @@ function drawCurrentLayer(now,basePositions){
   return;
  }
  const reduced=reducedMotionMedia.matches;
- currentPoints=currentProjection(currentLayer,coords,now-currentStart,reduced,{animate:currentAnimate,time:Date.now()/1000,mode,motion:(rest,moving,id)=>readingMotion(id,rest,visibleOverviewMotion(rest,calmMagnifiedMotion(rest,moving,zoom),zoom,mode))});
+ const wallTime=Date.now()/1000;
+ currentPoints=currentProjection(currentLayer,coords,now-currentStart,reduced,{animate:currentAnimate,time:wallTime,mode,motion:(rest,moving,id)=>readingMotion(id,rest,visibleOverviewMotion(rest,calmMagnifiedMotion(rest,moving,zoom),zoom,mode))});
  drawCurrentResearch(currentContext,currentLayer,currentPoints,id=>basePositions[nodeIndex.get(id)],
-  {mode,zoom,clock:now-currentStart,time:reduced?0:Date.now()/1000,reduced,selected,nodeOptics,edgeOptics,cacheHalos:MOBILE_HOME,field:id=>{const i=nodeIndex.get(id);const t=i===undefined?currentLayer.additions.get(id)?.field?.tangent:neighborData[i]?.tangent;const p=project(t||[0,0,0]);return [p[0],-p[1]];}});
+  {mode,zoom,clock:now-currentStart,time:reduced?0:wallTime,reduced,selected,nodeOptics,edgeOptics,cacheHalos:MOBILE_HOME,field:currentFieldProjection});
+}
+// Cache directional fields across frames with an unchanged camera orientation.
+let fieldCacheAngle=NaN,fieldCacheElevation=NaN,fieldCacheLayer=null,fieldCache=new Map();
+function currentFieldProjection(id){
+ if(fieldCacheAngle!==angle||fieldCacheElevation!==elevation||fieldCacheLayer!==currentLayer){fieldCacheAngle=angle;fieldCacheElevation=elevation;fieldCacheLayer=currentLayer;fieldCache.clear();}
+ let value=fieldCache.get(id);if(value)return value;
+ const i=nodeIndex.get(id),t=i===undefined?currentLayer.additions.get(id)?.field?.tangent:neighborData[i]?.tangent;
+ const p=project(t||[0,0,0]);value=[p[0],-p[1]];fieldCache.set(id,value);return value;
 }
 function currentRest(id){
  return sourceView||lifePreviewEvent?null:currentLayer?.additions.get(id)?.rest;
@@ -302,7 +312,7 @@ function daySpan(date){if(!date||!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(date))retu
 let glowDay=null,glowById=new Map();
 function exhibitionGlow(n){
  if(n.kind!=='exhibition')return 0;
- const today=new Date().toISOString().slice(0,10);
+ const today=Math.floor(Date.now()/86400000);
  if(today!==glowDay){glowDay=today;glowById=new Map();
   for(const item of nodes){if(item.kind!=='exhibition')continue;
    const days=daySpan(item.record?.occurredOn);
@@ -319,9 +329,9 @@ function project(p){if(projectionAngle!==angle||projectionElevation!==elevation)
 let frameGeometry=null;
 function reframe(){if(frameGeometry&&frameGeometry.positions===viewPositions&&frameGeometry.angle===angle&&frameGeometry.elevation===elevation&&frameGeometry.width===W&&frameGeometry.height===H)return;
  frameGeometry={positions:viewPositions,angle,elevation,width:W,height:H};
- const projected=viewPositions.map(project);
- const xs=projected.map(p=>p[0]),ys=projected.map(p=>p[1]);
- const xmin=Math.min(...xs),xmax=Math.max(...xs),ymin=Math.min(...ys),ymax=Math.max(...ys);
+ let xmin=Infinity,xmax=-Infinity,ymin=Infinity,ymax=-Infinity,zmin=Infinity,zmax=-Infinity;
+ for(const position of viewPositions){const [x,y,z]=project(position);xmin=Math.min(xmin,x);xmax=Math.max(xmax,x);ymin=Math.min(ymin,y);ymax=Math.max(ymax,y);zmin=Math.min(zmin,z);zmax=Math.max(zmax,z);}
+ frameGeometry.zmin=zmin;frameGeometry.zmax=zmax;
  center=[(xmin+xmax)/2,(ymin+ymax)/2];baseScale=Math.min((W*.89)/Math.max(.3,xmax-xmin),(H*.58)/Math.max(.3,ymax-ymin));
 }
 function coords(p){const a=project(p),scale=baseScale*zoom/ZOOM_BASE;
@@ -332,6 +342,22 @@ function coords(p){const a=project(p),scale=baseScale*zoom/ZOOM_BASE;
  * out of the viewport. Selection of a small/isolated component remains possible.
  * The check uses stable rest positions, not animated pixels or invented links.
  */
+// Pan limits depend on stable rest geometry, never on the requested pan.
+// Store only the extrema, and invalidate on every camera/geometry/source change.
+let panBoundsCache=null;
+function currentPanBounds(){
+ const layer=!sourceView&&!lifePreviewEvent?currentLayer:null;
+ const ids=sourceView?.structure?.projectedIds||null;
+ const previous=panBoundsCache;
+ if(previous&&previous.geometry===frameGeometry&&previous.angle===angle&&previous.elevation===elevation&&previous.zoom===zoom&&previous.width===W&&previous.height===H&&previous.layer===layer&&previous.ids===ids)return previous.bounds;
+ const scale=baseScale*zoom/ZOOM_BASE;
+ let xmin=Infinity,xmax=-Infinity,ymin=Infinity,ymax=-Infinity,count=0;
+ const add=p=>{const a=project(p),x=W*.5+(a[0]-center[0])*scale,y=H*.48-(a[1]-center[1])*scale; xmin=Math.min(xmin,x);xmax=Math.max(xmax,x);ymin=Math.min(ymin,y);ymax=Math.max(ymax,y);count++;};
+ for(let i=0;i<viewPositions.length;i++)if(!ids||ids.has(nodes[i].id))add(viewPositions[i]);
+ if(layer)for(const {rest} of layer.additions.values())add(rest);
+ const bounds=count?{minX:Math.min(0,W*.5-xmax)-W*.12,maxX:Math.max(0,W*.5-xmin)+W*.12,minY:Math.min(0,H*.48-ymax)-H*.12,maxY:Math.max(0,H*.48-ymin)+H*.12}:null;
+ panBoundsCache={geometry:frameGeometry,angle,elevation,width:W,height:H,zoom,layer,ids,bounds};return bounds;
+}
 function boundPanToOrganism(requested,previous=lastSafePan){
  if(!ready||W<30||H<30||!viewPositions.length )return requested;
  // Explicit navigation may visit a genuine peripheral node even when the
@@ -339,11 +365,11 @@ function boundPanToOrganism(requested,previous=lastSafePan){
  if(relationFocusId===selected&&followSelected&&canLocateRelation(selected)&&!activeGesture&&!touchPair)return requested;
  // At close range both desktop and mobile must be able to cross sparse interior space.
  if(MOBILE_HOME||zoom>1){
-  const scale=baseScale*zoom/ZOOM_BASE;
-  const screen=p=>{const a=project(p);return [W*.5+(a[0]-center[0])*scale,H*.48-(a[1]-center[1])*scale];};
-  const points=viewPositions.filter((p,i)=>!sourceView||sourceView.structure.projectedIds.has(nodes[i].id)).map(screen);
-  if(!sourceView&&!lifePreviewEvent&&currentLayer)for(const {rest} of currentLayer.additions.values())points.push(screen(rest));
-  return mobilePanBounds(requested,points,W,H);
+  // reframe() also invalidates the bounds when orientation/viewport changes.
+  // Some event paths deliberately use the previous framing until the next frame;
+  // key on the actual orientation as well, without changing that behavior.
+  const bounds=currentPanBounds();
+  return bounds?[cl(requested[0],bounds.minX,bounds.maxX),cl(requested[1],bounds.minY,bounds.maxY)]:[...requested];
  }
  const selectedComponent=selected&&componentById.has(selected)?componentById.get(selected):null;
  const focusIds=sourceView?.structure?.projectedIds ||
@@ -443,8 +469,7 @@ function updateReadingLens(dt){
  readingBlend+=((next?1:0)-readingBlend)*gain;
  if(!next&&readingBlend<.005){readingBlend=0;readingId=null;readingNeighbors.clear();}
  detailBlend=enabled?cl((zoom-1.1)/3.4,0,1):0;
- let lo=Infinity,hi=-Infinity;
- for(const p of viewPositions){const z=project(p)[2];lo=Math.min(lo,z);hi=Math.max(hi,z);}
+ const lo=frameGeometry.zmin,hi=frameGeometry.zmax;
  depthSpan=Math.max(.3,hi-lo);
  const rest=readingId?(currentRest(readingId)||viewPositions[nodeIndex.get(readingId)]):null;
  const target=rest?project(rest)[2]:(lo+hi)*.5;
@@ -494,7 +519,12 @@ function drawBackground(time,pos){
 }
 function mergedMotHidden(id){return id==='institution:mot'&&!sourceView&&!lifePreviewEvent&&!activeHistoryContext&&Boolean(currentResearch?.records.has('institution:museum-of-contemporary-art-tokyo-mot')&&!currentResearch.records.has(id));}
 function mergedGwangjuHidden(id){return id==='institution:gwangju-biennale'&&!sourceView&&!lifePreviewEvent&&!activeHistoryContext&&Boolean(currentResearch?.records.has('institution:gwangju-biennale-foundation')&&!currentResearch.records.has(id));}
-function currentBaselineVisible(link){return Boolean(sourceView||lifePreviewEvent||activeHistoryContext||!currentResearch||currentResearch.pairKeys.has(edgeKey(link.from,link.to)));}
+let visibleResearch=null,visibleBaselineLinks=new Set();
+function currentBaselineVisible(link){
+ if(sourceView||lifePreviewEvent||activeHistoryContext||!currentResearch)return true;
+ if(visibleResearch!==currentResearch){visibleResearch=currentResearch;visibleBaselineLinks=new Set(links.filter(e=>currentResearch.pairKeys.has(edgeKey(e.from,e.to))));}
+ return visibleBaselineLinks.has(link);
+}
 function drawLinks(pos,time){
  const breathClock=breathingTime(time,mode);
  time=breathClock; // slow organic shape breathing, never fast local twitch

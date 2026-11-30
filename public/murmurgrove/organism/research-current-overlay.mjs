@@ -107,6 +107,12 @@ export function placeCurrentResearch({records, relations}, anchors, baselineLink
   const additions = new Map();
   const remaining = [...records.keys()].filter(id => !anchors.has(id)).sort();
   const center = average([...anchors.values()]);
+  const base = [...anchors.values()];
+  const min=[0,1,2].map(k=>Math.min(...base.map(p=>p[k])));
+  const max=[0,1,2].map(k=>Math.max(...base.map(p=>p[k])));
+  const span=Math.hypot(...max.map((v,k)=>v-min[k]));
+  const unit=key=>(hashId(key)+.5)/4294967296;
+  const frac=x=>x-Math.floor(x);
   let wave = 0;
   while (anchors.size && remaining.length) {
     const eligible = remaining.filter(id => [...neighbors.get(id)].some(other => positioned.has(other)));
@@ -121,22 +127,16 @@ export function placeCurrentResearch({records, relations}, anchors, baselineLink
     for (const {linked, ids} of siblings.values()) {
       const origin = average(linked.map(id => positioned.get(id)));
       // Distribute into the existing body's volume, biased toward actual links.
-      const base = [...anchors.values()];
-      const min=[0,1,2].map(k=>Math.min(...base.map(p=>p[k])));
-      const max=[0,1,2].map(k=>Math.max(...base.map(p=>p[k])));
-      const span=Math.hypot(...max.map((v,k)=>v-min[k]));
       const occupied=[...positioned.values(),...[...additions.values()].map(a=>a.rest)];
-      const unit=key=>(hashId(key)+.5)/4294967296;
-      const frac=x=>x-Math.floor(x);
       for(const id of ids){
-        const seed=unit(id+'|volume');let rest,best=-Infinity;
+        const seed=unit(id+'|volume'),mixSeed=unit(id+'|mix'),axisSeeds=[0,1,2].map(k=>unit(id+'|axis'+k));let rest,best=-Infinity;
         for(let j=0;j<64;j++){
           const anchor=base[Math.floor(frac(seed+j*.61803398875)*base.length)];
-          const mix=.22+.65*frac(unit(id+'|mix')+j*.754877666);
-          const candidate=origin.map((v,k)=>v*(1-mix)+anchor[k]*mix+(frac(unit(id+'|axis'+k)+j*(.569840291+k*.117))*2-1)*span*.055);
+          const mix=.22+.65*frac(mixSeed+j*.754877666);
+          const candidate=origin.map((v,k)=>v*(1-mix)+anchor[k]*mix+(frac(axisSeeds[k]+j*(.569840291+k*.117))*2-1)*span*.055);
           let nearest=span;
-          for(const p of occupied)nearest=Math.min(nearest,Math.hypot(...p.map((v,k)=>v-candidate[k])));
-          const distance=Math.hypot(...candidate.map((v,k)=>v-origin[k]));
+          for(const p of occupied)nearest=Math.min(nearest,Math.hypot(p[0]-candidate[0],p[1]-candidate[1],p[2]-candidate[2]));
+          const distance=Math.hypot(candidate[0]-origin[0],candidate[1]-origin[1],candidate[2]-origin[2]);
           const score=Math.min(nearest,span*.085)-distance*.052+span*.008*unit(id+'|candidate'+j);
           if(score>best){best=score;rest=candidate;}
         }
@@ -199,6 +199,7 @@ export function drawCurrentResearch(ctx, layer, points, baselinePoint, { mode, z
   const w=ctx.canvas.width/Math.max(.01,transform.a),h=ctx.canvas.height/Math.max(.01,transform.d);
   const off=(x,y,r)=>x+r<0||y+r<0||x-r>w||y-r>h;
   ctx.clearRect(0, 0, w, h);
+  const strandTime=breathingTime(time,mode),particleScale=Math.pow(zoom/.65,.12),radius=Math.min(5,Math.pow(zoom/.65,.23)*(mode==='Growth'?1.45:1.17));
   let index=0;
   for (const {from, to} of layer.edges) {
     const flowIndex=index++;
@@ -207,7 +208,7 @@ export function drawCurrentResearch(ctx, layer, points, baselinePoint, { mode, z
     const opacity = Math.min(a.growth, b.growth) * (a.point&&b.point?edgeOptics(from,to,a.point,b.point):1);
     if (!a.point || !b.point || !opacity) continue;
     const p = a.point, q = b.point;
-    const [c1,c2]=mangroveControls(p,q,field(from),field(to),1,mode,breathingTime(time,mode));
+    const [c1,c2]=mangroveControls(p,q,field(from),field(to),1,mode,strandTime);
     // A Bezier curve stays within its control-point convex hull.
     if(Math.max(p[0],q[0],c1[0],c2[0]) < -2 || Math.min(p[0],q[0],c1[0],c2[0]) > w+2 || Math.max(p[1],q[1],c1[1],c2[1]) < -2 || Math.min(p[1],q[1],c1[1],c2[1]) > h+2)continue;
     ctx.beginPath();
@@ -219,14 +220,13 @@ export function drawCurrentResearch(ctx, layer, points, baselinePoint, { mode, z
     if(!reduced)for(const sample of flowSamplesForRelation(flowIndex,time,mode)){
       const glint=cubicBezierAt(p,c1,c2,q,sample.t);
       if(off(glint[0],glint[1],2))continue;
-      ctx.beginPath();ctx.arc(glint[0],glint[1],sample.radius*Math.pow(zoom/.65,.12),0,Math.PI*2);
+      ctx.beginPath();ctx.arc(glint[0],glint[1],sample.radius*particleScale,0,Math.PI*2);
       ctx.fillStyle='rgba('+EMERALD.traces.particle+','+opacity*sample.alpha+')';ctx.fill();
     }
   }
   for (const [id, {point, growth}] of points) {
     if (!growth) continue;
     const kind = id.split(':')[0];
-    const radius = Math.min(5, Math.pow(zoom / .65, .23) * (mode === 'Growth' ? 1.45 : 1.17));
     if(off(point[0],point[1],radius+7))continue;
     ctx.beginPath();
     ctx.arc(point[0], point[1], radius, 0, Math.PI * 2);
