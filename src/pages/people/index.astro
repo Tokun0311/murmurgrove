@@ -1,7 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import {currentGraph} from '../../lib/current-research.mjs';
-import {buildPeopleTraces,encounterMeta,encounterPools,chooseEncounters} from '../../lib/people-encounters.mjs';
+import {buildPeopleTraces} from '../../lib/people-encounters.mjs';
+import {traceCount,traceDots} from '../../lib/people-drift.mjs';
 import {getCollection} from 'astro:content';
 import {recordNames} from '../../lib/record-names.mjs';
 import {aliasesForPath} from '../../lib/archive-navigation.mjs';
@@ -13,27 +14,23 @@ const indexed = (await getCollection('people')).map(item=>{
 }).sort((a,b)=>comparePeople(a.names.primary,b.names.primary)||a.item.id.localeCompare(b.item.id,'en'));
 const items=indexed.map(x=>x.item);
 const usedLatin = new Set(indexed.map(x=>x.letter));
-// MURMURGROVE_ENCOUNTERS_V1
+// MURMURGROVE_PEOPLE_DRIFT_V2
 const traces=buildPeopleTraces(currentGraph);
-const meta=indexed.map(({item})=>encounterMeta(item.id,traces.get(item.id)));
-const slots=chooseEncounters(encounterPools(meta));
-const peopleById=new Map(indexed.map(x=>[x.item.id,x]));
-const slotLabels=['First encounter','Reencounter','Rediscovery'];
 ---
 <Base title="People & Collectives | murmurgrove" description="Browse the artists, curators and collectives connected to exhibition records in the murmurgrove research archive.">
   <section class="archive people-index">
     <h1 class="sr-only">People &amp; Collectives</h1>
-    {slots.length>0 && <section class="people-encounters" aria-label="Discover people">
-      <div class="encounter-heading"><h2>Encounters</h2><button type="button" id="other-encounters" class="encounter-next">Other encounters <span aria-hidden="true">↗</span></button></div>
-      <div id="encounter-entries" class="encounter-entries" aria-live="polite">
-        {slots.map(({slot,id,first,last})=>{const p=peopleById.get(id)!;return <div class="encounter-entry"><span class="encounter-kind">{slotLabels[slot]}</span><a href={`/people/${id}/`}><span class="person-latin">{p.names.primary}</span>{p.names.native&&<span class="person-native">{p.names.native}</span>}</a>{p.item.data.researchContext&&<span class="people-context">{p.item.data.researchContext}</span>}<span class="encounter-date">{slot===0?first:slot===1?last:last||'From the archive'}</span></div>;})}
-      </div>
-      <p class="encounter-note">Through recorded works, exhibitions and writing. Dates refer to archive records, not personal meetings.</p>
-    </section>}
     <div class="people-search-area">
       <label class="sr-only" for="people-search">Search people and collectives</label>
       <input id="people-search" type="search" placeholder="Find a person or collective" autocomplete="off" />
-      <nav class="people-index-nav" aria-label="Browse people alphabetically">
+      <div class="people-modes" id="people-modes" hidden>
+        <div class="people-mode-options" role="group" aria-label="People ordering">
+          <button type="button" data-people-mode="az" aria-pressed="true">A–Z</button>
+          <button type="button" data-people-mode="drift" aria-pressed="false">Drift</button>
+        </div>
+        <button type="button" id="people-drift-again" hidden>Drift again <span aria-hidden="true">↻</span></button>
+      </div>
+      <nav id="people-alphabet" class="people-index-nav" aria-label="Browse people alphabetically">
         <div class="filter-languages people-index-buttons" aria-label="Latin alphabet filters">
           <button type="button" data-people-filter="all" aria-pressed="true">All</button>
           {latin.map(letter=><button type="button" data-people-filter={letter} aria-pressed="false" disabled={!usedLatin.has(letter)}>{letter}</button>)}
@@ -43,28 +40,27 @@ const slotLabels=['First encounter','Reencounter','Rediscovery'];
       <p id="people-result-count" class="people-result-count" role="status" aria-live="polite">{items.length} people &amp; collectives</p>
     </div>
     <ol class="archive-list" id="people-list">
-      {indexed.map(({item,letter,names})=><li class="archive-entry" data-people-name={[...names.terms,...aliasesForPath('/people/'+item.id+'/')].join(' ').toLocaleLowerCase()} data-letter={letter} data-person-id={item.id} data-trace={JSON.stringify(encounterMeta(item.id,traces.get(item.id)))} data-context={item.data.researchContext||''}>
+      {indexed.map(({item,letter,names})=>{const n=traceCount(traces.get(item.id));return <li class="archive-entry" data-people-name={[...names.terms,...aliasesForPath('/people/'+item.id+'/')].join(' ').toLocaleLowerCase()} data-letter={letter} data-person-id={item.id}>
         <a href={`/people/${item.id}/`}><span class="person-latin">{names.primary}</span>{names.native && <span class="person-native">{names.native}</span>}</a>{item.data.researchContext && <span class="people-context">{item.data.researchContext}</span>}
-      </li>)}
+        {n>0&&<button type="button" class="people-trace" aria-label={`${n} research ${n===1?'record':'records'}`} aria-expanded="false" title={`${n} research ${n===1?'record':'records'}`}><span class="trace-dots" aria-hidden="true">{Array.from({length:traceDots(n)},()=><span class="trace-dot"/>)}</span><span class="trace-total" aria-hidden="true">{n} {n===1?'record':'records'}</span></button>}
+      </li>})}
     </ol>
     <p id="people-empty" class="people-result-count" hidden>No matching people found.</p>
   </section>
 </Base>
 <style>
-  .people-encounters{margin:0 0 2rem;padding:0 0 1.4rem;border-bottom:1px solid var(--rule)}
-  .encounter-heading{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin-bottom:1rem}
-  .encounter-heading h2{font-size:14px;font-weight:400;margin:0;color:var(--quiet)}
-  .encounter-next{border:0;background:transparent;color:var(--ink);font:inherit;font-size:12px;cursor:pointer;padding:.4rem 0}
-  .encounter-next:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-  .encounter-entries{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px)}
-  .encounter-entry{min-width:0;display:flex;flex-direction:column;gap:.3rem;overflow-wrap:anywhere}
-  .encounter-entry a{font-size:clamp(16px,1.6vw,23px);line-height:1.35;font-weight:400}
-  .encounter-entry .person-native{display:block;font-size:.68em;margin-top:.15rem}
-  .encounter-kind,.encounter-date,.encounter-note,.people-context{font-size:11px;color:var(--quiet);line-height:1.45}
-  .people-context{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
-  .encounter-note{margin:1rem 0 0}
-  @media(max-width:600px){.encounter-entries{grid-template-columns:1fr;gap:.8rem}.encounter-entry a{font-size:16px}.encounter-entry .person-native{display:inline;margin-left:.4rem}.encounter-entry{gap:.15rem}.encounter-note{font-size:10px}.people-encounters{margin-bottom:1.2rem}}
-
+  .people-context{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;font-size:11px;color:var(--quiet);line-height:1.45}
+  .people-modes,.people-mode-options{display:flex;align-items:center;gap:1.25rem}
+  .people-modes{justify-content:space-between;margin-top:1rem}
+  .people-modes button,.people-trace{appearance:none;border:0;border-radius:0;background:transparent;box-shadow:none;color:var(--quiet);font:inherit;font-size:12px;cursor:pointer;padding:5px 0;line-height:1.5}
+  .people-modes button[aria-pressed="true"]{color:var(--ink);text-decoration:underline;text-underline-offset:5px}
+  .people-modes button:focus-visible,.people-trace:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+  .people-trace{display:flex;align-items:center;gap:8px;min-height:24px;max-width:100%;padding:3px 0}
+  .trace-dots{display:flex;align-items:center;gap:5px;flex:none}
+  .trace-dot{display:block;width:3px;height:3px;border-radius:50%;background:var(--ink);opacity:.46}
+  .trace-total{font-size:10px;line-height:1.2;visibility:hidden;white-space:nowrap}
+  .people-trace:focus-visible .trace-total,.people-trace[aria-expanded="true"] .trace-total{visibility:visible}
+  @media(hover:hover){.people-trace:hover .trace-total{visibility:visible}}
   /* Compact name index: readable columns, never full-width rows for single names. */
   #people-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(18px,2.4vw,38px);row-gap:7px;border:0}
   .people-index .archive-entry{display:block;min-width:0;padding:11px 0;border:0}
@@ -87,7 +83,7 @@ const slotLabels=['First encounter','Reencounter','Rediscovery'];
   [hidden]{display:none!important}
 </style>
 <script>
-  import {encounterPools,chooseEncounters} from '../../lib/people-encounters.mjs';
+  import {driftOrder} from '../../lib/people-drift.mjs';
   const search = document.querySelector<HTMLInputElement>('#people-search');
   const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-people-filter]')];
   const rows = [...document.querySelectorAll<HTMLLIElement>('#people-list .archive-entry')];
@@ -113,22 +109,34 @@ const slotLabels=['First encounter','Reencounter','Rediscovery'];
     updatePeople();
   }));
   search?.addEventListener('input',updatePeople);
-  const host=document.querySelector<HTMLElement>('#encounter-entries');
-  const next=document.querySelector<HTMLButtonElement>('#other-encounters');
-  const byId=new Map(rows.map(r=>[r.dataset.personId,r]));
-  const pools=encounterPools(rows.flatMap(r=>{try{return [JSON.parse(r.dataset.trace||'')]}catch{return []}}));
-  let step=0;
-  next?.addEventListener('click',()=>{
-    if(!host)return;
-    const entries=chooseEncounters(pools,++step).flatMap(p=>{
-      const row=byId.get(p.id);const a=row?.querySelector('a');if(!row||!a)return [];
-      const div=document.createElement('div');div.className='encounter-entry';
-      const span=(className:string,text:string)=>{const el=document.createElement('span');el.className=className;el.textContent=text;return el;};
-      div.append(span('encounter-kind',['First encounter','Reencounter','Rediscovery'][p.slot]),a.cloneNode(true));
-      if(row.dataset.context)div.append(span('people-context',row.dataset.context));
-      div.append(span('encounter-date',p.slot===0?p.first:p.slot===1?p.last:p.last||'From the archive'));
-      return [div];
-    });host.replaceChildren(...entries);
-  });
-  if(next&&rows.length<=1)next.hidden=true;
+  const list=document.querySelector<HTMLOListElement>('#people-list');
+  const modes=document.querySelector<HTMLElement>('#people-modes');
+  const modeButtons=[...document.querySelectorAll<HTMLButtonElement>('[data-people-mode]')];
+  const alphabet=document.querySelector<HTMLElement>('#people-alphabet');
+  const again=document.querySelector<HTMLButtonElement>('#people-drift-again');
+  const readSession=(key:string)=>{try{return sessionStorage.getItem(key)||'';}catch{return '';}};
+  const writeSession=(key:string,value:string)=>{try{sessionStorage.setItem(key,value);}catch{}};
+  const modeKey='murmurgrove.people.mode.v2',firstKey='murmurgrove.people.first.v2';
+  let mode='az';
+  let lastFirst=readSession(firstKey);
+  function reorder(){
+    if(!list)return;
+    const ordered=mode==='drift'?driftOrder(rows,lastFirst,r=>r.dataset.personId||''):rows;
+    if(mode==='drift'&&ordered.length){lastFirst=ordered[0].dataset.personId||'';writeSession(firstKey,lastFirst);}
+    const fragment=document.createDocumentFragment();
+    ordered.forEach(r=>fragment.append(r));list.append(fragment);
+  }
+  function setMode(next:string){
+    mode=next==='az'?'az':'drift';selected='all';
+    modeButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.peopleMode===mode)));
+    buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.peopleFilter==='all')));
+    if(alphabet)alphabet.hidden=mode==='drift';
+    if(again)again.hidden=mode!=='drift'||rows.length<2;
+    writeSession(modeKey,mode);reorder();updatePeople();
+  }
+  modeButtons.forEach(b=>b.addEventListener('click',()=>{if(b.dataset.peopleMode!==mode)setMode(b.dataset.peopleMode||'az');}));
+  again?.addEventListener('click',()=>{reorder();updatePeople();});
+  rows.forEach(row=>{const trace=row.querySelector<HTMLButtonElement>('.people-trace');trace?.addEventListener('click',()=>trace.setAttribute('aria-expanded',String(trace.getAttribute('aria-expanded')!=='true')));});
+  if(modes)modes.hidden=false;
+  setMode(readSession(modeKey)==='az'?'az':'drift');
 </script>
