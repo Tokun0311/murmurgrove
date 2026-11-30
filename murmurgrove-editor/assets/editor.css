@@ -260,3 +260,27 @@ body[data-workspace=research] #publication-progress{display:none}
 
 /* MURMURGROVE_PARTIAL_PUBLICATION_V11 */
 #mg-publication-plan{margin:12px 0;padding:10px 0;border-bottom:1px solid var(--line);color:var(--green);font-size:13px}#mg-publication-plan .mg-followup-choice{display:flex;gap:10px;align-items:center;margin:8px 0;color:var(--green)}#mg-publication-plan input[type=checkbox]{width:auto;accent-color:var(--green)}#mg-publication-plan select{margin:10px 0;width:auto;max-width:100%}#mg-task-actions #mg-publish-current{font-weight:600}
+
+/* MURMURGROVE_ASYNC_WORKSPACE_V2 */
+body[data-mg-workspace=capture] .workspace,body[data-mg-workspace=document] .workspace,body[data-mg-workspace=reflect] .workspace{grid-template-columns:minmax(0,1fr)}
+body[data-mg-workspace=capture] .sidebar,body[data-mg-workspace=document] .sidebar,body[data-mg-workspace=reflect] .sidebar{display:none}
+body[data-mg-workspace=capture] .main-panel,body[data-mg-workspace=document] .main-panel,body[data-mg-workspace=reflect] .main-panel{max-width:1000px;width:100%;margin:auto;box-sizing:border-box}
+body:not([data-mg-workspace=archive]) #archive-tasks,body:not([data-mg-workspace=archive]) .editor-switch{display:none!important}
+body[data-mg-workspace=capture] #mg-tasks,body[data-mg-workspace=explore] #mg-tasks{display:none!important}
+body[data-mg-workspace=document] #mg-task-nav,body[data-mg-workspace=reflect] #mg-task-nav,body[data-mg-workspace=capture] #mg-task-nav{display:none!important}
+body[data-mg-workspace=document][data-mg-active=false] #record-workspace>.intro,body[data-mg-workspace=reflect][data-mg-active=false] #record-workspace>.intro,body[data-mg-active=false] #record-workspace>.panel-top{display:none!important}
+body[data-mg-active=true]:is([data-mg-workspace=document],[data-mg-workspace=reflect]) #mg-tasks{display:none!important}
+#mg-queue-back,#mg-next,#mg-skip{display:none}
+body[data-mg-active=true]:is([data-mg-workspace=document],[data-mg-workspace=reflect]) #mg-queue-back,body[data-mg-active=true]:is([data-mg-workspace=document],[data-mg-workspace=reflect]) #mg-skip,body[data-mg-active=true]:is([data-mg-workspace=capture],[data-mg-workspace=document],[data-mg-workspace=reflect]) #mg-next{display:inline-block}
+body[data-mg-workspace=capture] #mg-remember,body[data-mg-workspace=capture] #mg-done,body:is([data-mg-workspace=document],[data-mg-workspace=reflect]) #mg-remember,body:is([data-mg-workspace=document],[data-mg-workspace=reflect]) #mg-done{display:none!important}
+body:is([data-mg-workspace=document],[data-mg-workspace=reflect]) #record-management,body:is([data-mg-workspace=document],[data-mg-workspace=reflect]) #draft-maintenance,body:is([data-mg-workspace=document],[data-mg-workspace=reflect]) #record-id-wrap{display:none!important}
+body[data-mg-workspace=document] #edit-form[data-mg-task=document] #typed-fields{display:none!important}
+body[data-mg-workspace=document] #edit-form[data-mg-task=document] #advanced-fields-wrap{display:block!important}
+#edit-form[data-mg-task=capture] .mg-network,#edit-form[data-mg-task=reflect] .mg-network,#edit-form[data-mg-task=connect] .mg-network,#edit-form[data-mg-task=review] .mg-network{display:none!important}
+.mg-network,.mg-net-candidate,.mg-city-results{border:0;border-bottom:1px solid var(--line);padding:10px 0;margin:8px 0;background:transparent;border-radius:0;box-shadow:none}
+.mg-network summary{color:var(--green);cursor:pointer;font-size:13px;font-weight:600}.mg-network .bundle-input{display:block;width:100%;margin:7px 0}.mg-network button,.mg-city-results button{display:block;text-align:left;white-space:normal}.mg-net-candidate strong,.mg-net-candidate a{display:block;overflow-wrap:anywhere}.mg-net-choice{display:flex;gap:8px;align-items:start;font-size:12px;padding:5px 0}.mg-net-choice input{width:auto!important;accent-color:var(--green)}.mg-city-results:empty{display:none}.mg-city-results a{display:block;overflow-wrap:anywhere;font-size:10px}.mg-city-results button{padding:8px 0;width:100%;border-bottom:1px solid var(--line)}
+#record-workspace .v14-section,#record-workspace #analysis-fold{border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none;background:transparent;padding:12px 0}
+#mg-queue-heading{color:var(--green);font-weight:400;font-size:25px}#mg-next{font-weight:600;color:var(--green)}
+body[data-mg-workspace=capture] #edit-form[data-mg-task=capture] .source-import,body[data-mg-workspace=capture] #edit-form[data-mg-task=capture] .text-tools{display:none!important}
+body[data-mg-workspace=document] #edit-form[data-mg-task=document] #advanced-fields [data-key=recordedOn],body[data-mg-workspace=document] #edit-form[data-mg-task=document] #advanced-fields [data-key=researchSources]{display:none!important}
+@media(max-width:760px){.workspaces{flex-wrap:wrap}.workspaces button{flex:0 1 auto}.mg-net-candidate{overflow-wrap:anywhere}}

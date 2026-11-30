@@ -1,3 +1,4 @@
+// MURMURGROVE_ASYNC_WORKSPACE_V2
 // MURMURGROVE_PARTIAL_PUBLICATION_V11
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -26,6 +27,6 @@ export async function workTasks(root,privateDir,p){
   }else{if(i<0)throw err('Task not found');rows[i]={...rows[i],status:p.action==='complete'?'completed':'open',updatedAt:new Date().toISOString()};}
   await fs.mkdir(privateDir,{recursive:true});const temp=file+'.'+randomUUID()+'.tmp';try{await fs.writeFile(temp,JSON.stringify(rows,null,2)+'\n',{mode:0o600});await fs.rename(temp,file);}finally{await fs.rm(temp,{force:true});}
  }
- const items=[];for(const r of rows){if(!types.has(r.type)||!slugOk(r.slug)||!kinds.has(r.task))throw Error('Invalid saved task');const draft=await exists(path.join(privateDir,'drafts',r.type,r.slug+'.json')),published=await exists(path.join(root,'src/data',r.type,r.slug+'.md'));items.push({...r,draft,available:draft||published});}
+ const items=[];for(const r of rows){if(!types.has(r.type)||!slugOk(r.slug)||!kinds.has(r.task))throw Error('Invalid saved task');const draft=await exists(path.join(privateDir,'drafts',r.type,r.slug+'.json')),published=await exists(path.join(root,'src/data',r.type,r.slug+'.md'));items.push({...r,draft,published,available:draft||published});}
  return {items:items.sort((a,b)=>b.updatedAt.localeCompare(a.updatedAt))};
 }
