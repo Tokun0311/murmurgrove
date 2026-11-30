@@ -1,8 +1,8 @@
 {
   "schema": "murmurgrove.read-only-research-optics.1",
   "mode": "DERIVED_CURRENT_SOURCE_READING",
-  "graphHash": "91f284aee815bfc90fec76fafbab81106a04b0f929a1bece0c5ae7f9ec4ce3f5",
-  "generatedAt": "2026-11-27T09:01:19.435Z",
+  "graphHash": "7e5cb20516c064e31124da7040f8f647383450b35d65bd8cf562c2c08928466a",
+  "generatedAt": "2026-11-30T05:22:45.438Z",
   "links": [
     {
       "source": "concepts:archival-practices",
@@ -22,6 +22,11 @@
     {
       "source": "concepts:queer",
       "target": "people:hiroyuki-oki",
+      "kind": "archive-association"
+    },
+    {
+      "source": "concepts:sound-and-technology",
+      "target": "institutions:tokyo-node",
       "kind": "archive-association"
     },
     {
@@ -1575,6 +1580,401 @@
       "kind": "archive-association"
     },
     {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "concepts:concepts-8ee9b0463eb6c4b5",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "concepts:concepts-bce9849f3ebf314c",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "concepts:institutional-studies",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "concepts:site-specificity",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "concepts:sustainability",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "institutions:arts-maebashi",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:alexa-kumiko-hatanaka",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:atsushi-tadokoro",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:ayaka-wada-loloet-loloet",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:carl-stone",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:christophe-charles",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:dot-architects",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:ikuko-harada",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:izumi-aoyagi",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:jim-o-rourke",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:kagami-kigitsu",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:kaho-kogure",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:katsu-naito",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:keiichiro-shibuya",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:ken-ikeda",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:kenichi-obana-toshiaki-ishikura",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:kotaro-sekiguchi",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:lea-embeli",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:martin-margiela",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:micah-silver",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:michael-schumacher",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:mika-ninagawa-with-eim-with-eim",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:mike-abelson",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:mineko-kato-ayako-suwa",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:mirocomachiko",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:nao-yoshigai",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:naoki-ishikawa",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:rasmus-munk",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:ryota-kuwakubo",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:s-proski",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:sakumi-hagiwara",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:sam-falls",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:suzueri",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:suzuko-yamada",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:tadashi-kawamata",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:tahi-saihate-shun-sasaki",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:takahiro-fujita",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:takefumi-hamada",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:tetsuo-azuma",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:yennie-ebihara",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:yoichi-ochiai",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:yoshikazu-yamagata",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:yoshio-shirakawa",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:yumiko-tanaka",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:yusuke-takada",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "concepts:concepts-bce9849f3ebf314c",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "concepts:curatorial-practices",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "concepts:moving-image",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "institutions:executive-committee-for-the-tokyo-international-festival-of-arts-and-cultur",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:abraham-poincheval",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:akiko-miki",
+      "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:akira-tatehata",
+      "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:goat-s-eyes",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:han-ishu",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:haroon-mirza",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:hikotaro-kanehira",
+      "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:ipeh-nur",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:julian-charriere",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:junya-yamamine",
+      "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:katie-paterson",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:kawita-vatanajyankur",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:keita-mori",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:kenta-ishige",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:kimsooja",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:leiko-ikemura",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:mengyuan-huang",
+      "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:moon-kyungwon-jeon-joon",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:muhannad-shono",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:rui-mizuki",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:taro-shinoda",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:yayoi-kusama",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:yuji-takeoka",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:yuriko-sasaoka",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:zhao-yao",
+      "kind": "recorded-link"
+    },
+    {
       "source": "exhibitions:2026-11-26-nam-june-paik-the-20th-anniversary-of-his-passing",
       "target": "concepts:curatorial-practices",
       "kind": "recorded-link"
@@ -1612,6 +2012,36 @@
     {
       "source": "exhibitions:2026-11-26-nam-june-paik-the-20th-anniversary-of-his-passing",
       "target": "people:nam-june-paik",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026",
+      "target": "concepts:concepts-bce9849f3ebf314c",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026",
+      "target": "concepts:curatorial-practices",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026",
+      "target": "institutions:roof-park-art-fes",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026",
+      "target": "people:brian-eno",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026",
+      "target": "people:seiichi-saito",
+      "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026",
+      "target": "people:yoshirotten",
       "kind": "recorded-link"
     },
     {
@@ -1895,6 +2325,176 @@
       "kind": "recorded-link"
     },
     {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "concepts:concepts-8ee9b0463eb6c4b5",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "institutions:institutions-3e3a079cf327c4b4",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "institutions:institutions-5c2f1de3ba2005a8",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:atsushi-hosoi",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:ayaka-furui",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:canon-asayama",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:ding-jianxin",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:jin-xinyang",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:junichi-kurakake",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:kenichi-kanazawa",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:lee-shang-ying",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:li-bochen",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:liu-ruiqi",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:masumi-aono",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:mayuko-yumira",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:mayumi-suzuki",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:nonoka-ban",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:rintaro-kotsugai",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:roku-suganuma",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:ryo-matsumoto",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:ryuta-iida",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:saburo-kaizaki",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:saki-kobayashi",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:shu-mochizuki",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:takayuki-ohtsuki",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:takeshi-tsuchitani",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:takuro-ishii",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:yo-hirabayashi",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:yoko-terauchi",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-30-exhibitions-aad6a9e7519424f9",
+      "target": "concepts:performance",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-30-exhibitions-aad6a9e7519424f9",
+      "target": "institutions:tokyo-node",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-30-exhibitions-aad6a9e7519424f9",
+      "target": "people:ging-st",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-11-30-exhibitions-aad6a9e7519424f9",
+      "target": "people:people-53fa5354f0db9ac7",
+      "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2026-11-30-exhibitions-aad6a9e7519424f9",
+      "target": "people:yoshirotten",
+      "kind": "recorded-link"
+    },
+    {
       "source": "institutions:anomaly",
       "target": "people:hiroyuki-oki",
       "kind": "archive-association"
@@ -1940,6 +2540,11 @@
       "kind": "archive-association"
     },
     {
+      "source": "institutions:tokyo-node",
+      "target": "people:yoshirotten",
+      "kind": "archive-association"
+    },
+    {
       "source": "institutions:waitingroom",
       "target": "people:fuyuhiko-takata",
       "kind": "archive-association"
@@ -1958,8 +2563,9 @@
     "people:linda-iha": 2,
     "concepts:queer": 1,
     "people:hiroyuki-oki": 3,
+    "concepts:sound-and-technology": 10,
+    "institutions:tokyo-node": 3,
     "exhibitions:2026-01-07-02": 3,
-    "concepts:sound-and-technology": 9,
     "institutions:hosoo-gallery": 2,
     "people:carsten-nicolai": 1,
     "exhibitions:2026-01-08-03": 4,
@@ -1972,7 +2578,7 @@
     "institutions:icc": 2,
     "people:mikami-seiko": 1,
     "exhibitions:2026-01-24-05": 2,
-    "concepts:curatorial-practices": 13,
+    "concepts:curatorial-practices": 15,
     "institutions:curation-fair": 1,
     "exhibitions:2026-01-24-06": 2,
     "concepts:identity-and-representation": 2,
@@ -1982,17 +2588,17 @@
     "institutions:skwat": 1,
     "people:wolfgang-tillmans": 1,
     "exhibitions:2026-02-08-08": 2,
-    "concepts:moving-image": 3,
+    "concepts:moving-image": 4,
     "institutions:tokyo-photographic-art-museum": 3,
     "exhibitions:2026-02-13-09": 3,
-    "concepts:performance": 9,
+    "concepts:performance": 10,
     "institutions:tokyo-metropolitan-theatre": 2,
     "people:saeborg": 1,
     "exhibitions:2026-02-14-10": 2,
     "concepts:transcultural-studies": 8,
     "institutions:yokohama-museum": 1,
     "exhibitions:2026-03-04-11": 2,
-    "concepts:institutional-studies": 18,
+    "concepts:institutional-studies": 19,
     "institutions:national-art-center-tokyo": 1,
     "exhibitions:2026-03-04-12": 4,
     "institutions:museum-of-contemporary-art-tokyo-mot": 3,
@@ -2027,7 +2633,7 @@
     "institutions:gyre-gallery": 2,
     "people:zadok-ben-david": 1,
     "exhibitions:2026-04-24-24": 2,
-    "concepts:site-specificity": 5,
+    "concepts:site-specificity": 6,
     "institutions:thailand-biennale": 1,
     "exhibitions:2026-04-26-25": 2,
     "institutions:singapore-art-museum": 3,
@@ -2121,7 +2727,7 @@
     "institutions:mmca": 1,
     "people:do-ho-suh": 1,
     "exhibitions:2026-10-27-57": 54,
-    "concepts:sustainability": 1,
+    "concepts:sustainability": 2,
     "institutions:gwangju-biennale-foundation": 1,
     "people:a-k-dolven": 1,
     "people:amanda-heng": 1,
@@ -2238,10 +2844,90 @@
     "people:keiichi-tanaami": 1,
     "people:ken-okiishi": 1,
     "people:x-zhu-nowell": 1,
+    "exhibitions:2026-11-14-2026": 50,
+    "concepts:concepts-8ee9b0463eb6c4b5": 2,
+    "concepts:concepts-bce9849f3ebf314c": 3,
+    "institutions:arts-maebashi": 1,
+    "people:alexa-kumiko-hatanaka": 1,
+    "people:atsushi-tadokoro": 1,
+    "people:ayaka-wada-loloet-loloet": 1,
+    "people:carl-stone": 1,
+    "people:christophe-charles": 1,
+    "people:dot-architects": 1,
+    "people:ikuko-harada": 1,
+    "people:izumi-aoyagi": 1,
+    "people:jim-o-rourke": 1,
+    "people:kagami-kigitsu": 1,
+    "people:kaho-kogure": 1,
+    "people:katsu-naito": 1,
+    "people:keiichiro-shibuya": 1,
+    "people:ken-ikeda": 1,
+    "people:kenichi-obana-toshiaki-ishikura": 1,
+    "people:kotaro-sekiguchi": 1,
+    "people:lea-embeli": 1,
+    "people:martin-margiela": 1,
+    "people:micah-silver": 1,
+    "people:michael-schumacher": 1,
+    "people:mika-ninagawa-with-eim-with-eim": 1,
+    "people:mike-abelson": 1,
+    "people:mineko-kato-ayako-suwa": 1,
+    "people:mirocomachiko": 1,
+    "people:nao-yoshigai": 1,
+    "people:naoki-ishikawa": 1,
+    "people:rasmus-munk": 1,
+    "people:ryota-kuwakubo": 1,
+    "people:s-proski": 1,
+    "people:sakumi-hagiwara": 1,
+    "people:sam-falls": 1,
+    "people:suzueri": 1,
+    "people:suzuko-yamada": 1,
+    "people:tadashi-kawamata": 1,
+    "people:tahi-saihate-shun-sasaki": 1,
+    "people:takahiro-fujita": 1,
+    "people:takefumi-hamada": 1,
+    "people:tetsuo-azuma": 1,
+    "people:yennie-ebihara": 1,
+    "people:yoichi-ochiai": 1,
+    "people:yoshikazu-yamagata": 1,
+    "people:yoshio-shirakawa": 1,
+    "people:yumiko-tanaka": 1,
+    "people:yusuke-takada": 1,
+    "exhibitions:2026-11-23-tokyo-atlas": 29,
+    "institutions:executive-committee-for-the-tokyo-international-festival-of-arts-and-cultur": 1,
+    "people:abraham-poincheval": 1,
+    "people:akiko-miki": 1,
+    "people:akira-tatehata": 1,
+    "people:goat-s-eyes": 1,
+    "people:han-ishu": 1,
+    "people:haroon-mirza": 1,
+    "people:hikotaro-kanehira": 1,
+    "people:ipeh-nur": 1,
+    "people:julian-charriere": 1,
+    "people:junya-yamamine": 1,
+    "people:katie-paterson": 1,
+    "people:kawita-vatanajyankur": 1,
+    "people:keita-mori": 1,
+    "people:kenta-ishige": 1,
+    "people:kimsooja": 1,
+    "people:leiko-ikemura": 1,
+    "people:mengyuan-huang": 1,
+    "people:moon-kyungwon-jeon-joon": 1,
+    "people:muhannad-shono": 1,
+    "people:rui-mizuki": 1,
+    "people:taro-shinoda": 1,
+    "people:yayoi-kusama": 1,
+    "people:yuji-takeoka": 1,
+    "people:yuriko-sasaoka": 1,
+    "people:zhao-yao": 1,
     "exhibitions:2026-11-26-nam-june-paik-the-20th-anniversary-of-his-passing": 8,
     "institutions:arts-council-tokyo": 1,
     "institutions:watari-um-the-watari-museum-of-contemporary-art": 1,
     "people:nam-june-paik": 1,
+    "exhibitions:2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026": 6,
+    "institutions:roof-park-art-fes": 1,
+    "people:brian-eno": 1,
+    "people:seiichi-saito": 1,
+    "people:yoshirotten": 3,
     "exhibitions:2026-11-27-feel-the-sound-sound-reaches-the-body-before-it-reaches-the-ear": 40,
     "exhibitions:2026-11-27-where-art-and-music-meet-technology-new-possibilities-for-creative-collabor": 17,
     "institutions:barbican-centre": 3,
@@ -2285,6 +2971,38 @@
     "people:jacob-silkin": 1,
     "people:marie-mcpartlin": 1,
     "people:rivca-burns": 1,
+    "exhibitions:2026-11-28-11-portail": 29,
+    "institutions:institutions-3e3a079cf327c4b4": 1,
+    "institutions:institutions-5c2f1de3ba2005a8": 1,
+    "people:atsushi-hosoi": 1,
+    "people:ayaka-furui": 1,
+    "people:canon-asayama": 1,
+    "people:ding-jianxin": 1,
+    "people:jin-xinyang": 1,
+    "people:junichi-kurakake": 1,
+    "people:kenichi-kanazawa": 1,
+    "people:lee-shang-ying": 1,
+    "people:li-bochen": 1,
+    "people:liu-ruiqi": 1,
+    "people:masumi-aono": 1,
+    "people:mayuko-yumira": 1,
+    "people:mayumi-suzuki": 1,
+    "people:nonoka-ban": 1,
+    "people:rintaro-kotsugai": 1,
+    "people:roku-suganuma": 1,
+    "people:ryo-matsumoto": 1,
+    "people:ryuta-iida": 1,
+    "people:saburo-kaizaki": 1,
+    "people:saki-kobayashi": 1,
+    "people:shu-mochizuki": 1,
+    "people:takayuki-ohtsuki": 1,
+    "people:takeshi-tsuchitani": 1,
+    "people:takuro-ishii": 1,
+    "people:yo-hirabayashi": 1,
+    "people:yoko-terauchi": 1,
+    "exhibitions:2026-11-30-exhibitions-aad6a9e7519424f9": 5,
+    "people:ging-st": 1,
+    "people:people-53fa5354f0db9ac7": 1,
     "institutions:anomaly": 1,
     "institutions:art-basel": 1,
     "institutions:take-ninagawa": 1,

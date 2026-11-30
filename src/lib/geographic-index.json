@@ -157,5 +157,19 @@
       "Saitama City",
       "Saitama-shi"
     ]
+  },
+  "Maebashi": {
+    "lon": 139.063333,
+    "lat": 36.389444,
+    "country": "Japan",
+    "aliases": [
+      "前橋",
+      "前橋市",
+      "前桥",
+      "前桥市",
+      "まえばし",
+      "Maebashi City",
+      "Maebashi-shi"
+    ]
   }
 }

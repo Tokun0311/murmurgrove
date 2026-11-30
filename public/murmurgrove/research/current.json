@@ -1,10 +1,10 @@
 {
   "schema": "murmurgrove.current-research.1",
   "provenance": "DERIVED_FROM_PUBLISHED_ARCHIVE_NOT_A_LIVED_BODY",
-  "generatedAt": "2026-11-27T09:01:19.435Z",
-  "sourceDigest": "669adb93973e1aeec27bea6e134610a67a0b9de5cb8b645ce8c29ed170ad7aa2",
+  "generatedAt": "2026-11-30T05:22:45.438Z",
+  "sourceDigest": "420138b558985358161360b647551c02ff704737eca505e6d91e4204a6a21ee7",
   "relationDigest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "graphHash": "91f284aee815bfc90fec76fafbab81106a04b0f929a1bece0c5ae7f9ec4ce3f5",
+  "graphHash": "7e5cb20516c064e31124da7040f8f647383450b35d65bd8cf562c2c08928466a",
   "records": [
     {
       "type": "exhibitions",
@@ -1160,6 +1160,42 @@
     },
     {
       "type": "exhibitions",
+      "id": "2026-11-14-2026",
+      "key": "exhibitions:2026-11-14-2026",
+      "title": "第一回前橋国際芸術祭2026",
+      "path": "/exhibitions/2026-11-14-2026/",
+      "contentHash": "b803600ade9418a80d0da8ada644699e4b08a20d5b394cf9e6f47774eeb45df0",
+      "summary": "群馬県前橋市の中心市街地を舞台に開催される国際芸術祭。2016年に策定されたまちづくりビジョン「めぶく。」を背景に、現代美術、建築、音楽、詩、演劇、映画、食などの多様な表現を通じて、都市と芸術の関係を探る。アーツ前橋や白井屋ホテル、商店街、空き店舗などを会場とし、地域の歴史や産業、生活文化に根ざした制作・リサーチを展開する。民間主導の都市再生と文化活動を接続する継続的なプロジェクトとして、隔年開催を目指している。",
+      "text": "群馬県前橋市の中心市街地を舞台に開催される国際芸術祭。2016年に策定されたまちづくりビジョン「めぶく。」を背景に、現代美術、建築、音楽、詩、演劇、映画、食などの多様な表現を通じて、都市と芸術の関係を探る。アーツ前橋や白井屋ホテル、商店街、空き店舗などを会場とし、地域の歴史や産業、生活文化に根ざした制作・リサーチを展開する。民間主導の都市再生と文化活動を接続する継続的なプロジェクトとして、隔年開催を目指している。",
+      "date": "2026-11-14",
+      "engagement": "visited",
+      "visitedOn": "2026-11-14",
+      "researchOn": null,
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "exhibitions",
+      "id": "2026-11-23-tokyo-atlas",
+      "key": "exhibitions:2026-11-23-tokyo-atlas",
+      "title": "国際美術展 TOKYO ATLAS",
+      "path": "/exhibitions/2026-11-23-tokyo-atlas/",
+      "contentHash": "a52f833a466757dc5d1d7e9b5d1f8849b8e406876b3c66fb78b6c52a52467a10",
+      "summary": "2026年10月10日から12月20日まで、東京の臨海部で開催される国際美術展。台場・青海・天王洲の公園、港湾施設、地下駐車場、文化施設などを舞台に、国内外のアーティストによる作品を展開する。美術館の外に広がる都市空間を展示の場とすることで、東京の歴史、地理、物流インフラ、日常風景を新たな視点から捉え直す試みである。東京国際文化芸術祭「ARTE TOKYO」の中核事業として位置づけられている。",
+      "text": "2026年10月10日から12月20日まで、東京の臨海部で開催される国際美術展。台場・青海・天王洲の公園、港湾施設、地下駐車場、文化施設などを舞台に、国内外のアーティストによる作品を展開する。美術館の外に広がる都市空間を展示の場とすることで、東京の歴史、地理、物流インフラ、日常風景を新たな視点から捉え直す試みである。東京国際文化芸術祭「ARTE TOKYO」の中核事業として位置づけられている。",
+      "date": "2026-11-23",
+      "engagement": "visited",
+      "visitedOn": "2026-11-23",
+      "researchOn": null,
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "exhibitions",
       "id": "2026-11-26-nam-june-paik-the-20th-anniversary-of-his-passing",
       "key": "exhibitions:2026-11-26-nam-june-paik-the-20th-anniversary-of-his-passing",
       "title": "没後20年　ナムジュン・パイク｜じゅげむ展 / Nam June Paik | The 20th anniversary of his passing",
@@ -1170,6 +1206,24 @@
       "date": "2026-11-22",
       "engagement": "visited",
       "visitedOn": "2026-11-22",
+      "researchOn": null,
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "exhibitions",
+      "id": "2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026",
+      "key": "exhibitions:2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026",
+      "title": "Tokyo Sky Corridor（KK線）：Roof Park Art Fes 2026",
+      "path": "/exhibitions/2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026/",
+      "contentHash": "8730fc4534777c68082605a955feb5f383bf56975d29969493417a5772250c8f",
+      "summary": "",
+      "text": "",
+      "date": "2026-11-26",
+      "engagement": "visited",
+      "visitedOn": "2026-11-26",
       "researchOn": null,
       "conceptStage": null,
       "aliases": [],
@@ -1213,6 +1267,42 @@
       "mergedInto": null
     },
     {
+      "type": "exhibitions",
+      "id": "2026-11-28-11-portail",
+      "key": "exhibitions:2026-11-28-11-portail",
+      "title": "第11回 柳瀬荘美術展：Portail",
+      "path": "/exhibitions/2026-11-28-11-portail/",
+      "contentHash": "666fa60aeca9c3c186ecddf7e287758d70a544dcdd1740b7045e4ed7aff71524",
+      "summary": "日本艺术大学策划的展览。遇见了鞍掛純一。",
+      "text": "日本艺术大学策划的展览。遇见了鞍掛純一。",
+      "date": "2026-11-28",
+      "engagement": "visited",
+      "visitedOn": "2026-11-28",
+      "researchOn": null,
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "exhibitions",
+      "id": "2026-11-30-exhibitions-aad6a9e7519424f9",
+      "key": "exhibitions:2026-11-30-exhibitions-aad6a9e7519424f9",
+      "title": "エイ・エス・エフ 演奏と交信",
+      "path": "/exhibitions/2026-11-30-exhibitions-aad6a9e7519424f9/",
+      "contentHash": "03a92550a7cf64d3ce2088d8ce77a69e98f3afca0856d81b5effae90cc0c453d",
+      "summary": "イベント内容・ 時間 ヨシロットンのデザインした渋谷・道玄坂のクラブ〈翠月 -MITSUKI-〉を拠点にするレコードレーベルでありイヴェントシリーズ〈A.S.F.〉の特別版〈エイ・エス・エフ 演奏と交信〉が TOKYO NODE SKY GERDEN で開催されます。レジデントの P-yan&Ryokei、ソウル・イテウォンからアジア各国を飛び回る新星 Kugel の DJ セット、そして、2000 年代初頭に産声をあげた日本の新世代 Ging St.が生誕から 20 年以上の時を経て生演奏を初披露します。地上 250m、地球印の電子音波を大音量で鳴らし感じる〈彼方との交信〉ダンス・パーティ・エディションです。",
+      "text": "イベント内容・ 時間\nヨシロットンのデザインした渋谷・道玄坂のクラブ〈翠月 -MITSUKI-〉を拠点にするレコードレーベルでありイヴェントシリーズ〈A.S.F.〉の特別版〈エイ・エス・エフ 演奏と交信〉が TOKYO NODE SKY GERDEN で開催されます。レジデントの P-yan&Ryokei、ソウル・イテウォンからアジア各国を飛び回る新星 Kugel の DJ セット、そして、2000 年代初頭に産声をあげた日本の新世代 Ging St.が生誕から 20 年以上の時を経て生演奏を初披露します。地上 250m、地球印の電子音波を大音量で鳴らし感じる〈彼方との交信〉ダンス・パーティ・エディションです。",
+      "date": "2026-11-23",
+      "engagement": "visited",
+      "visitedOn": "2026-11-23",
+      "researchOn": null,
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
       "type": "people",
       "id": "5d-sammy-lee-mark-lowe-sarah-shin",
       "key": "people:5d-sammy-lee-mark-lowe-sarah-shin",
@@ -1244,6 +1334,55 @@
     },
     {
       "type": "people",
+      "id": "abraham-poincheval",
+      "key": "people:abraham-poincheval",
+      "title": "Abraham Poincheval",
+      "path": "/people/abraham-poincheval/",
+      "contentHash": "652c6f7e8492d05628fd2575c0c7dcee9750504799e37e72f0932c293fcdb31a",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "akiko-miki",
+      "key": "people:akiko-miki",
+      "title": "Akiko Miki",
+      "path": "/people/akiko-miki/",
+      "contentHash": "3674fadccf803dbe705b76c3c61d693b94aafc6beb70cc130232b98c68c70f0e",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "三木あき子"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "akira-tatehata",
+      "key": "people:akira-tatehata",
+      "title": "Akira Tatehata",
+      "path": "/people/akira-tatehata/",
+      "contentHash": "693549eeea34c9bfa07fd95836b13f277357840723af50122d3edcdb675f56b7",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "建畠晢"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "alejandra-cardenas",
       "key": "people:alejandra-cardenas",
       "title": "Alejandra Cárdenas",
@@ -1254,6 +1393,23 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "alexa-kumiko-hatanaka",
+      "key": "people:alexa-kumiko-hatanaka",
+      "title": "Alexa Kumiko Hatanaka",
+      "path": "/people/alexa-kumiko-hatanaka/",
+      "contentHash": "a51fa2c8a5c5ba4836c3405bf1841ee36c5f1c30249d5efd3fc1167c29f6a757",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "アレクサ・クミコ・ハタナカ"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -1349,6 +1505,40 @@
     },
     {
       "type": "people",
+      "id": "atsushi-hosoi",
+      "key": "people:atsushi-hosoi",
+      "title": "Atsushi Hosoi",
+      "path": "/people/atsushi-hosoi/",
+      "contentHash": "58281f92ea3e29d152fb45c74f9499e5f779e14c7108bdfbbdf65d26a6d043dc",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "細井篤"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "atsushi-tadokoro",
+      "key": "people:atsushi-tadokoro",
+      "title": "Atsushi Tadokoro",
+      "path": "/people/atsushi-tadokoro/",
+      "contentHash": "c4b99d33f0a24c30baefb5390830486608f369cea5106cf16d38698bb56e4f04",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "田所淳"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "atsushi-wakimoto",
       "key": "people:atsushi-wakimoto",
       "title": "Atsushi Wakimoto",
@@ -1378,6 +1568,38 @@
       "aliases": [
         "山本篤"
       ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "ayaka-furui",
+      "key": "people:ayaka-furui",
+      "title": "Ayaka Furui",
+      "path": "/people/ayaka-furui/",
+      "contentHash": "5e10fb45ce9f8cb15a7858bf40ac6e9ad3fecee07c5534bbc5b89cb858a1f62c",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "古井彩夏"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "ayaka-wada-loloet-loloet",
+      "key": "people:ayaka-wada-loloet-loloet",
+      "title": "Ayaka Wada + LOLOET（和田彩花＋LOLOET）",
+      "path": "/people/ayaka-wada-loloet-loloet/",
+      "contentHash": "1f09f14882ae8733c244b38969c5423f9f53121754472411246879776135cfec",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -1428,6 +1650,21 @@
     },
     {
       "type": "people",
+      "id": "brian-eno",
+      "key": "people:brian-eno",
+      "title": "Brian Eno",
+      "path": "/people/brian-eno/",
+      "contentHash": "270316c18708fe2736cd1eb1258e575a0fa322e9b2432f937997a78f8f5145b3",
+      "summary": "イギリスの音楽家、作曲家、音楽プロデューサー、ヴィジュアルアーティスト。アンビエント・ミュージックの先駆者として知られ、音響、光、映像、ジェネラティブ・アートを横断する表現活動を展開している。作品を固定された構造ではなく、時間や環境に応じて変化するシステムとして捉え、空間、知覚、偶然性の関係を探求している。",
+      "text": "イギリスの音楽家、作曲家、音楽プロデューサー、ヴィジュアルアーティスト。アンビエント・ミュージックの先駆者として知られ、音響、光、映像、ジェネラティブ・アートを横断する表現活動を展開している。作品を固定された構造ではなく、時間や環境に応じて変化するシステムとして捉え、空間、知覚、偶然性の関係を探求している。",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "brian-kuan-wood",
       "key": "people:brian-kuan-wood",
       "title": "Brian Kuan Wood",
@@ -1455,6 +1692,40 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "canon-asayama",
+      "key": "people:canon-asayama",
+      "title": "Canon Asayama",
+      "path": "/people/canon-asayama/",
+      "contentHash": "7915cc11c5b72cb84440afcd90824f828cb66da48d84cf117d8357ab9a3f5a9f",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "浅山夏音"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "carl-stone",
+      "key": "people:carl-stone",
+      "title": "Carl Stone",
+      "path": "/people/carl-stone/",
+      "contentHash": "b8631c2be2d59440162392d359c4dcdeae0cfad98ba190f2a1294458202b5644",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "カール・ストーン"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -1503,6 +1774,23 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "christophe-charles",
+      "key": "people:christophe-charles",
+      "title": "Christophe Charles",
+      "path": "/people/christophe-charles/",
+      "contentHash": "0a79115958128c1a480e693751facf3a836254b7f56ba572867f18301e608260",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "クリストフ・シャルル"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -1589,6 +1877,23 @@
     },
     {
       "type": "people",
+      "id": "ding-jianxin",
+      "key": "people:ding-jianxin",
+      "title": "DING JIANXIN",
+      "path": "/people/ding-jianxin/",
+      "contentHash": "1927aeeedcb157c5f8437931da6db822373fa93b8e36ec104d1153b48397d125",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "テーケンシ"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "do-ho-suh",
       "key": "people:do-ho-suh",
       "title": "Do Ho Suh",
@@ -1614,6 +1919,23 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "dot-architects",
+      "key": "people:dot-architects",
+      "title": "dot architects",
+      "path": "/people/dot-architects/",
+      "contentHash": "2885d176ec48385a15b855d6baaa2a0c7c71089a2bccefaa54744691a79cbae5",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "ドットアーキテクツ"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -1870,6 +2192,38 @@
     },
     {
       "type": "people",
+      "id": "ging-st",
+      "key": "people:ging-st",
+      "title": "Ging St.",
+      "path": "/people/ging-st/",
+      "contentHash": "e289f00eb462f07923d4c3e808662b8260b727f339be0acbdfedf5f7e7391a7c",
+      "summary": "2000年代初頭に日本で誕生した音楽プロジェクト。2026年11月23日、TOKYO NODEで開催されたヨシロットン展「彼方との交信／BEYOND EARTH」の関連イベント「エイ・エス・エフ 演奏と交信」において、初の生演奏を披露するプログラムが組まれた。",
+      "text": "2000年代初頭に日本で誕生した音楽プロジェクト。2026年11月23日、TOKYO NODEで開催されたヨシロットン展「彼方との交信／BEYOND EARTH」の関連イベント「エイ・エス・エフ 演奏と交信」において、初の生演奏を披露するプログラムが組まれた。",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "goat-s-eyes",
+      "key": "people:goat-s-eyes",
+      "title": "Goat's Eyes",
+      "path": "/people/goat-s-eyes/",
+      "contentHash": "b51c733a94b2e0076e7225d3aae0713fa67b40fe599eab2230d0270b313dd03b",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "ヤギの目"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "goldin-senneby",
       "key": "people:goldin-senneby",
       "title": "Goldin+Senneby",
@@ -1890,6 +2244,43 @@
       "title": "Guely Morató Loredo",
       "path": "/people/guely-morato-loredo/",
       "contentHash": "63dfa20c4249fb4afd08fbde8a15cacbc235b50bb1c784de78f8ea5350515ed9",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "han-ishu",
+      "key": "people:han-ishu",
+      "title": "Han Ishu",
+      "path": "/people/han-ishu/",
+      "contentHash": "659ac16097e5b9497859fdcff31a94cfbcb51153b2904f92c51cf7bcb26d9937",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "潘逸舟",
+        "ハン・イシュ",
+        "zh: 潘逸舟",
+        "ja: 潘逸舟",
+        "Ishu Han",
+        "Pān Yìzhōu"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "haroon-mirza",
+      "key": "people:haroon-mirza",
+      "title": "Haroon Mirza",
+      "path": "/people/haroon-mirza/",
+      "contentHash": "4f55a2e64305593eee12bca98aac931282ae6e3c9874e8c510033d7e546c4c86",
       "summary": "",
       "text": "",
       "date": "",
@@ -1977,6 +2368,23 @@
     },
     {
       "type": "people",
+      "id": "hikotaro-kanehira",
+      "key": "people:hikotaro-kanehira",
+      "title": "Hikotaro Kanehira",
+      "path": "/people/hikotaro-kanehira/",
+      "contentHash": "1f31abb04066987d9769b304893a15407ab812f02a62299441ca2e9b713c1c46",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "兼平彦太郎"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "hiroyuki-oki",
       "key": "people:hiroyuki-oki",
       "title": "Hiroyuki Oki",
@@ -2042,6 +2450,23 @@
     },
     {
       "type": "people",
+      "id": "ikuko-harada",
+      "key": "people:ikuko-harada",
+      "title": "Ikuko Harada",
+      "path": "/people/ikuko-harada/",
+      "contentHash": "bad92453a31acd4813a066a9e10d07b9f901afdd55a577d386494fc0be242470",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "原田郁子"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "ila-monom",
       "key": "people:ila-monom",
       "title": "ILĀ & MONOM",
@@ -2087,6 +2512,21 @@
     },
     {
       "type": "people",
+      "id": "ipeh-nur",
+      "key": "people:ipeh-nur",
+      "title": "Ipeh Nur",
+      "path": "/people/ipeh-nur/",
+      "contentHash": "e09bec1d629f18a33af5f8f47bd7bc27c3dd01db386d36240d6d17753b7f4d3e",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "itti-haioka",
       "key": "people:itti-haioka",
       "title": "Itti & HAIOKA",
@@ -2097,6 +2537,23 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "izumi-aoyagi",
+      "key": "people:izumi-aoyagi",
+      "title": "Izumi Aoyagi",
+      "path": "/people/izumi-aoyagi/",
+      "contentHash": "c6ec378a43925b4dfbf3eb5522f6dc4ec7614b518e10892328d5ca6c21c4cea5",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "青柳いづみ"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -2224,6 +2681,40 @@
     },
     {
       "type": "people",
+      "id": "jim-o-rourke",
+      "key": "people:jim-o-rourke",
+      "title": "Jim O'Rourke",
+      "path": "/people/jim-o-rourke/",
+      "contentHash": "57ba811a87e2318ac324513152dcc2beefc6ec0614705a9ce7c87af985adeca8",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "ジム・オルーク"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "jin-xinyang",
+      "key": "people:jin-xinyang",
+      "title": "JIN XINYANG",
+      "path": "/people/jin-xinyang/",
+      "contentHash": "22ae048aa472635a136114a4bbfe585d1e6f2f4394758cec4a67b02e32ddf768",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "キンシンヨウ"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "joar-songcuya",
       "key": "people:joar-songcuya",
       "title": "Joar Songcuya",
@@ -2299,6 +2790,24 @@
     },
     {
       "type": "people",
+      "id": "julian-charriere",
+      "key": "people:julian-charriere",
+      "title": "Julian Charrière",
+      "path": "/people/julian-charriere/",
+      "contentHash": "88d7113138c64d59f9ffca3f4a9b9e178f338f50f38498e3a64d7adfcc3f97b8",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "ja: ジュリアン・シャリエール",
+        "Julian Charriere"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "julianknxx",
       "key": "people:julianknxx",
       "title": "Julian Knxx",
@@ -2339,6 +2848,74 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "junichi-kurakake",
+      "key": "people:junichi-kurakake",
+      "title": "Junichi Kurakake",
+      "path": "/people/junichi-kurakake/",
+      "contentHash": "6ff55693e74ce360cb9e162238864866d4bc7af59f59b7faec32320ccf6b02ae",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "鞍掛純一"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "junya-yamamine",
+      "key": "people:junya-yamamine",
+      "title": "Junya Yamamine",
+      "path": "/people/junya-yamamine/",
+      "contentHash": "5a6996a8a8ee6605e28a2ff798e0dd02911ffa81f0cda30a881dc72445119cdd",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "山峰潤也"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "kagami-kigitsu",
+      "key": "people:kagami-kigitsu",
+      "title": "Kagami Kigitsu",
+      "path": "/people/kagami-kigitsu/",
+      "contentHash": "1ed110175e8dbc7c9e5dab46fd4a3239f84503ce42e74dc4b977a84d8862e975",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "木々津鏡"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "kaho-kogure",
+      "key": "people:kaho-kogure",
+      "title": "Kaho Kogure",
+      "path": "/people/kaho-kogure/",
+      "contentHash": "31331733c9e080ec754dc2b53524266e4f7a83e2ac50bdbeca80cfa75e7bd855",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "小暮香帆"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -2393,6 +2970,57 @@
     },
     {
       "type": "people",
+      "id": "katie-paterson",
+      "key": "people:katie-paterson",
+      "title": "Katie Paterson",
+      "path": "/people/katie-paterson/",
+      "contentHash": "3d96d90f8ae08a0490c8d67ffa17254ced09f0c6ea2956243cfbaebae056d463",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "ja: ケイティ・パターソン",
+        "zh: 凯蒂·帕特森",
+        "en: Katie Paterson"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "katsu-naito",
+      "key": "people:katsu-naito",
+      "title": "Katsu Naito",
+      "path": "/people/katsu-naito/",
+      "contentHash": "75729540a8fe03b236f5cc9a2b92fd56b5ad6b31e0989338abfe1bd93c99bf8a",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "ナイトウカツ"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "kawita-vatanajyankur",
+      "key": "people:kawita-vatanajyankur",
+      "title": "Kawita Vatanajyankur",
+      "path": "/people/kawita-vatanajyankur/",
+      "contentHash": "3fd5627eb75abd62ca7bd54ac2edc770575cc1d918b8fc16139f8256d4e6b1b1",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "keiichi-sato",
       "key": "people:keiichi-sato",
       "title": "Sato Keiichi / 佐藤恵一",
@@ -2429,6 +3057,23 @@
     },
     {
       "type": "people",
+      "id": "keiichiro-shibuya",
+      "key": "people:keiichiro-shibuya",
+      "title": "Keiichiro Shibuya",
+      "path": "/people/keiichiro-shibuya/",
+      "contentHash": "04a57ec284e362920017e97353ad4804fd9675bc0de152b1acdbab51f51356d5",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "渋谷慶一郎"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "keiichiro-terae",
       "key": "people:keiichiro-terae",
       "title": "Terae Keiichiro / 寺江圭一朗",
@@ -2448,6 +3093,40 @@
     },
     {
       "type": "people",
+      "id": "keita-mori",
+      "key": "people:keita-mori",
+      "title": "Keita Mori",
+      "path": "/people/keita-mori/",
+      "contentHash": "76bfdda02d523f60630512d195ed5c914cb66eaf973ddf8da27449fef6846376",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "盛圭太"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "ken-ikeda",
+      "key": "people:ken-ikeda",
+      "title": "Ken Ikeda",
+      "path": "/people/ken-ikeda/",
+      "contentHash": "8e061bfd3bc685488111f0df7187def5289f51ac9f7271e33cd074ef3bf9188e",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "池田謙"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "ken-okiishi",
       "key": "people:ken-okiishi",
       "title": "Ken Okiishi",
@@ -2459,6 +3138,77 @@
       "conceptStage": null,
       "aliases": [
         "ケン・オキイシ"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "kenichi-kanazawa",
+      "key": "people:kenichi-kanazawa",
+      "title": "Kenichi Kanazawa",
+      "path": "/people/kenichi-kanazawa/",
+      "contentHash": "47585dbf82211028b90ca551a20e188e47bfa0fdc4d895025ecd71b1dece536f",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "金沢健一"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "kenichi-obana-toshiaki-ishikura",
+      "key": "people:kenichi-obana-toshiaki-ishikura",
+      "title": "Kenichi Obana + Toshiaki Ishikura（尾花賢一＋石倉敏明）",
+      "path": "/people/kenichi-obana-toshiaki-ishikura/",
+      "contentHash": "6c108382740930d38ee86a93bcc9f32c4c54b0818c2ba3d26c2b0dcb30e4874f",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "kenta-ishige",
+      "key": "people:kenta-ishige",
+      "title": "Kenta Ishige",
+      "path": "/people/kenta-ishige/",
+      "contentHash": "3de8da6d53d80cb4310b22fa1d1b2bc1321fb619d7c16c1ca3499c47dc61e3b9",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "石毛健太"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "kimsooja",
+      "key": "people:kimsooja",
+      "title": "Kimsooja",
+      "path": "/people/kimsooja/",
+      "contentHash": "7ae766367da4382d6c99cee043cb9709f55a8fb2aa7e0d74a1619d40444f0766",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "김수자",
+        "Kim Su-ja",
+        "zh: 金守子",
+        "ja: キムスージャ",
+        "Kim Soo-ja",
+        "Kim Soo Ja"
       ],
       "conceptReading": "",
       "mergedInto": null
@@ -2490,6 +3240,23 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "kotaro-sekiguchi",
+      "key": "people:kotaro-sekiguchi",
+      "title": "Kotaro Sekiguchi",
+      "path": "/people/kotaro-sekiguchi/",
+      "contentHash": "5c15d4f4a8fa070932d780d320f9de8899fecb5130844385ec94694278b59180",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "関口光太郎"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -2540,6 +3307,23 @@
     },
     {
       "type": "people",
+      "id": "lea-embeli",
+      "key": "people:lea-embeli",
+      "title": "Lea Embeli",
+      "path": "/people/lea-embeli/",
+      "contentHash": "b6088bef99b28cdcbe14b29fd2f8aaf4bb7cf192add6aa0904dbad42affd8ace",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "レア・エンベリ"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "lee-dong-keun",
       "key": "people:lee-dong-keun",
       "title": "Lee Dong-Keun",
@@ -2550,6 +3334,57 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "lee-shang-ying",
+      "key": "people:lee-shang-ying",
+      "title": "Lee Shang Ying",
+      "path": "/people/lee-shang-ying/",
+      "contentHash": "2e93a38b09ce1712e99d1ab9551489e3e04c5ed6ddf83ae0f5ab3f8e23a2f534",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "リショウエイ"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "leiko-ikemura",
+      "key": "people:leiko-ikemura",
+      "title": "Leiko Ikemura",
+      "path": "/people/leiko-ikemura/",
+      "contentHash": "203c91b4747f9ecec150abac559618756351d474f337239edc93c3507e2f70da",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "イケムラレイコ"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "li-bochen",
+      "key": "people:li-bochen",
+      "title": "LI BOCHEN",
+      "path": "/people/li-bochen/",
+      "contentHash": "57881ef20875d1c888432a0650f6e61ca9e21dd73996242342944b3576b42b15",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "リハクシン"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -2566,6 +3401,23 @@
       "conceptStage": null,
       "aliases": [
         "伊波 リンダ"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "liu-ruiqi",
+      "key": "people:liu-ruiqi",
+      "title": "LIU RUIQI",
+      "path": "/people/liu-ruiqi/",
+      "contentHash": "e273d75a9d055f826f36c9443405a3738de3bb10768576fbe06249d5c50d2e4a",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "リュウ ズイキ"
       ],
       "conceptReading": "",
       "mergedInto": null
@@ -2679,6 +3531,40 @@
     },
     {
       "type": "people",
+      "id": "martin-margiela",
+      "key": "people:martin-margiela",
+      "title": "Martin Margiela",
+      "path": "/people/martin-margiela/",
+      "contentHash": "0a1b6eeb6d01f6115eca2c1c3debb49d76ca8af36417477bcbbbdc41523aa8b0",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "マルタン・マルジェラ"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "masumi-aono",
+      "key": "people:masumi-aono",
+      "title": "Masumi Aono",
+      "path": "/people/masumi-aono/",
+      "contentHash": "4ca780e201d2fd88b8e91fdc56b8938dac633ff1341804e536b1c8313712aa00",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "青野真澄"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "matthew-barney",
       "key": "people:matthew-barney",
       "title": "Matthew Barney",
@@ -2739,6 +3625,40 @@
     },
     {
       "type": "people",
+      "id": "mayuko-yumira",
+      "key": "people:mayuko-yumira",
+      "title": "Mayuko Yumira",
+      "path": "/people/mayuko-yumira/",
+      "contentHash": "5afcd16072b30ad5acc2091debbf77b0a28f24c40c1132ab9d4e2fa781d11228",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "弓良麻由子"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "mayumi-suzuki",
+      "key": "people:mayumi-suzuki",
+      "title": "Mayumi Suzuki",
+      "path": "/people/mayumi-suzuki/",
+      "contentHash": "dbfd7c4e8273ee63ab2492ba50fc56772270425dbbf06d3ec40b6b3ad6186f62",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "鈴木麻弓"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "mel-chin",
       "key": "people:mel-chin",
       "title": "Mel Chin",
@@ -2769,6 +3689,57 @@
     },
     {
       "type": "people",
+      "id": "mengyuan-huang",
+      "key": "people:mengyuan-huang",
+      "title": "Mengyuan Huang",
+      "path": "/people/mengyuan-huang/",
+      "contentHash": "a0f82dbdf14c5ccd39973a3747f33596269e3c7ede47237d4108655e1ef9bfd9",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "黄夢圓"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "micah-silver",
+      "key": "people:micah-silver",
+      "title": "Micah Silver",
+      "path": "/people/micah-silver/",
+      "contentHash": "69b2ef163c08a47dc7024804cec50fc2aecc172b0844be4de8ad72e9da176ab5",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "マイカ・シルバー"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "michael-schumacher",
+      "key": "people:michael-schumacher",
+      "title": "Michael Schumacher",
+      "path": "/people/michael-schumacher/",
+      "contentHash": "f19571a7d5715c753c3b3afb0d63e3f818608001650b2b4a3cf717096136ef9f",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "マイケル・シューマッハ"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "miet-warlop",
       "key": "people:miet-warlop",
       "title": "Miet Warlop",
@@ -2776,6 +3747,21 @@
       "contentHash": "274908ea5213974f5081bf957261b58061b2aea957da1c37b039b8b2a49d5af9",
       "summary": "比利时艺术家及表演创作者，作品跨越剧场、视觉艺术与装置，以物质、身体和强烈的舞台图像组织表演。",
       "text": "比利时艺术家及表演创作者，作品跨越剧场、视觉艺术与装置，以物质、身体和强烈的舞台图像组织表演。",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "mika-ninagawa-with-eim-with-eim",
+      "key": "people:mika-ninagawa-with-eim-with-eim",
+      "title": "Mika Ninagawa with EiM（蜷川実花 with EiM）",
+      "path": "/people/mika-ninagawa-with-eim-with-eim/",
+      "contentHash": "a78ce54542d3e48dfb7a8e6a4dc1bad8246e43e90773166beadedcd0cc6e394b",
+      "summary": "",
+      "text": "",
       "date": "",
       "conceptStage": null,
       "aliases": [],
@@ -2798,6 +3784,38 @@
         "みかみせいこ",
         "Mikami Seiko"
       ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "mike-abelson",
+      "key": "people:mike-abelson",
+      "title": "Mike Abelson",
+      "path": "/people/mike-abelson/",
+      "contentHash": "8294edae8089ce491148b61cd0c480b1451b3fed80c6e924515e274c495700d5",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "マイク・エーブルソン"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "mineko-kato-ayako-suwa",
+      "key": "people:mineko-kato-ayako-suwa",
+      "title": "Mineko Kato + Ayako Suwa（加藤峰子＋諏訪綾子）",
+      "path": "/people/mineko-kato-ayako-suwa/",
+      "contentHash": "9aab54472082c7ef8f3c43b582985111226ae3e2384c292a688394958658052a",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -2828,6 +3846,23 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "mirocomachiko",
+      "key": "people:mirocomachiko",
+      "title": "mirocomachiko",
+      "path": "/people/mirocomachiko/",
+      "contentHash": "5508cfe655367191f6f8156fe537a4103c8243d69c0a6582a7a7edb6f73be018",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "ミロコマチコ"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -2880,6 +3915,42 @@
     },
     {
       "type": "people",
+      "id": "moon-kyungwon-jeon-joon",
+      "key": "people:moon-kyungwon-jeon-joon",
+      "title": "Moon Kyungwon & Jeon Joon",
+      "path": "/people/moon-kyungwon-jeon-joon/",
+      "contentHash": "2f4ffa264949de83ecec7742e7215cd8b45d5fad7f6a4d50b6af5dd8b41e7a56",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "문경원 & 전준",
+        "ja: ムン・キョンウォン＆チョン・ジュン",
+        "MOON & JEON",
+        "Moon Kyungwon & Jeon Joonho",
+        "문경원 & 전준호"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "muhannad-shono",
+      "key": "people:muhannad-shono",
+      "title": "Muhannad Shono",
+      "path": "/people/muhannad-shono/",
+      "contentHash": "f792c0e171bafbf534223a01a830c4387e701091e751debed1032f28c2c196c5",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "mutek-sarah-mackenzie",
       "key": "people:mutek-sarah-mackenzie",
       "title": "MUTEK (Sarah Mackenzie)",
@@ -2920,6 +3991,40 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "nao-yoshigai",
+      "key": "people:nao-yoshigai",
+      "title": "Nao Yoshigai",
+      "path": "/people/nao-yoshigai/",
+      "contentHash": "6e506b6766c1d3eb370a3227a603ec2ef7ccc432e3c8e5a1d211b19edbb6792d",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "吉開菜央"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "naoki-ishikawa",
+      "key": "people:naoki-ishikawa",
+      "title": "Naoki Ishikawa",
+      "path": "/people/naoki-ishikawa/",
+      "contentHash": "281751ffd98de229a6ad5010c9d80a5f49a5071172753cb233a03548d33566ac",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "石川直樹"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -3053,6 +4158,23 @@
     },
     {
       "type": "people",
+      "id": "nonoka-ban",
+      "key": "people:nonoka-ban",
+      "title": "Nonoka Ban",
+      "path": "/people/nonoka-ban/",
+      "contentHash": "32b7fd31e91a113bae50f0b60a6258ab04aa619c5dc6d7d53dc4f82e06a9375b",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "伴野乃花"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "orm-project",
       "key": "people:orm-project",
       "title": "orm project",
@@ -3078,6 +4200,23 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "people-53fa5354f0db9ac7",
+      "key": "people:people-53fa5354f0db9ac7",
+      "title": "Noriyuki Watanabe",
+      "path": "/people/people-53fa5354f0db9ac7/",
+      "contentHash": "da3a644cd51d56333e1917c4f0afe1fb82ae53342d9eae0f58bd8e2ffb51322c",
+      "summary": "日本のアートプロデューサー、キュレーター。英国留学後、CALM & PUNK GALLERYの企画・渉外などを担当。2020年にベルリンでC.C.P.を立ち上げ、2021年には東京でNOZZA SERVICE株式会社を設立した。現代美術、音楽、ファッション、ストリートカルチャーを横断する文化事業に携わり、異なるコミュニティーを接続する文化的エコシステムの形成を目指している。",
+      "text": "日本のアートプロデューサー、キュレーター。英国留学後、CALM & PUNK GALLERYの企画・渉外などを担当。2020年にベルリンでC.C.P.を立ち上げ、2021年には東京でNOZZA SERVICE株式会社を設立した。現代美術、音楽、ファッション、ストリートカルチャーを横断する文化事業に携わり、異なるコミュニティーを接続する文化的エコシステムの形成を目指している。",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "渡邉憲行"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -3128,6 +4267,23 @@
     },
     {
       "type": "people",
+      "id": "rasmus-munk",
+      "key": "people:rasmus-munk",
+      "title": "Rasmus Munk",
+      "path": "/people/rasmus-munk/",
+      "contentHash": "40fe8f8ac2cdb42ff313d418ed92e18b8af75a4e82955aa07bd58d287f92f40b",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "ラスムス・ムンク"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "raymond-antrobus",
       "key": "people:raymond-antrobus",
       "title": "Raymond Antrobus",
@@ -3158,6 +4314,23 @@
     },
     {
       "type": "people",
+      "id": "rintaro-kotsugai",
+      "key": "people:rintaro-kotsugai",
+      "title": "Rintaro Kotsugai",
+      "path": "/people/rintaro-kotsugai/",
+      "contentHash": "250cf0efdbd5f71cb87cd29650719aad8f5a06d1615dac7c1752dfaf5e24012a",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "小番凛太朗"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "rivca-burns",
       "key": "people:rivca-burns",
       "title": "Rivca Burns",
@@ -3168,6 +4341,23 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "roku-suganuma",
+      "key": "people:roku-suganuma",
+      "title": "Roku Suganuma",
+      "path": "/people/roku-suganuma/",
+      "contentHash": "c8e199ee88cd41038fad7ade26346fb945aeb6246d8afacab0b090da2cb4db98",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "菅沼緑"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -3198,6 +4388,57 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "rui-mizuki",
+      "key": "people:rui-mizuki",
+      "title": "Rui Mizuki",
+      "path": "/people/rui-mizuki/",
+      "contentHash": "edb4b494a02cdfe3a771fa1830f23e797ee9a5d949ecb36d40fb93d2f4a0d97f",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "水木塁"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "ryo-matsumoto",
+      "key": "people:ryo-matsumoto",
+      "title": "Ryo Matsumoto",
+      "path": "/people/ryo-matsumoto/",
+      "contentHash": "cde5037ca8d1862c15a43a65097928564e125b6400231f905ff0f5007c8129e1",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "松本涼"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "ryota-kuwakubo",
+      "key": "people:ryota-kuwakubo",
+      "title": "Ryota Kuwakubo",
+      "path": "/people/ryota-kuwakubo/",
+      "contentHash": "bd1ec0e857edeea84e99b2779c67ee066fa2aad0dbf08ae0dd708fbcc7d04f98",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "クワクボリョウタ"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -3235,6 +4476,55 @@
     },
     {
       "type": "people",
+      "id": "ryuta-iida",
+      "key": "people:ryuta-iida",
+      "title": "Ryuta Iida",
+      "path": "/people/ryuta-iida/",
+      "contentHash": "e027242ee567cd2ad43f4621a425685550d5c6854051f5a0fba3abc7637fdea1",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "飯田竜太"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "s-proski",
+      "key": "people:s-proski",
+      "title": "S. Proski",
+      "path": "/people/s-proski/",
+      "contentHash": "1bb5d386f54ad6a778a6f3bd0f060687fa7599905be4be2170e8a684d5243820",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "saburo-kaizaki",
+      "key": "people:saburo-kaizaki",
+      "title": "Saburo Kaizaki",
+      "path": "/people/saburo-kaizaki/",
+      "contentHash": "d5ed12406ed3c03fcc43fc1c0177f7273df1b7d3c08c9a78656af072ac20ec9b",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "海崎三郎"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "saeborg",
       "key": "people:saeborg",
       "title": "Saeborg",
@@ -3245,6 +4535,57 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "saki-kobayashi",
+      "key": "people:saki-kobayashi",
+      "title": "Saki Kobayashi",
+      "path": "/people/saki-kobayashi/",
+      "contentHash": "03af37fdeb065ff96ff7f418d143bd16537dc2b6bb038315de7a294d27e20cc9",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "小林紗己"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "sakumi-hagiwara",
+      "key": "people:sakumi-hagiwara",
+      "title": "Sakumi Hagiwara",
+      "path": "/people/sakumi-hagiwara/",
+      "contentHash": "c9dd473952b84672493e397a19b3cc8f265603f1ad75317e049ae3ef75b98137",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "萩原朔美"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "sam-falls",
+      "key": "people:sam-falls",
+      "title": "Sam Falls",
+      "path": "/people/sam-falls/",
+      "contentHash": "765898eb68c07301c40e6b97cb5eca4e0df5eb9ca4dd435c12dd7ece4ebe9554",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "サム・フォールズ"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -3282,6 +4623,23 @@
     },
     {
       "type": "people",
+      "id": "seiichi-saito",
+      "key": "people:seiichi-saito",
+      "title": "Seiichi Saito",
+      "path": "/people/seiichi-saito/",
+      "contentHash": "f9e252a4bcc68d5cfaca018522474e545da5913efef79b4477cc2f69e5f1bba7",
+      "summary": "パノラマティクス主宰 株式会社アブストラクトエンジン代表取締役。建築デザインをコロンビア大学建築学科で学び、2006年、株式会社ライゾマティクス（現：株式会社アブストラクトエンジン）を設立。2020年、「CREATIVE ACTION」をテーマに、産官学を越境した地域デザインや都市開発、アートプロジェクトを手がけるデザインコレクティブ「パノラマティクス」を結成。2023-25年度 グッドデザイン賞審査委員長。2024年- Roof Park Project 共創プラットフォーム クリエイティブコンダクター、2025年大阪・関西万博EXPO共創プログラムディレクター。2026年開催のARTE TOKYO（東京国際文化芸術祭）統括プロデューサー",
+      "text": "パノラマティクス主宰　株式会社アブストラクトエンジン代表取締役。建築デザインをコロンビア大学建築学科で学び、2006年、株式会社ライゾマティクス（現：株式会社アブストラクトエンジン）を設立。2020年、「CREATIVE ACTION」をテーマに、産官学を越境した地域デザインや都市開発、アートプロジェクトを手がけるデザインコレクティブ「パノラマティクス」を結成。2023-25年度 グッドデザイン賞審査委員長。2024年- Roof Park Project　共創プラットフォーム　クリエイティブコンダクター、2025年大阪・関西万博EXPO共創プログラムディレクター。2026年開催のARTE TOKYO（東京国際文化芸術祭）統括プロデューサー",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "齋藤精一"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "shiga-lieko",
       "key": "people:shiga-lieko",
       "title": "Shiga Lieko / 志賀理江子",
@@ -3295,6 +4653,23 @@
         "志賀理江子",
         "しがりえこ",
         "Shiga Lieko"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "shu-mochizuki",
+      "key": "people:shu-mochizuki",
+      "title": "Shu Mochizuki",
+      "path": "/people/shu-mochizuki/",
+      "contentHash": "23ad35d6a618214f9f1ff8ab7a2eefa0466f6561aed94b8b00695946e5c284c7",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "望月集"
       ],
       "conceptReading": "",
       "mergedInto": null
@@ -3423,6 +4798,23 @@
     },
     {
       "type": "people",
+      "id": "suzueri",
+      "key": "people:suzueri",
+      "title": "suzueri",
+      "path": "/people/suzueri/",
+      "contentHash": "f3216f4134648edd14e861b74ce02167a3745ab3e04cf31e93f2fd0c2bba0a3c",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "すずえり"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "suzuki-akio",
       "key": "people:suzuki-akio",
       "title": "Suzuki Akio",
@@ -3435,6 +4827,55 @@
       "aliases": [
         "鈴木昭男"
       ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "suzuko-yamada",
+      "key": "people:suzuko-yamada",
+      "title": "Suzuko Yamada",
+      "path": "/people/suzuko-yamada/",
+      "contentHash": "5af5318e3c38a46bbbf427bf6ed1be851a5ed8c1b922869aa1be57ad092b3bf9",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "山田紗子"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "tadashi-kawamata",
+      "key": "people:tadashi-kawamata",
+      "title": "Tadashi Kawamata",
+      "path": "/people/tadashi-kawamata/",
+      "contentHash": "26641bcfaf07d169e16c50e2986a5164bc3d6f7231adab57ff748d503bfb0f41",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "川俣正"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "tahi-saihate-shun-sasaki",
+      "key": "people:tahi-saihate-shun-sasaki",
+      "title": "Tahi Saihate + Shun Sasaki（最果タヒ＋佐々木俊）",
+      "path": "/people/tahi-saihate-shun-sasaki/",
+      "contentHash": "c97ee5bfe921fd787043c0f29a0c9ae07f50542ff3ff9ae498361e2bd90631d8",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -3474,6 +4915,91 @@
     },
     {
       "type": "people",
+      "id": "takahiro-fujita",
+      "key": "people:takahiro-fujita",
+      "title": "Takahiro Fujita",
+      "path": "/people/takahiro-fujita/",
+      "contentHash": "c6427708376de6e4de39476e1cdcf8c1fc849b86912174849553462141e62151",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "藤田貴大"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "takayuki-ohtsuki",
+      "key": "people:takayuki-ohtsuki",
+      "title": "Takayuki Ohtsuki",
+      "path": "/people/takayuki-ohtsuki/",
+      "contentHash": "0870b56612f16c99e9828ed41abe384cae60e24a2ceef718093cfe9f9f21746f",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "大槻孝之"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "takefumi-hamada",
+      "key": "people:takefumi-hamada",
+      "title": "Takefumi Hamada",
+      "path": "/people/takefumi-hamada/",
+      "contentHash": "b10a64cf08ce55ab4ef3ccf5e83a4bfe572ddca48af0393a1b49c2cb4109a014",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "浜田岳文"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "takeshi-tsuchitani",
+      "key": "people:takeshi-tsuchitani",
+      "title": "Takeshi Tsuchitani",
+      "path": "/people/takeshi-tsuchitani/",
+      "contentHash": "63e0a4a676c26c1b22d2a2d56453b1dcde1607c6ce9e0cf621b03fa5532afdf2",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "土谷武"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "takuro-ishii",
+      "key": "people:takuro-ishii",
+      "title": "Takuro Ishii",
+      "path": "/people/takuro-ishii/",
+      "contentHash": "e1fe135bffa08175d02ebc92d23889b8280c5a3631706e6c2fd6b9b708a7f07c",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "石井琢郎"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "tanaka-shintaro",
       "key": "people:tanaka-shintaro",
       "title": "Tanaka Shintaro / 田中信太郎",
@@ -3503,6 +5029,23 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "taro-shinoda",
+      "key": "people:taro-shinoda",
+      "title": "Taro Shinoda",
+      "path": "/people/taro-shinoda/",
+      "contentHash": "76eafe9ce878641635f8851e7849a1c43d9485ec1f233d8463bc698bd93f0dab",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "篠田太郎"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -3550,6 +5093,23 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "tetsuo-azuma",
+      "key": "people:tetsuo-azuma",
+      "title": "Tetsuo Azuma",
+      "path": "/people/tetsuo-azuma/",
+      "contentHash": "c3feef2549e712afc43728172035cfc934eaa15e4c09c70542b30c43ce6b7ea1",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "東鉄雄"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -3868,6 +5428,23 @@
     },
     {
       "type": "people",
+      "id": "yayoi-kusama",
+      "key": "people:yayoi-kusama",
+      "title": "Yayoi Kusama",
+      "path": "/people/yayoi-kusama/",
+      "contentHash": "7654be36f143ba54f91e7879c2febd3ea7771a5f5a674a48559d392c6ba7e602",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "草間彌生"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "yazan-khalili",
       "key": "people:yazan-khalili",
       "title": "Yazan Khalili",
@@ -3878,6 +5455,125 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "yennie-ebihara",
+      "key": "people:yennie-ebihara",
+      "title": "Yennie Ebihara",
+      "path": "/people/yennie-ebihara/",
+      "contentHash": "6ad14637b7d88acb5c85972d4ede90d896cd263a9dd168aa1ae7d08c7ab3cf1e",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "海老原イェニ"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "yo-hirabayashi",
+      "key": "people:yo-hirabayashi",
+      "title": "Yo Hirabayashi",
+      "path": "/people/yo-hirabayashi/",
+      "contentHash": "1228d342de43d1287674444beef86b4a683d942b0ccd9dd10897c76883fec7d4",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "平林洋"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "yoichi-ochiai",
+      "key": "people:yoichi-ochiai",
+      "title": "Yoichi Ochiai",
+      "path": "/people/yoichi-ochiai/",
+      "contentHash": "0189e200950294feb204f83fc96a7afabd78fc56fd853c528462eecffa189fc5",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "落合陽一"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "yoko-terauchi",
+      "key": "people:yoko-terauchi",
+      "title": "Yoko Terauchi",
+      "path": "/people/yoko-terauchi/",
+      "contentHash": "0147892e725968a69483dbc10d951f7e0b1fa8dcf20385a2b69b4f68d0133bf8",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "寺内曜子"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "yoshikazu-yamagata",
+      "key": "people:yoshikazu-yamagata",
+      "title": "Yoshikazu Yamagata",
+      "path": "/people/yoshikazu-yamagata/",
+      "contentHash": "4ad43a942306e9852eb4d4775522caff81c5ab732a706fd79bd601f1f01025d9",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "山縣良和"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "yoshio-shirakawa",
+      "key": "people:yoshio-shirakawa",
+      "title": "Yoshio Shirakawa",
+      "path": "/people/yoshio-shirakawa/",
+      "contentHash": "adf0b64f1ec9bfc496d13c99814f51b6107203de990b51b07f225b37f0f8f59d",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "白川昌生"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "yoshirotten",
+      "key": "people:yoshirotten",
+      "title": "Yoshirotten",
+      "path": "/people/yoshirotten/",
+      "contentHash": "b5ca425f4a852df0bc076e1d7f3561f8ddc31e114388deaed4532015e06ca3a9",
+      "summary": "日本のグラフィックアーティスト、アートディレクター。グラフィックデザインを起点に、光、色彩、映像、音楽、立体造形、空間インスタレーションなど、複数のメディアを横断した表現活動を展開する。自然現象とデジタル技術、物質と非物質の境界を探求し、知覚や身体感覚に働きかける空間を制作している。",
+      "text": "日本のグラフィックアーティスト、アートディレクター。グラフィックデザインを起点に、光、色彩、映像、音楽、立体造形、空間インスタレーションなど、複数のメディアを横断した表現活動を展開する。自然現象とデジタル技術、物質と非物質の境界を探求し、知覚や身体感覚に働きかける空間を制作している。",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "ヨシロットン"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -3909,6 +5605,24 @@
       "conceptStage": null,
       "aliases": [
         "袁方洲"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "yuji-takeoka",
+      "key": "people:yuji-takeoka",
+      "title": "Yuji Takeoka",
+      "path": "/people/yuji-takeoka/",
+      "contentHash": "dda0b2731b0b0be1b1349349ab3eb1d70af1ad6f89f1269e751a81ac890f389c",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "竹岡雄二",
+        "たけおか ゆうじ"
       ],
       "conceptReading": "",
       "mergedInto": null
@@ -3951,6 +5665,23 @@
     },
     {
       "type": "people",
+      "id": "yumiko-tanaka",
+      "key": "people:yumiko-tanaka",
+      "title": "Yumiko Tanaka",
+      "path": "/people/yumiko-tanaka/",
+      "contentHash": "c0d675b1bd082f9500dfed5ad2bf036d0f3d9eb86986d17e770d0158f1bb730a",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "田中悠美子"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "yuri-suzuki",
       "key": "people:yuri-suzuki",
       "title": "Yuri Suzuki",
@@ -3987,6 +5718,40 @@
     },
     {
       "type": "people",
+      "id": "yuriko-sasaoka",
+      "key": "people:yuriko-sasaoka",
+      "title": "Yuriko Sasaoka",
+      "path": "/people/yuriko-sasaoka/",
+      "contentHash": "e0b0cd6a851bb5b3f6486fb492da11e560418cd321748a0e77af5d2d9d0cb2d7",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "笹岡由梨子"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "yusuke-takada",
+      "key": "people:yusuke-takada",
+      "title": "Yusuke Takada",
+      "path": "/people/yusuke-takada/",
+      "contentHash": "7e4b5e4710c3e0b85d904379cfbacbb2d2d630dcd959f018620a8f6774a26270",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "高田裕介"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "zadok-ben-david",
       "key": "people:zadok-ben-david",
       "title": "Zadok Ben-David",
@@ -4016,12 +5781,30 @@
       "mergedInto": null
     },
     {
+      "type": "people",
+      "id": "zhao-yao",
+      "key": "people:zhao-yao",
+      "title": "Zhao Yao",
+      "path": "/people/zhao-yao/",
+      "contentHash": "a4aed399a09ed64e451646f6f0bb96a4c05130b747e067ac19633272fdac5231",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "趙要",
+        "zh: 赵要"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
       "type": "institutions",
       "id": "2121-design-sight",
       "key": "institutions:2121-design-sight",
       "title": "21_21 DESIGN SIGHT",
       "path": "/institutions/2121-design-sight/",
-      "contentHash": "bf44924ef8ebdb2d66b5c7273025a6953323b0cdb7a7cb9df35571f1f7f6dfe1",
+      "contentHash": "9261d6f77509b5de4fdad369925f84f716073024e119c82909df464c3cb5b5cb",
       "summary": "位于东京六本木的设计展览空间，围绕日常生活、设计思考和跨领域创作策划展览与公共活动。",
       "text": "位于东京六本木的设计展览空间，围绕日常生活、设计思考和跨领域创作策划展览与公共活动。",
       "date": "",
@@ -4036,7 +5819,7 @@
       "key": "institutions:acc",
       "title": "ACC",
       "path": "/institutions/acc/",
-      "contentHash": "a2ff6f88ce6734325f08d1fcadd0e25ad3bd7e3b88c3b18af50fcd93454f75af",
+      "contentHash": "177ba5db9da921a23c9969fa5812b493b84381ad5044319772933d4c50f649c4",
       "summary": "位于韩国光州的亚洲文化殿堂（Asia Culture Center），开展展览、表演、研究和跨文化交流项目。",
       "text": "位于韩国光州的亚洲文化殿堂（Asia Culture Center），开展展览、表演、研究和跨文化交流项目。",
       "date": "",
@@ -4051,7 +5834,7 @@
       "key": "institutions:anomaly",
       "title": "ANOMALY",
       "path": "/institutions/anomaly/",
-      "contentHash": "e95899080bb125d0e00c493802262064a43e30d27e29876aadab5489a5b574f8",
+      "contentHash": "a56015be356633ebcc699fe4a9925ffa0a2410452b2fd59cea60694108e6a145",
       "summary": "ANOMALY 是位于日本东京天王洲的当代艺术画廊，以实验性、观念性及跨媒介的艺术实践为主要特色。 不同于以绘画和雕塑销售为中心的传统商业画廊，ANOMALY 尤其关注艺术与社会、政治、历史、身体及空间之间的关系。",
       "text": "ANOMALY 是位于日本东京天王洲的当代艺术画廊，以实验性、观念性及跨媒介的艺术实践为主要特色。\n不同于以绘画和雕塑销售为中心的传统商业画廊，ANOMALY 尤其关注艺术与社会、政治、历史、身体及空间之间的关系。",
       "date": "",
@@ -4066,7 +5849,7 @@
       "key": "institutions:art-basel",
       "title": "Art Basel",
       "path": "/institutions/art-basel/",
-      "contentHash": "98a4a6a57eb17daeac4d1756493e3a1a2bba4be5f398b03c88f10ab2b4b09e11",
+      "contentHash": "f11240ebc48b507d4fb7a97f408339516e8a2f69719d1ec9e14ea26dfcbb0809",
       "summary": "Art Basel 是1970年创立于瑞士巴塞尔的国际现代及当代艺术博览会品牌，由当地三位画廊经营者 Trudl Bruckner、Balz Hilt 和 Ernst Beyeler 共同创立，现隶属于瑞士会展及文化商业集团 MCH Group。 作为全球最具影响力的艺术市场平台之一，Art Basel 通过艺术博览会、策展项目、公共讨论、市场研究及国际合作，连接艺术家、画廊、收藏家、美术馆与文化资本。其影响力不仅体现在艺术品交易，也体现在艺术价值的确立、艺术家的国际流通及全球艺术生态的组织方式。",
       "text": "Art Basel 是1970年创立于瑞士巴塞尔的国际现代及当代艺术博览会品牌，由当地三位画廊经营者 Trudl Bruckner、Balz Hilt 和 Ernst Beyeler 共同创立，现隶属于瑞士会展及文化商业集团 MCH Group。\n\n作为全球最具影响力的艺术市场平台之一，Art Basel 通过艺术博览会、策展项目、公共讨论、市场研究及国际合作，连接艺术家、画廊、收藏家、美术馆与文化资本。其影响力不仅体现在艺术品交易，也体现在艺术价值的确立、艺术家的国际流通及全球艺术生态的组织方式。",
       "date": "",
@@ -4081,7 +5864,7 @@
       "key": "institutions:art-fair-tokyo",
       "title": "東京国際フォーラム",
       "path": "/institutions/art-fair-tokyo/",
-      "contentHash": "db643ca8bccf6329a02c1abd55037a6f9e4e54c70e091efad7d00ad0c86972bd",
+      "contentHash": "212efdad9f67923bd820d491ad5232aa78ee37e19c94e4f1f0a214f76baa49a3",
       "summary": "东京国际论坛是大型会议与文化活动场馆，也是 Art Fair Tokyo 的主要举办地点之一。此记录指场馆而非一个独立美术馆。",
       "text": "东京国际论坛是大型会议与文化活动场馆，也是 Art Fair Tokyo 的主要举办地点之一。此记录指场馆而非一个独立美术馆。",
       "date": "",
@@ -4096,7 +5879,7 @@
       "key": "institutions:art-week-tokyo",
       "title": "Art Week Tokyo (AWT)",
       "path": "/institutions/art-week-tokyo/",
-      "contentHash": "241c56b3a2ed17e0f06111bf2add7a60a5b109bb991b09e8ed4383e682e799ce",
+      "contentHash": "29568f39a4c98bd5549fe76112dadadd9ec3c35869ea772d73418f8267991446",
       "summary": "Art Week Tokyo（AWT，东京艺术周）是以东京全城为场域的年度当代艺术活动，旨在连接日本首都的美术馆、商业画廊、艺术空间及国际艺术网络。2021年试行举办，2022年正式全面展开。 不同于集中于单一会场的艺术博览会，AWT 通过分布式展览、专题策展、影像放映、公共讨论及免费接驳巴士，将城市中原本分散的艺术机构组织为临时性的文化网络，提升东京当代艺术生态的国际可见度与公共可达性。",
       "text": "Art Week Tokyo（AWT，东京艺术周）是以东京全城为场域的年度当代艺术活动，旨在连接日本首都的美术馆、商业画廊、艺术空间及国际艺术网络。2021年试行举办，2022年正式全面展开。\n\n不同于集中于单一会场的艺术博览会，AWT 通过分布式展览、专题策展、影像放映、公共讨论及免费接驳巴士，将城市中原本分散的艺术机构组织为临时性的文化网络，提升东京当代艺术生态的国际可见度与公共可达性。",
       "date": "",
@@ -4114,7 +5897,7 @@
       "key": "institutions:artizon-museum",
       "title": "ARTIZON MUSEUM",
       "path": "/institutions/artizon-museum/",
-      "contentHash": "5e6649d22cad8d343b9c82a4e13afd3e90a0714da515325eab9b29b95107eb19",
+      "contentHash": "9fa61545477c89786dc99892049f2292af922a796c618e833f447d30058f7d2d",
       "summary": "位于东京京桥的美术馆，由石桥财团运营，收藏与展示日本及国际艺术作品。",
       "text": "位于东京京桥的美术馆，由石桥财团运营，收藏与展示日本及国际艺术作品。",
       "date": "",
@@ -4129,7 +5912,7 @@
       "key": "institutions:arts-council-tokyo",
       "title": "Arts Council Tokyo",
       "path": "/institutions/arts-council-tokyo/",
-      "contentHash": "f94248747b0e6b38ac7f3e7e2ff55099d60b91f3b7b9950bec5c5b63e4a233e9",
+      "contentHash": "350305e6a4dd2692920a5f1ac866f6371578f0411a490ca2df61104adf85bc4c",
       "summary": "Arts Council Tokyo 成立于2012年11月1日，是隶属于公益财团法人东京都历史文化财团（Tokyo Metropolitan Foundation for History and Culture）的公共艺术文化支援机构。其设立源于东京艺术文化评议会（東京芸術文化評議会）关于完善东京都文化振兴政策与艺术创作环境的政策讨论，旨在推动东京成为具有国际影响力的艺术文化城市。 2015年，Arts Council Tokyo 与东京文化发信项目室（東京文化発信プロジェクト室）进行组织整合，进一步强化其文化政策实施及艺术项目运营职能。2022年，东京都历史文化财团的企划战略职能亦移交至该机构。 アーツカウンシル東京+1 Arts Council Tokyo 的主要业务涵盖艺术文化资助、艺术项目策划与实施、专业人才培养、国际文化交流、地域文化建设及文化政策调查研究。通过与艺术家、艺术团体、非营利组织、公共文化设施及地方社群合作，机构致力于改善东京的艺术生产环境，促进文化参与及多样化的艺术实践。 其代表性",
       "text": "Arts Council Tokyo 成立于2012年11月1日，是隶属于公益财团法人东京都历史文化财团（Tokyo Metropolitan Foundation for History and Culture）的公共艺术文化支援机构。其设立源于东京艺术文化评议会（東京芸術文化評議会）关于完善东京都文化振兴政策与艺术创作环境的政策讨论，旨在推动东京成为具有国际影响力的艺术文化城市。\n\n2015年，Arts Council Tokyo 与东京文化发信项目室（東京文化発信プロジェクト室）进行组织整合，进一步强化其文化政策实施及艺术项目运营职能。2022年，东京都历史文化财团的企划战略职能亦移交至该机构。\nアーツカウンシル東京+1\n\n\nArts Council Tokyo 的主要业务涵盖艺术文化资助、艺术项目策划与实施、专业人才培养、国际文化交流、地域文化建设及文化政策调查研究。通过与艺术家、艺术团体、非营利组织、公共文化设施及地方社群合作，机构致力于改善东京的艺术生产环境，促进文化参与及多样化的艺术实践。\n\n其代表性项目包括2009年启动的 Tokyo Artpoint Project（東京アートポイント計画），以及围绕艺术项目运营、知识积累与人才培养展开的 Tokyo Art Research Lab（TARL）。这些实践将艺术活动与地域社会、城市空间及长期文化基础设施建设相联系。\nアーツカウンシル東京+2\n\n\n从机构研究的角度来看，Arts Council Tokyo 是考察日本地方政府文化治理、公共艺术资助机制、地域型艺术项目及艺术自主性的重要案例。其作为公共行政体系与艺术实践者之间的中介机构，为研究文化政策如何转化为具体的艺术生产条件，以及公共资金如何影响艺术实践与社会参与，提供了具有代表性的观察对象。\n- 成立时间： 2012年11月1日\n- 所在地： Tokyo, Japan\n- 所属机构： Tokyo Metropolitan Foundation for History and Culture（东京都历史文化财团）\n- 机构类型： 公共文化政策实施机构、艺术资助机构、艺术项目运营机构\n- 官方网站： https://www.artscouncil-tokyo.jp/\n- 相关研究概念： Cultural Policy（文化政策）、Cultural Governance（文化治理）、Public Funding（公共资助）、Cultural Infrastructure（文化基础设施）、Artistic Autonomy（艺术自主性）、Community-based Art（社区艺术）、Institutional Mediation（机构中介）、Cultural Participation（文化参与）",
       "date": "",
@@ -4140,11 +5923,28 @@
     },
     {
       "type": "institutions",
+      "id": "arts-maebashi",
+      "key": "institutions:arts-maebashi",
+      "title": "Arts Maebashi",
+      "path": "/institutions/arts-maebashi/",
+      "contentHash": "807a68e4a5f2cde40b6489ac77cc4f84ed9e9dc9395489339c21a72151008536",
+      "summary": "2013年10月26日に開館した群馬県前橋市の公立美術館。中心市街地の旧商業施設を改修し、現代美術の展覧会、作品収集、地域アートプロジェクト、教育普及活動などを展開する。創造、共有、対話を基本理念とし、美術館内にとどまらず、地域社会と芸術を結びつける文化拠点として活動している。",
+      "text": "2013年10月26日に開館した群馬県前橋市の公立美術館。中心市街地の旧商業施設を改修し、現代美術の展覧会、作品収集、地域アートプロジェクト、教育普及活動などを展開する。創造、共有、対話を基本理念とし、美術館内にとどまらず、地域社会と芸術を結びつける文化拠点として活動している。",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "ja: アーツ前橋"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "institutions",
       "id": "barbican-centre",
       "key": "institutions:barbican-centre",
       "title": "Barbican Centre",
       "path": "/institutions/barbican-centre/",
-      "contentHash": "c7a07faa8da3c0a774da4f9e0a25f1dffd96724c4dd3202ea725f79029094f73",
+      "contentHash": "722ef08fdd92c10d8cda0484c9495f4dabac8994727bee9acb47e26d1e8de299",
       "summary": "Barbican Centre（巴比肯艺术中心） 巴比肯艺术中心（Barbican Centre）是位于英国伦敦金融城的综合性文化艺术机构，于1982年3月3日正式开放，由伦敦金融城市法团（City of London Corporation）创立并提供主要资金支持。 巴比肯艺术中心是伦敦战后城市重建计划的一部分，由建筑事务所 Chamberlin, Powell and Bon 设计，以其代表性的粗野主义（Brutalism）建筑闻名。文化设施与住宅、公共空间及教育设施共同构成巴比肯建筑群（Barbican Estate），体现了战后英国将文化生产、公共生活与城市居住相结合的现代主义城市规划理念。 中心设有美术馆、音乐厅、剧场、电影院、图书馆及温室植物园等设施，长期开展视觉艺术、音乐、舞蹈、戏剧、电影、建筑与设计等跨学科文化项目。通过艺术委托、联合制作、国际机构合作及公共教育活动，推动不同艺术媒介之间的交流，并探索艺术与社会、城市及公众之间的关系。 Barbican+4 - 成立时间： 1982年3月3日",
       "text": "Barbican Centre（巴比肯艺术中心）\n巴比肯艺术中心（Barbican Centre）是位于英国伦敦金融城的综合性文化艺术机构，于1982年3月3日正式开放，由伦敦金融城市法团（City of London Corporation）创立并提供主要资金支持。\n\n巴比肯艺术中心是伦敦战后城市重建计划的一部分，由建筑事务所 Chamberlin, Powell and Bon 设计，以其代表性的粗野主义（Brutalism）建筑闻名。文化设施与住宅、公共空间及教育设施共同构成巴比肯建筑群（Barbican Estate），体现了战后英国将文化生产、公共生活与城市居住相结合的现代主义城市规划理念。\n\n中心设有美术馆、音乐厅、剧场、电影院、图书馆及温室植物园等设施，长期开展视觉艺术、音乐、舞蹈、戏剧、电影、建筑与设计等跨学科文化项目。通过艺术委托、联合制作、国际机构合作及公共教育活动，推动不同艺术媒介之间的交流，并探索艺术与社会、城市及公众之间的关系。\nBarbican+4\n\n- 成立时间： 1982年3月3日（正式开放）\n- 所在地： 英国伦敦\n- 机构类型： 综合性公共文化艺术机构\n- 主要资助方： City of London Corporation\n- 官方网站： https://www.barbican.org.uk/",
       "date": "",
@@ -4159,7 +5959,7 @@
       "key": "institutions:biennale-jatim",
       "title": "Biennale Jatim / 東ジャワビエンナーレ",
       "path": "/institutions/biennale-jatim/",
-      "contentHash": "6007d27136a9c0a8f2ff010f33c63b8c6655b54ad7062e4b293d61ccdb5566bf",
+      "contentHash": "0a8eb151994bb2f1e899f9d546a7fc1ce585cd387bb821a5f3be5bb3c7d0f7f3",
       "summary": "在印度尼西亚东爪哇开展的地区性艺术双年展项目，展览与活动可能分布于多个地点，并不对应单一常设场馆。 ### 相关记录 印度尼西亚东爪哇的双年展项目，相关笔记基于艺术家现场交流记录其分散式组织与资助条件。 ### 关联场馆 **关联场馆：** Pudak Galeri **场馆地址：** Jl. Pahlawan No. 26, Tlogobendung, Bedilan, Gresik, East Java 61113, Indonesia **地址说明：** 这是与该项目相关的场馆信息，不代表活动仅在此处举行；具体到访地点尚未核实。",
       "text": "在印度尼西亚东爪哇开展的地区性艺术双年展项目，展览与活动可能分布于多个地点，并不对应单一常设场馆。\n\n### 相关记录\n\n印度尼西亚东爪哇的双年展项目，相关笔记基于艺术家现场交流记录其分散式组织与资助条件。\n\n### 关联场馆\n\n**关联场馆：** Pudak Galeri  \n**场馆地址：** Jl. Pahlawan No. 26, Tlogobendung, Bedilan, Gresik, East Java 61113, Indonesia  \n**地址说明：** 这是与该项目相关的场馆信息，不代表活动仅在此处举行；具体到访地点尚未核实。",
       "date": "",
@@ -4174,7 +5974,7 @@
       "key": "institutions:british-council",
       "title": "British Council",
       "path": "/institutions/british-council/",
-      "contentHash": "9989ee3967e35013e234f28028bdedbd89f1ac0e6ce09eb69e02fb64fff65d80",
+      "contentHash": "e34325169853ee26752b18b523f1f154f601727e9941954334832951a2313d9a",
       "summary": "British Council（英国文化教育协会） 英国文化教育协会（British Council）成立于1934年，总部位于英国伦敦，是英国负责国际文化交流与教育合作的公共机构。1940年获得皇家特许状（Royal Charter），具有注册慈善机构及非部门公共机构的双重身份，在运营上独立于英国政府，其主管政府部门为英国外交、联邦及发展事务部（FCDO）。 该机构成立于20世纪30年代全球政治与经济局势动荡的背景下，旨在通过文化、教育及语言交流增进英国与其他国家之间的相互理解，并建立长期的国际文化关系。目前，其业务覆盖全球200多个国家和地区，主要资金来源包括英国政府拨款、合作项目、英语教学、语言考试及慈善捐赠。 在艺术与文化领域，British Council 通过国际展览、艺术家交流、跨国联合制作、研究资助及文化机构之间的合作，推动英国艺术与全球文化网络之间的互动。其长期参与威尼斯双年展英国馆的组织工作，也是英国视觉艺术国际传播的重要机构之一。 从文化政策与机构研究的角度来看，British Cou",
       "text": "British Council（英国文化教育协会）\n英国文化教育协会（British Council）成立于1934年，总部位于英国伦敦，是英国负责国际文化交流与教育合作的公共机构。1940年获得皇家特许状（Royal Charter），具有注册慈善机构及非部门公共机构的双重身份，在运营上独立于英国政府，其主管政府部门为英国外交、联邦及发展事务部（FCDO）。\n\n该机构成立于20世纪30年代全球政治与经济局势动荡的背景下，旨在通过文化、教育及语言交流增进英国与其他国家之间的相互理解，并建立长期的国际文化关系。目前，其业务覆盖全球200多个国家和地区，主要资金来源包括英国政府拨款、合作项目、英语教学、语言考试及慈善捐赠。\n\n在艺术与文化领域，British Council 通过国际展览、艺术家交流、跨国联合制作、研究资助及文化机构之间的合作，推动英国艺术与全球文化网络之间的互动。其长期参与威尼斯双年展英国馆的组织工作，也是英国视觉艺术国际传播的重要机构之一。\n\n从文化政策与机构研究的角度来看，British Council 是理解国家文化外交（Cultural Diplomacy）、软实力（Soft Power）、跨国文化流通及公共文化机构治理机制的重要案例。\nBritish Council+4\n\n- 成立时间： 1934年\n- 总部所在地： 英国伦敦\n- 机构类型： 国际文化交流机构、非部门公共机构、注册慈善机构\n- 官方网站： https://www.britishcouncil.org/\n- 相关研究概念： Cultural Diplomacy、Soft Power、Cultural Relations、Transnational Cultural Circulation、Institutional Governance",
       "date": "",
@@ -4189,7 +5989,7 @@
       "key": "institutions:bug",
       "title": "BUG",
       "path": "/institutions/bug/",
-      "contentHash": "3df66d2c0e268f3f341849ce3818095ca0727331c69f8ddb33399f0df41f7f04",
+      "contentHash": "30523c91221d514384d346513a7d81cf5d126e8ff8fd4209fac23ea4ddd53104",
       "summary": "位于东京的艺术空间 BUG，通过展览、交流及支持项目促进艺术创作与公众参与。",
       "text": "位于东京的艺术空间 BUG，通过展览、交流及支持项目促进艺术创作与公众参与。",
       "date": "",
@@ -4204,7 +6004,7 @@
       "key": "institutions:busan-biennale",
       "title": "Busan Museum of Contemporary Art",
       "path": "/institutions/busan-biennale/",
-      "contentHash": "00580b572965a7223ad8ed376a40070fddc754bb61163acfa0333036c670e6c9",
+      "contentHash": "5b160bf6244f434b2e4e1cf4eb73d50107741a7366e1325a3c66037cbc756775",
       "summary": "韩国釜山的国际当代艺术双年展，展览通常分布于多个场馆；此记录指双年展项目及其举办城市。 ### 关联场馆 **关联场馆：** Busan Museum of Contemporary Art **场馆地址：** 1191 Nakdongnam-ro, Saha-gu, Busan 49300, Republic of Korea **关联项目：** Busan Biennale 2026 **地址说明：** 这是与该项目相关的场馆信息，不代表活动仅在此处举行；具体到访地点尚未核实。",
       "text": "韩国釜山的国际当代艺术双年展，展览通常分布于多个场馆；此记录指双年展项目及其举办城市。\n\n### 关联场馆\n\n**关联场馆：** Busan Museum of Contemporary Art  \n**场馆地址：** 1191 Nakdongnam-ro, Saha-gu, Busan 49300, Republic of Korea  \n**关联项目：** Busan Biennale 2026  \n**地址说明：** 这是与该项目相关的场馆信息，不代表活动仅在此处举行；具体到访地点尚未核实。",
       "date": "",
@@ -4219,7 +6019,7 @@
       "key": "institutions:cisternerne",
       "title": "Cisternerne",
       "path": "/institutions/cisternerne/",
-      "contentHash": "3cce658c38734a8d0e3ea5530f8cc30919bbb9c1aaaea12f50b56bbed552198e",
+      "contentHash": "f8d8a542f038e2b7dbfc33423dadd5d9281550c968be39f0ab970e65953d7853",
       "summary": "位于哥本哈根地下旧蓄水设施中的展览空间，以建筑环境和沉浸式当代艺术项目著称。",
       "text": "位于哥本哈根地下旧蓄水设施中的展览空间，以建筑环境和沉浸式当代艺术项目著称。",
       "date": "",
@@ -4234,7 +6034,7 @@
       "key": "institutions:co-berlin",
       "title": "C/O Berlin",
       "path": "/institutions/co-berlin/",
-      "contentHash": "d880cc148267a7160def1bc490c4af6cc40d54a69e97f66f5779b7fdb47524a2",
+      "contentHash": "71aa4b8a6052980620bbfcccc8d2ef2ff6d3fc3695ab704a5a18ebdf9262a146",
       "summary": "柏林的摄影与视觉文化展览机构，持续呈现摄影、影像和当代视觉文化项目。",
       "text": "柏林的摄影与视觉文化展览机构，持续呈现摄影、影像和当代视觉文化项目。",
       "date": "",
@@ -4249,7 +6049,7 @@
       "key": "institutions:culture-station-seoul-284",
       "title": "文化駅ソウル284",
       "path": "/institutions/culture-station-seoul-284/",
-      "contentHash": "053e57a34a1bf5de92fc977160ddb42a2a50fa76225e3d7ccf63974c56d6b7de",
+      "contentHash": "76c1b7d2fa2a5ed98739d271e167fa5fcedea2e7ca7c1444487a60c2e6247e77",
       "summary": "由旧首尔站建筑改造而来的文化空间，举办当代艺术、设计及跨领域展览和活动。",
       "text": "由旧首尔站建筑改造而来的文化空间，举办当代艺术、设计及跨领域展览和活动。",
       "date": "",
@@ -4264,7 +6064,7 @@
       "key": "institutions:curation-fair",
       "title": "kudan house",
       "path": "/institutions/curation-fair/",
-      "contentHash": "ecc70d7464dc15673ee8b8cef17cf9ece3977c1162b7ccd7578c6c2e8a668a9b",
+      "contentHash": "203a51e2e8cf66bac846f937d25b0d3e5916803d681b33f9f999489d8ac4341a",
       "summary": "东京举行的策展／艺术博览会相关活动记录，相关活动可能涉及多个场馆。 ### 关联场馆 **关联场馆：** kudan house **场馆地址：** 1-15-9 Kudankita, Chiyoda-ku, Tokyo 102-0073, Japan **关联项目：** CURATION⇄FAIR Tokyo 2026 **地址说明：** 这是与该项目相关的场馆信息，不代表活动仅在此处举行；具体到访地点尚未核实。",
       "text": "东京举行的策展／艺术博览会相关活动记录，相关活动可能涉及多个场馆。\n\n### 关联场馆\n\n**关联场馆：** kudan house  \n**场馆地址：** 1-15-9 Kudankita, Chiyoda-ku, Tokyo 102-0073, Japan  \n**关联项目：** CURATION⇄FAIR Tokyo 2026  \n**地址说明：** 这是与该项目相关的场馆信息，不代表活动仅在此处举行；具体到访地点尚未核实。",
       "date": "",
@@ -4279,7 +6079,7 @@
       "key": "institutions:design-museum-london",
       "title": "Design Museum (London)",
       "path": "/institutions/design-museum-london/",
-      "contentHash": "30d5f302b9defeccd2bd5c359a015fe2ba83833f7386d570d9d1f20b719e86fd",
+      "contentHash": "efb4d93388c7cc1a0b24af64a34a10f39f19269fa20ab2dd8fa5b9faeeebf7aa",
       "summary": "位于伦敦的设计博物馆，关注工业设计、时尚、建筑与当代设计文化。 ### 相关记录 伦敦设计博物馆，在关于设计展览的笔记中被提及。",
       "text": "位于伦敦的设计博物馆，关注工业设计、时尚、建筑与当代设计文化。\n\n### 相关记录\n\n伦敦设计博物馆，在关于设计展览的笔记中被提及。",
       "date": "",
@@ -4294,7 +6094,7 @@
       "key": "institutions:echigo-tsumari",
       "title": "奴奈川キャンパス",
       "path": "/institutions/echigo-tsumari/",
-      "contentHash": "9a7d82635aade06ff05d1fc8bc8120c0b6d629ba4b2854123c9e8700a5ce9893",
+      "contentHash": "986f75fdf4a0bd5c86860849b11b04b54995b9570e66387ce57ba1d2e31d40ef",
       "summary": "位于新潟县十日町的奴奈川校园，是越后妻有地区艺术活动与空间再利用的相关场所。",
       "text": "位于新潟县十日町的奴奈川校园，是越后妻有地区艺术活动与空间再利用的相关场所。",
       "date": "",
@@ -4305,11 +6105,28 @@
     },
     {
       "type": "institutions",
+      "id": "executive-committee-for-the-tokyo-international-festival-of-arts-and-cultur",
+      "key": "institutions:executive-committee-for-the-tokyo-international-festival-of-arts-and-cultur",
+      "title": "Executive Committee for the Tokyo International Festival of Arts and Culture",
+      "path": "/institutions/executive-committee-for-the-tokyo-international-festival-of-arts-and-cultur/",
+      "contentHash": "0a557e7ea268c4c8de910f1a8bc073cdebb7b45adc8b544109cb5596dfacbc67",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "ja: 公益財団法人東京都歴史文化財団"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "institutions",
       "id": "factory-international",
       "key": "institutions:factory-international",
       "title": "Factory International",
       "path": "/institutions/factory-international/",
-      "contentHash": "bfbfc0c7e78ec7177243ff10aa74e584f8dee11b2a9dcb246623f3d681b27c29",
+      "contentHash": "126562c3970ba988262c2a2167df0cf6098f8203349f444a2acf284e0b263c13",
       "summary": "Factory International 是位于英国曼彻斯特的独立非营利性文化艺术机构，其前身为曼彻斯特国际艺术节（Manchester International Festival，简称 MIF）的运营组织。自2007年首届艺术节举办以来，该机构以原创艺术作品的委托、制作及国际合作为核心。2023年，机构正式更名为 Factory International，名称致敬曼彻斯特具有代表性的独立音乐厂牌 Factory Records，并随着永久性文化设施 Aviva Studios 的开放，从周期性的艺术节运营组织发展为全年开展文化艺术活动的综合性艺术生产机构。 其主要活动场所 Aviva Studios 于2023年10月正式开放，由大都会建筑事务所（Office for Metropolitan Architecture，OMA）的 Ellen van Loon 主导设计。该设施由曼彻斯特市议会主导开发，并获得英国政府及英格兰艺术委员会（Arts Council England）的支持。建筑采用高度灵",
       "text": "Factory International 是位于英国曼彻斯特的独立非营利性文化艺术机构，其前身为曼彻斯特国际艺术节（Manchester International Festival，简称 MIF）的运营组织。自2007年首届艺术节举办以来，该机构以原创艺术作品的委托、制作及国际合作为核心。2023年，机构正式更名为 Factory International，名称致敬曼彻斯特具有代表性的独立音乐厂牌 Factory Records，并随着永久性文化设施 Aviva Studios 的开放，从周期性的艺术节运营组织发展为全年开展文化艺术活动的综合性艺术生产机构。\n\n其主要活动场所 Aviva Studios 于2023年10月正式开放，由大都会建筑事务所（Office for Metropolitan Architecture，OMA）的 Ellen van Loon 主导设计。该设施由曼彻斯特市议会主导开发，并获得英国政府及英格兰艺术委员会（Arts Council England）的支持。建筑采用高度灵活的空间结构，能够容纳大型艺术装置、实验性表演、音乐演出及多媒体艺术项目。\n\nFactory International 的艺术实践涵盖视觉艺术、音乐、舞蹈、戏剧、数字艺术及跨学科创作，尤其强调新作品的委托与生产。除运营双年举办的曼彻斯特国际艺术节外，机构还通过国际联合制作、作品巡演、艺术家发展计划、社区合作及 Factory Academy 职业培训项目，连接地方文化社群与全球艺术生产网络。其运营资金来自公共拨款、企业赞助、慈善捐赠及商业收入等多种渠道。\n\n从机构研究的角度来看，Factory International 是考察艺术节制度转型、后工业城市文化再生、艺术生产基础设施，以及地方文化政策与全球艺术流通之间关系的重要案例。其发展体现了周期性文化事件向常设文化机构转型的过程，也提供了观察公共文化投资、私人资本与艺术机构自主性之间关系的研究对象。\n- 历史起点： 2007年（首届 Manchester International Festival）\n- 现机构名称启用： 2023年\n\n- 相关研究概念： Cultural Infrastructure（文化基础设施）、Urban Regeneration（城市再生）、Post-industrial City（后工业城市）、Festivalisation（节庆化）、Artistic Production（艺术生产）、Cultural Policy（文化政策）、Public–Private Partnership（公私合作）、Transnational Cultural Circulation（跨国文化流通）",
       "date": "",
@@ -4324,7 +6141,7 @@
       "key": "institutions:fukuoka-asian-art-museum",
       "title": "福岡アジア美術館",
       "path": "/institutions/fukuoka-asian-art-museum/",
-      "contentHash": "645efb2f7d86f89b8fca465b2fd92a1212e739c3715a65ea33cd32dc7065051a",
+      "contentHash": "9190b73713f1f9cd864420c6c1f864fb99fda4cd047ce9374a200e69a6f67b3b",
       "summary": "位于福冈博多的美术馆，以亚洲近现代及当代艺术的收藏、展示和交流为特色。",
       "text": "位于福冈博多的美术馆，以亚洲近现代及当代艺术的收藏、展示和交流为特色。",
       "date": "",
@@ -4339,7 +6156,7 @@
       "key": "institutions:gallery-soap",
       "title": "GALLERY SOAP",
       "path": "/institutions/gallery-soap/",
-      "contentHash": "2af9085255191bf33875ed0304101c1c193dca694a6e345408819dca8e4bfe28",
+      "contentHash": "91fb25266be9994c005523abc2ce2cc4b7f6f5b0999e8646ec9d0fe91ba79082",
       "summary": "北九州的独立艺术空间，长期参与地方当代艺术、交流和实验性项目。 ### 相关记录 北九州独立艺术空间，关联北九州国際ビエンナーレ。",
       "text": "北九州的独立艺术空间，长期参与地方当代艺术、交流和实验性项目。\n\n### 相关记录\n\n北九州独立艺术空间，关联北九州国際ビエンナーレ。",
       "date": "",
@@ -4354,7 +6171,7 @@
       "key": "institutions:gero-art-discovery",
       "title": "Gero Art Discovery 2026",
       "path": "/institutions/gero-art-discovery/",
-      "contentHash": "7d2b1386ae481c5e2c235a648d27c5f6630b21a9d693b6155f3121514b38f817",
+      "contentHash": "3cc3c750094e21c1723520090a71369517ee5063c317db0919bb982d2b3c51c2",
       "summary": "岐阜县下吕地区艺术项目的地理记录，涵盖多个地点与现场活动，不是单一机构地址。 ### 关联场馆 **场馆地址：** 〒509-2502 岐阜県下呂市萩原町四美1557-3 **地址说明：** 这是与该项目相关的场馆信息，不代表活动仅在此处举行；具体到访地点尚未核实。",
       "text": "岐阜县下吕地区艺术项目的地理记录，涵盖多个地点与现场活动，不是单一机构地址。\n\n### 关联场馆\n\n**场馆地址：** 〒509-2502 岐阜県下呂市萩原町四美1557-3  \n**地址说明：** 这是与该项目相关的场馆信息，不代表活动仅在此处举行；具体到访地点尚未核实。",
       "date": "",
@@ -4369,7 +6186,7 @@
       "key": "institutions:gwangju-biennale-foundation",
       "title": "Gwangju Biennale Foundation",
       "path": "/institutions/gwangju-biennale-foundation/",
-      "contentHash": "018e94893c6b600ecb769d19de8ff63e2d721634a23134898aa56fe8ce399807",
+      "contentHash": "59e4303f17868a407056fb0f5fb729fd3cb06cf3586450132809526eaea8d671",
       "summary": "光州双年展基金会是韩国光州以当代艺术展览、策展研究、国际文化交流及公共教育为主要活动的非营利艺术机构，也是亚洲历史最悠久的当代艺术双年展的组织者。 其成立背景与1980年五一八光州民主化运动密切相关，旨在通过艺术回应历史创伤、延续民主精神，并建立连接地方社会与国际当代艺术网络的文化平台。 基金会通过双年展、国际合作、研究论坛、公共教育及档案建设，持续探索艺术与历史记忆、民主、人权、社会变革及全球文化交流之间的关系。 以韩国光州为中心举行的国际当代艺术双年展，活动可能涉及多处展览场地。 ### 关联场馆 **场馆地址：** 111 Biennale-ro, Buk-gu, Gwangju 61104, Republic of Korea **地址说明：** 这是与该项目相关的场馆信息，不代表活动仅在此处举行；具体到访地点尚未核实。",
       "text": "光州双年展基金会是韩国光州以当代艺术展览、策展研究、国际文化交流及公共教育为主要活动的非营利艺术机构，也是亚洲历史最悠久的当代艺术双年展的组织者。\n\n其成立背景与1980年五一八光州民主化运动密切相关，旨在通过艺术回应历史创伤、延续民主精神，并建立连接地方社会与国际当代艺术网络的文化平台。\n\n基金会通过双年展、国际合作、研究论坛、公共教育及档案建设，持续探索艺术与历史记忆、民主、人权、社会变革及全球文化交流之间的关系。\n\n以韩国光州为中心举行的国际当代艺术双年展，活动可能涉及多处展览场地。\n\n### 关联场馆\n\n**场馆地址：** 111 Biennale-ro, Buk-gu, Gwangju 61104, Republic of Korea  \n**地址说明：** 这是与该项目相关的场馆信息，不代表活动仅在此处举行；具体到访地点尚未核实。",
       "date": "",
@@ -4386,7 +6203,7 @@
       "key": "institutions:gyre-gallery",
       "title": "GYRE GALLERY",
       "path": "/institutions/gyre-gallery/",
-      "contentHash": "9c92af2a9d5409c6704298058c05dd59eb35daad13e08b11342f37ae012a7719",
+      "contentHash": "1861ccb824faff8cf70218e4e3276bcce66322dab5cd044db18dacfbf5c64218",
       "summary": "位于东京表参道 GYRE 建筑内的展览空间，策划当代艺术、设计与文化项目。",
       "text": "位于东京表参道 GYRE 建筑内的展览空间，策划当代艺术、设计与文化项目。",
       "date": "",
@@ -4401,7 +6218,7 @@
       "key": "institutions:hamburger-bahnhof",
       "title": "Hamburger Bahnhof",
       "path": "/institutions/hamburger-bahnhof/",
-      "contentHash": "e3d2408a49772cf203e31ce1316728f389454fe05b76155bf4b2c689c1d503ff",
+      "contentHash": "f9a3d2318a40480c060d08bd08c754418198e72530031db6dfae7983554027b5",
       "summary": "位于柏林的当代艺术博物馆，使用历史铁路建筑展示当代艺术收藏及专题展览。",
       "text": "位于柏林的当代艺术博物馆，使用历史铁路建筑展示当代艺术收藏及专题展览。",
       "date": "",
@@ -4416,7 +6233,7 @@
       "key": "institutions:hinodecho-waikiki-studio",
       "title": "日ノ出町ワイキキSTUDIO",
       "path": "/institutions/hinodecho-waikiki-studio/",
-      "contentHash": "5801e0a3d187f25c3714654b6aa0ea21da36d13a6f4687d66330ef726030837f",
+      "contentHash": "959ce1f1fe5a4dc24a92604dd15c73a1b9fe9cec4480951d49664b5c7d8c35f2",
       "summary": "横滨日之出町地区的小型表演与文化空间。相关观察涉及其现场创作和社区观众网络。 ### 相关记录 横滨的小型演出空间，此次记录关注低成本制作和观众社群。",
       "text": "横滨日之出町地区的小型表演与文化空间。相关观察涉及其现场创作和社区观众网络。\n\n### 相关记录\n\n横滨的小型演出空间，此次记录关注低成本制作和观众社群。",
       "date": "",
@@ -4431,7 +6248,7 @@
       "key": "institutions:hiroshima-art-prize",
       "title": "ヒロシマ賞 / Hiroshima Art Prize",
       "path": "/institutions/hiroshima-art-prize/",
-      "contentHash": "76ff95a5de0f77ea2db0fdad57de5ee4b8ea7b521b501203fa73703a3d3e3598",
+      "contentHash": "b187826563bdcb0a8b2ead73c8e8ddd9dbdadbc804b07df7cc9caa78e29a3e95",
       "summary": "广岛奖是与广岛市现代美术馆相关的艺术奖项，本条记录的是奖项及其展览，而非独立场馆。 ### 相关记录 广岛市现代美术馆相关的艺术奖项，Mel Chin 和 Alfredo Jaar 分别获奖。 ### 关联场馆 **关联场馆：** Hiroshima City Museum of Contemporary Art **场馆地址：** 〒732-0815 広島県広島市南区比治山公園1-1 **地址说明：** 这是与该项目相关的场馆信息，不代表活动仅在此处举行；具体到访地点尚未核实。",
       "text": "广岛奖是与广岛市现代美术馆相关的艺术奖项，本条记录的是奖项及其展览，而非独立场馆。\n\n### 相关记录\n\n广岛市现代美术馆相关的艺术奖项，Mel Chin 和 Alfredo Jaar 分别获奖。\n\n### 关联场馆\n\n**关联场馆：** Hiroshima City Museum of Contemporary Art  \n**场馆地址：** 〒732-0815 広島県広島市南区比治山公園1-1  \n**地址说明：** 这是与该项目相关的场馆信息，不代表活动仅在此处举行；具体到访地点尚未核实。",
       "date": "",
@@ -4446,7 +6263,7 @@
       "key": "institutions:hiroshima-moca",
       "title": "広島市現代美術館",
       "path": "/institutions/hiroshima-moca/",
-      "contentHash": "5ede4e079bd820e7c8eb477a17eeb280005764633a185e24dbe96ba19f2de913",
+      "contentHash": "57e4abea58a0a9ee045f0557b8d3688c678f2dc4587e85cdf2556d19df79f17f",
       "summary": "广岛市现代美术馆位于比治山公园，展示当代艺术并开展与城市历史相关的项目。",
       "text": "广岛市现代美术馆位于比治山公园，展示当代艺术并开展与城市历史相关的项目。",
       "date": "",
@@ -4461,7 +6278,7 @@
       "key": "institutions:hosoo-gallery",
       "title": "HOSOO GALLERY",
       "path": "/institutions/hosoo-gallery/",
-      "contentHash": "9d99c2334384deea7611b8770a5da85d4e8c87a95ac21560e9026890a413ce77",
+      "contentHash": "8c6360eb60d73eda590073b52ac3436689671e7cfd01930200911e3e0f017806",
       "summary": "位于京都的艺术与工艺展览空间，关注纺织工艺、材料创新与当代艺术之间的联系。",
       "text": "位于京都的艺术与工艺展览空间，关注纺织工艺、材料创新与当代艺术之间的联系。",
       "date": "",
@@ -4476,7 +6293,7 @@
       "key": "institutions:iaf-shop",
       "title": "IAF SHOP*",
       "path": "/institutions/iaf-shop/",
-      "contentHash": "2294a496e2fd766e28b25cda82d054e9a4ef45abf5d4905948f077b127228d43",
+      "contentHash": "3f17d7f9b3699f4f455828879c299a3e83a5a8e71f71f1f109cc4d9bee3e7313",
       "summary": "福冈独立艺术空间 IAF SHOP*，相关观察涉及其艺术家交流、活动组织和独立运营方式。 ### 相关记录 福冈独立艺术空间，相关记录关注其灵活的空间运营模式。",
       "text": "福冈独立艺术空间 IAF SHOP*，相关观察涉及其艺术家交流、活动组织和独立运营方式。\n\n### 相关记录\n\n福冈独立艺术空间，相关记录关注其灵活的空间运营模式。",
       "date": "",
@@ -4491,7 +6308,7 @@
       "key": "institutions:icc",
       "title": "NTT InterCommunication Center (ICC)",
       "path": "/institutions/icc/",
-      "contentHash": "69f88a0c91bdec5159f995b6f0964f826892d66709b24f1e3ff4bf8582206ece",
+      "contentHash": "cb3704aceccff7a71c05a7b774dd256068682b9b251c084d6dff229b34920602",
       "summary": "NTT InterCommunication Center（ICC）位于东京歌剧城，以媒体艺术、科技与文化之间的关系为核心。",
       "text": "NTT InterCommunication Center（ICC）位于东京歌剧城，以媒体艺术、科技与文化之间的关系为核心。",
       "date": "",
@@ -4506,9 +6323,39 @@
       "key": "institutions:institute-of-contemporary-arts-ica",
       "title": "Institute of Contemporary Arts (ICA)",
       "path": "/institutions/institute-of-contemporary-arts-ica/",
-      "contentHash": "6f0a3867b282c6cffdecdcbf99787f77219eac15d4c3744ebda8c8a352b4b4b5",
+      "contentHash": "47bd7636da2e327d94a5d90b1fb2f7da3547783daf1ca88df5cd804efadb6c14",
       "summary": "Institute of Contemporary Arts（ICA）是位于英国伦敦的独立非营利性当代艺术机构，由艺术家、诗人、批评家及文化界人士于1946年发起成立，主要创始人包括艺术家 Roland Penrose、艺术批评家 Herbert Read 等。1968年迁至伦敦 The Mall 的现址。机构诞生于英国战后文化重建的背景下，旨在为先锋艺术实践与实验性思想提供独立的公共空间。 ica.art+2 20世纪50年代，ICA 成为 Independent Group（独立小组）的重要活动基地，对英国波普艺术（Pop Art）的形成产生了深远影响。此后，机构持续参与行为艺术、实验电影、朋克文化及跨学科艺术实践的发展，并为 Francis Bacon、Jean-Michel Basquiat、Cindy Sherman、Tacita Dean 等艺术家提供早期的机构性展示机会。 ICA 的文化项目涵盖当代艺术展览、独立电影、现场表演、实验音乐、出版及公共讨论。不同于以永久收藏为核心的传统美术馆，IC",
       "text": "Institute of Contemporary Arts（ICA）是位于英国伦敦的独立非营利性当代艺术机构，由艺术家、诗人、批评家及文化界人士于1946年发起成立，主要创始人包括艺术家 Roland Penrose、艺术批评家 Herbert Read 等。1968年迁至伦敦 The Mall 的现址。机构诞生于英国战后文化重建的背景下，旨在为先锋艺术实践与实验性思想提供独立的公共空间。\nica.art+2\n\n\n20世纪50年代，ICA 成为 Independent Group（独立小组）的重要活动基地，对英国波普艺术（Pop Art）的形成产生了深远影响。此后，机构持续参与行为艺术、实验电影、朋克文化及跨学科艺术实践的发展，并为 Francis Bacon、Jean-Michel Basquiat、Cindy Sherman、Tacita Dean 等艺术家提供早期的机构性展示机会。\n\nICA 的文化项目涵盖当代艺术展览、独立电影、现场表演、实验音乐、出版及公共讨论。不同于以永久收藏为核心的传统美术馆，ICA 更强调对新兴艺术实践的支持、批判性思想的传播以及不同文化生产形式之间的交流。其运营资金来自公共艺术资助、慈善捐赠、会员制度及商业合作等渠道。\nAbout+2\n\n\n从机构研究的角度来看，ICA 是考察先锋艺术的制度化、艺术机构与亚文化之间的关系，以及非收藏型艺术机构如何参与艺术史叙事与批判性公共领域建构的重要案例。其历史也体现了实验性艺术实践从非主流文化进入主流艺术制度的复杂过程。此段为分析性定位，而非机构官方定义。\n- 成立时间： 1946年（部分官方治理文件记载为1947年）\n- 所在地： 英国伦敦\n- 机构类型： 独立非营利性艺术机构、注册慈善机构、跨学科文化中心\n- 官方网站： https://www.ica.art/\n- 相关研究概念： Avant-garde（先锋艺术）、Institutionalisation（制度化）、Counterculture（反主流文化）、Critical Public Sphere（批判性公共领域）、Experimental Art（实验艺术）、Art Historiography（艺术史书写）、Non-collecting Institution（非收藏型艺术机构）",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "institutions",
+      "id": "institutions-3e3a079cf327c4b4",
+      "key": "institutions:institutions-3e3a079cf327c4b4",
+      "title": "柳瀬荘",
+      "path": "/institutions/institutions-3e3a079cf327c4b4/",
+      "contentHash": "b4e55087e661a4fd4dc3b2334f349c92a9271c7cdddb95d774db9b077eda70ac",
+      "summary": "柳瀬荘は埼玉県所沢市にある、松永安左エ門氏（耳庵）の旧別荘です。昭和23年（1948）3月、当館に寄贈され、その後諸施設の補修や整備が図られつつ現在に至っています。 敷地面積は17,235平方メートル。江戸時代・天保期の民家の特色をよく示すものとして重要文化財に指定されている「黄林閣（おうりんかく）」、書院造りの「斜月亭（しゃげつてい）」と茶室の「久木庵（きゅうぼくあん）」などが残されています。当館の庭園にある茶室春草廬（しゅんそうろ）も、もとはこの柳瀬荘にあったものです。 毎週木曜日、外観のみ無料で公開しています。",
+      "text": "柳瀬荘は埼玉県所沢市にある、松永安左エ門氏（耳庵）の旧別荘です。昭和23年（1948）3月、当館に寄贈され、その後諸施設の補修や整備が図られつつ現在に至っています。\n敷地面積は17,235平方メートル。江戸時代・天保期の民家の特色をよく示すものとして重要文化財に指定されている「黄林閣（おうりんかく）」、書院造りの「斜月亭（しゃげつてい）」と茶室の「久木庵（きゅうぼくあん）」などが残されています。当館の庭園にある茶室春草廬（しゅんそうろ）も、もとはこの柳瀬荘にあったものです。\n毎週木曜日、外観のみ無料で公開しています。",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "institutions",
+      "id": "institutions-5c2f1de3ba2005a8",
+      "key": "institutions:institutions-5c2f1de3ba2005a8",
+      "title": "日本大学芸術学部",
+      "path": "/institutions/institutions-5c2f1de3ba2005a8/",
+      "contentHash": "85e3c71f0cda9b911dd6da5791a526a9884bf3912a10ff412a49297fa6a2fede",
+      "summary": "简称「日藝（Nichigei）」，位于东京都练马区江古田，历史可追溯至1921年成立的日本大学美学科。作为综合性大学中的艺术教育与研究机构，设有摄影、电影、美术、音乐、文艺、戏剧、广播及设计八个学科，强调艺术理论与创作实践的结合，以及不同艺术媒介之间的跨学科交流。",
+      "text": "简称「日藝（Nichigei）」，位于东京都练马区江古田，历史可追溯至1921年成立的日本大学美学科。作为综合性大学中的艺术教育与研究机构，设有摄影、电影、美术、音乐、文艺、戏剧、广播及设计八个学科，强调艺术理论与创作实践的结合，以及不同艺术媒介之间的跨学科交流。",
       "date": "",
       "conceptStage": null,
       "aliases": [],
@@ -4521,7 +6368,7 @@
       "key": "institutions:international-house-of-japan",
       "title": "国際文化会館（International House of Japan）",
       "path": "/institutions/international-house-of-japan/",
-      "contentHash": "93e831536076328b0396328acc542cfc1e2c665ffe30c9424c8804bda7ca5829",
+      "contentHash": "1e0942a0453707c2cf3350004473f961e9402b4f99514af078d98cb80924883e",
       "summary": "位于东京六本木的国际文化会馆，以跨文化交流、学术活动与公共对话为核心。 ### 相关记录 東京・六本木に所在する国際文化会館。",
       "text": "位于东京六本木的国际文化会馆，以跨文化交流、学术活动与公共对话为核心。\n\n### 相关记录\n\n東京・六本木に所在する国際文化会館。",
       "date": "",
@@ -4536,7 +6383,7 @@
       "key": "institutions:jewish-museum-berlin",
       "title": "Jewish Museum Berlin",
       "path": "/institutions/jewish-museum-berlin/",
-      "contentHash": "b2e4ed92ceee5f851790a2cd6bb14d353bbfda0df95c2a4e24742b9d51ecdd0f",
+      "contentHash": "fc1c3b8702300e322a8881c0a2d3d81a8565a284ddcfb243a5a982294929ddf7",
       "summary": "柏林犹太博物馆通过展览、建筑与教育项目讲述德国犹太历史、文化及社会经验。",
       "text": "柏林犹太博物馆通过展览、建筑与教育项目讲述德国犹太历史、文化及社会经验。",
       "date": "",
@@ -4551,7 +6398,7 @@
       "key": "institutions:kitakyushu-international-biennial",
       "title": "北九州国際ビエンナーレ",
       "path": "/institutions/kitakyushu-international-biennial/",
-      "contentHash": "71203264fbeeb15c9e9f7c84e3c93a39b322ac5a6c0f2d224ca4d8dbadec9905",
+      "contentHash": "6acf9948fe79d98b472e2c000e8893cf8e726fe02000d98a4b8692463eedec98",
       "summary": "在北九州开展的国际艺术双年展，涉及地方艺术网络与多个项目地点，不宜按单一美术馆定位。 ### 相关记录 北九州的艺术双年展，笔记提及其「移民」主题及独立艺术网络。 ### 关联场馆 **关联场馆：** GALLERY SOAP **场馆地址：** 〒802-0004 福岡県北九州市小倉北区鍛冶町1-8-23 2F **地址说明：** 这是与该项目相关的场馆信息，不代表活动仅在此处举行；具体到访地点尚未核实。",
       "text": "在北九州开展的国际艺术双年展，涉及地方艺术网络与多个项目地点，不宜按单一美术馆定位。\n\n### 相关记录\n\n北九州的艺术双年展，笔记提及其「移民」主题及独立艺术网络。\n\n### 关联场馆\n\n**关联场馆：** GALLERY SOAP  \n**场馆地址：** 〒802-0004 福岡県北九州市小倉北区鍛冶町1-8-23 2F  \n**地址说明：** 这是与该项目相关的场馆信息，不代表活动仅在此处举行；具体到访地点尚未核实。",
       "date": "",
@@ -4566,7 +6413,7 @@
       "key": "institutions:kw",
       "title": "KW",
       "path": "/institutions/kw/",
-      "contentHash": "1623ce71fa4cfdc22a0196c2e19177719170a687188f0e5cdedd57b7b5bb2f2c",
+      "contentHash": "93a0adba034bd0639bce265d0d833f4f4c6e851bcdb5c6032c8989a5ee70a773",
       "summary": "KW Institute for Contemporary Art 是柏林当代艺术机构，以专题展览和实验性策展项目为特色。",
       "text": "KW Institute for Contemporary Art 是柏林当代艺术机构，以专题展览和实验性策展项目为特色。",
       "date": "",
@@ -4581,7 +6428,7 @@
       "key": "institutions:leeum",
       "title": "Leeum Museum",
       "path": "/institutions/leeum/",
-      "contentHash": "adcd0816f5659896d0cfef7945ff11755f63e38903f0c3b7fb0c5a5a1d0b3f22",
+      "contentHash": "480063f2113ef948bd8fb848967da29fd227b0cb9a989630cd51c9e74fd699aa",
       "summary": "Leeum 美术馆位于首尔汉南洞，展示韩国传统艺术以及韩国与国际现代、当代艺术。",
       "text": "Leeum 美术馆位于首尔汉南洞，展示韩国传统艺术以及韩国与国际现代、当代艺术。",
       "date": "",
@@ -4596,7 +6443,7 @@
       "key": "institutions:m-plus",
       "title": "M+",
       "path": "/institutions/m-plus/",
-      "contentHash": "70a46928cc0a88e74dbb40d25b61dc74a1347ab5a6ef8080530e347627baf6e6",
+      "contentHash": "9f49008e9b0055d5ac46be18e7d29adf48033947f672be89ec571267d52892c6",
       "summary": "位于香港西九文化区的视觉文化博物馆 M+，收藏和展示当代视觉艺术、设计、建筑与流动影像。 ### 相关记录 香港视觉文化博物馆，在亚洲艺术史与机构叙述的比较中被提及。",
       "text": "位于香港西九文化区的视觉文化博物馆 M+，收藏和展示当代视觉艺术、设计、建筑与流动影像。\n\n### 相关记录\n\n香港视觉文化博物馆，在亚洲艺术史与机构叙述的比较中被提及。",
       "date": "",
@@ -4611,7 +6458,7 @@
       "key": "institutions:meet-your-art",
       "title": "寺田倉庫",
       "path": "/institutions/meet-your-art/",
-      "contentHash": "f1b2fab833924f55674761e4d4c955ded789c38edcfb80efaeed4f5e7b9c481c",
+      "contentHash": "29db08503a1fbbb5dbca487fa43ed31d5004adca0c46d64011797e1f097f36fd",
       "summary": "东京天王洲寺田仓库是文化活动与展览场地，曾承办 MEET YOUR ART FESTIVAL 等项目。",
       "text": "东京天王洲寺田仓库是文化活动与展览场地，曾承办 MEET YOUR ART FESTIVAL 等项目。",
       "date": "",
@@ -4626,7 +6473,7 @@
       "key": "institutions:midori-so",
       "title": "MIDORI.so",
       "path": "/institutions/midori-so/",
-      "contentHash": "a664e3de32dc3f22cc1f5a9b71d7a503c01cc904444612c6e72a082056dcb291",
+      "contentHash": "5e463c6371ff468287ebccdbeced4760c5eff17eda7d872a7c1d92b2c51a214a",
       "summary": "MIDORI.so 是东京的创意工作及社群空间，亦参与艺术与设计相关交流活动。",
       "text": "MIDORI.so 是东京的创意工作及社群空间，亦参与艺术与设计相关交流活动。",
       "date": "",
@@ -4641,7 +6488,7 @@
       "key": "institutions:mmca",
       "title": "National Museum of Modern and Contemporary Art (MMCA)",
       "path": "/institutions/mmca/",
-      "contentHash": "890e8a2fa13c5a6f0ee3b780a2ece409d5c94b96f1a3326126f9d53bdb4fc1ad",
+      "contentHash": "21dfbb106a6d64454298add3f3a258a6734cb2c483593034097a7a2f04b23173",
       "summary": "韩国国立现代美术馆（MMCA）的首尔馆，聚焦韩国与国际现代、当代艺术。",
       "text": "韩国国立现代美术馆（MMCA）的首尔馆，聚焦韩国与国际现代、当代艺术。",
       "date": "",
@@ -4656,7 +6503,7 @@
       "key": "institutions:mon-takanawa-the-museum-of-narratives",
       "title": "MoN Takanawa:The Museum of Narratives",
       "path": "/institutions/mon-takanawa-the-museum-of-narratives/",
-      "contentHash": "7230545cd974ec1be4bc86738bddb40a31bfc48738197818b05855973fb5dfdd",
+      "contentHash": "378146771154c53dce32958fe465fb2e22935277badcd6405dc9bc7f057027f4",
       "summary": "MoN Takanawa（モン タカナワ）は、2026年3月28日に東京都港区のTAKANAWA GATEWAY CITY内に開館した複合型文化施設である。一般財団法人JR東日本文化創造財団が企画・運営を担い、日本の文化を100年先の未来へと継承するとともに、新たな文化の創造と発信を目指している。 地上6階・地下3階からなる施設には、展示空間、パフォーマンスホール、ライブラリー、屋上ファームなどが設けられている。現代美術、音楽、舞台芸術、伝統文化、テクノロジーなど、既存のジャンルを横断する実験的なプログラムを展開し、多様な文化や人々が交差する場として構想されている。 一般財団法人JR東日本文化創造財団のプレスリリース+3 - 開館： 2026年3月28日 - 運営： 一般財団法人JR東日本文化創造財団 - 所在地： 東京都港区・TAKANAWA GATEWAY CITY - 公式サイト： https://montakanawa.jp/",
       "text": "MoN Takanawa（モン タカナワ）は、2026年3月28日に東京都港区のTAKANAWA GATEWAY CITY内に開館した複合型文化施設である。一般財団法人JR東日本文化創造財団が企画・運営を担い、日本の文化を100年先の未来へと継承するとともに、新たな文化の創造と発信を目指している。\n\n地上6階・地下3階からなる施設には、展示空間、パフォーマンスホール、ライブラリー、屋上ファームなどが設けられている。現代美術、音楽、舞台芸術、伝統文化、テクノロジーなど、既存のジャンルを横断する実験的なプログラムを展開し、多様な文化や人々が交差する場として構想されている。\n一般財団法人JR東日本文化創造財団のプレスリリース+3\n\n- 開館： 2026年3月28日\n- 運営： 一般財団法人JR東日本文化創造財団\n- 所在地： 東京都港区・TAKANAWA GATEWAY CITY\n- 公式サイト： https://montakanawa.jp/",
       "date": "",
@@ -4671,7 +6518,7 @@
       "key": "institutions:mori-art-museum",
       "title": "森美術館 / Mori Art Museum",
       "path": "/institutions/mori-art-museum/",
-      "contentHash": "2c15c980d6cd6dee5f33e22907a8c22f428d73071cd06e073a24b4abb2744010",
+      "contentHash": "16871ab847d9e01acdb1940a308314ca9ef4a66632fc9792a66e06f3c7623512",
       "summary": "森美术馆位于东京六本木新城森大楼，主要举办国际当代艺术主题展览。 ### 相关记录 东京当代艺术机构；Theaster Gates《Afro-Mingei》曾在此展出。",
       "text": "森美术馆位于东京六本木新城森大楼，主要举办国际当代艺术主题展览。\n\n### 相关记录\n\n东京当代艺术机构；Theaster Gates《Afro-Mingei》曾在此展出。",
       "date": "",
@@ -4686,7 +6533,7 @@
       "key": "institutions:museum-of-contemporary-art-tokyo-mot",
       "title": "Museum of Contemporary Art Tokyo（MOT）",
       "path": "/institutions/museum-of-contemporary-art-tokyo-mot/",
-      "contentHash": "d989fe8e5c2e558ac79b81f756c823f8373022c6d3dfd3e2b8432be03befaafb",
+      "contentHash": "b0123d7ee689f6904f43507090109b0e5fd89e4509905920cc5e601238d8e134",
       "summary": "东京都现代美术馆是日本规模最大的公立当代艺术美术馆之一，以日本战后艺术为核心，开展国内外现代及当代艺术的收藏、保存、研究、展示与公共教育活动。 其收藏体系继承了东京都美术馆约3,000件作品，并自1988年起建立独立的收藏机制，通过系统性收藏国际艺术作品，将日本战后艺术置于全球现代与当代艺术史的语境中。 除绘画、雕塑及装置艺术外，其展览亦涵盖影像、建筑、设计、时尚及跨学科艺术实践。 东京都现代美术馆位于东京清澄白河附近，收藏与呈现日本及国际现代、当代艺术。",
       "text": "东京都现代美术馆是日本规模最大的公立当代艺术美术馆之一，以日本战后艺术为核心，开展国内外现代及当代艺术的收藏、保存、研究、展示与公共教育活动。\n\n其收藏体系继承了东京都美术馆约3,000件作品，并自1988年起建立独立的收藏机制，通过系统性收藏国际艺术作品，将日本战后艺术置于全球现代与当代艺术史的语境中。\n\n除绘画、雕塑及装置艺术外，其展览亦涵盖影像、建筑、设计、时尚及跨学科艺术实践。\n\n东京都现代美术馆位于东京清澄白河附近，收藏与呈现日本及国际现代、当代艺术。",
       "date": "",
@@ -4707,7 +6554,7 @@
       "key": "institutions:national-art-center-tokyo",
       "title": "国立新美術館",
       "path": "/institutions/national-art-center-tokyo/",
-      "contentHash": "0491b37472b4a69370c9ced94d11e164820630db31a22cf34e5a157dd7ade869",
+      "contentHash": "9d14b6bbb7cb09f661ad8dedee08ba8b6934df48e30de6c418aae083c0ccdcb0",
       "summary": "国立新美术馆位于东京六本木，以多种专题展览与艺术活动为特色，不设常设馆藏展。",
       "text": "国立新美术馆位于东京六本木，以多种专题展览与艺术活动为特色，不设常设馆藏展。",
       "date": "",
@@ -4722,7 +6569,7 @@
       "key": "institutions:ota-fine-arts",
       "title": "OTA FINE ARTS",
       "path": "/institutions/ota-fine-arts/",
-      "contentHash": "5440d91017de8f2a8bf76088a1dc9ec3c64d3f853f3ee3ccdabce976a3e6160c",
+      "contentHash": "b19165bd4ef1391aac7ea51eeb6cb2fb11b17c25e0aae83c7249b76a1b698003",
       "summary": "OTA FINE ARTS 是东京当代艺术画廊，代理及展示日本和国际艺术家作品。",
       "text": "OTA FINE ARTS 是东京当代艺术画廊，代理及展示日本和国际艺术家作品。",
       "date": "",
@@ -4737,7 +6584,7 @@
       "key": "institutions:rencontres-arles",
       "title": "Rencontres d’Arles / 阿尔勒国际摄影节",
       "path": "/institutions/rencontres-arles/",
-      "contentHash": "610c73169e1248fe748098daf9397bd9d7260b7fa380270b2cf1a47b3df694dd",
+      "contentHash": "8bcb2266e192f7736b290fa352e4efe5d0a7f6d3a32ca908fb22f4bb51f81747",
       "summary": "法国阿尔勒国际摄影节，以展览、放映和专业交流为核心，项目分布于城市各处场馆。 ### 相关记录 国际摄影节，《まなざしの奇跡》的巡回研究背景之一。 ### 关联场馆 **关联场馆：** Palais de l'Archevêché **场馆地址：** 35 Place de la République, 13200 Arles, France **地址说明：** 这是与该项目相关的场馆信息，不代表活动仅在此处举行；具体到访地点尚未核实。",
       "text": "法国阿尔勒国际摄影节，以展览、放映和专业交流为核心，项目分布于城市各处场馆。\n\n### 相关记录\n\n国际摄影节，《まなざしの奇跡》的巡回研究背景之一。\n\n### 关联场馆\n\n**关联场馆：** Palais de l'Archevêché  \n**场馆地址：** 35 Place de la République, 13200 Arles, France  \n**地址说明：** 这是与该项目相关的场馆信息，不代表活动仅在此处举行；具体到访地点尚未核实。",
       "date": "",
@@ -4752,9 +6599,24 @@
       "key": "institutions:rockbund-art-museum",
       "title": "Rockbund Art Museum",
       "path": "/institutions/rockbund-art-museum/",
-      "contentHash": "9d0290d3bccfb9957b53346dcf66a709ab88fa0892b3d9111d42b28b06370606",
+      "contentHash": "fd1d67684ff1c26639e0bc8e0a352d73cb220cc4621afda1e18da36f6367bef4",
       "summary": "上海外滩美术馆（RAM）是一家位于中国上海的非营利当代艺术机构，于2010年正式开放。美术馆坐落于原上海亚洲文会大楼内，将具有殖民历史背景的建筑转化为当代艺术生产、展示与公共讨论的场所。 其策展实践强调实验性、跨学科研究与知识生产，通过展览、委任创作、公共教育及出版项目，探讨亚洲及全球当代艺术与社会、历史、政治和文化之间的关系。",
       "text": "上海外滩美术馆（RAM）是一家位于中国上海的非营利当代艺术机构，于2010年正式开放。美术馆坐落于原上海亚洲文会大楼内，将具有殖民历史背景的建筑转化为当代艺术生产、展示与公共讨论的场所。\n其策展实践强调实验性、跨学科研究与知识生产，通过展览、委任创作、公共教育及出版项目，探讨亚洲及全球当代艺术与社会、历史、政治和文化之间的关系。",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "institutions",
+      "id": "roof-park-art-fes",
+      "key": "institutions:roof-park-art-fes",
+      "title": "Roof Park Art Fes",
+      "path": "/institutions/roof-park-art-fes/",
+      "contentHash": "0295d4c99ec88c09037bdb006a03bdfcc7d1355c2de122fd469ecdcd46d0a9ba",
+      "summary": "道路としての役割を終えた東京・銀座のKK線（旧東京高速道路）を舞台に開催されたアートフェスティバル。都市インフラの公共空間への転換を目指す。",
+      "text": "道路としての役割を終えた東京・銀座のKK線（旧東京高速道路）を舞台に開催されたアートフェスティバル。都市インフラの公共空間への転換を目指す。",
       "date": "",
       "conceptStage": null,
       "aliases": [],
@@ -4767,7 +6629,7 @@
       "key": "institutions:schaubuehne",
       "title": "Schaubühne",
       "path": "/institutions/schaubuehne/",
-      "contentHash": "51302836eb247d18cc483e29f26a536494f42f5301417fe7e92797761f1558c4",
+      "contentHash": "ab81195c4473446dc2b110b8f96b8f8399978e734887062b559574c09a624487",
       "summary": "Schaubühne 是柏林剧院，以当代戏剧制作、国际合作及导演创作为重要特色。",
       "text": "Schaubühne 是柏林剧院，以当代戏剧制作、国际合作及导演创作为重要特色。",
       "date": "",
@@ -4782,7 +6644,7 @@
       "key": "institutions:seeen",
       "title": "SEEEN",
       "path": "/institutions/seeen/",
-      "contentHash": "97b7988b42fadbbf9d25206a6c3b2adbe7c2fbb9d946582e7b990d326f50ca9f",
+      "contentHash": "2659f54cf0d7d48de9b0c1c1254a39e1ee2cd68cd7b9ca1a9a5103928ddab7ba",
       "summary": "东京的当代文化与展览空间 SEEEN。本档案记录了在此举行的艺术项目。",
       "text": "东京的当代文化与展览空间 SEEEN。本档案记录了在此举行的艺术项目。",
       "date": "",
@@ -4797,7 +6659,7 @@
       "key": "institutions:sema",
       "title": "Seoul Museum of Art (SeMA)",
       "path": "/institutions/sema/",
-      "contentHash": "cc1a638904bd504fc7bf64f29aab65d496a77f2f9a97e3ec8b4f2b4129f19933",
+      "contentHash": "3e2919ba4b78f5ab107d9a63bf249be499f9ec922cab62aa8c16368838703c09",
       "summary": "首尔市立美术馆（SeMA）是由多个场馆组成的市立美术馆体系，此记录以西小门本馆为地址参照。",
       "text": "首尔市立美术馆（SeMA）是由多个场馆组成的市立美术馆体系，此记录以西小门本馆为地址参照。",
       "date": "",
@@ -4812,7 +6674,7 @@
       "key": "institutions:setagaya-art-museum",
       "title": "世田谷美術館",
       "path": "/institutions/setagaya-art-museum/",
-      "contentHash": "ac85b167ab57a8c57a38b35c8ca4987890dae580bbec03ac3d61f8a7394e8c26",
+      "contentHash": "d5fdcecc00f9870bca51a1bd83973115e2d83b6144a015a8d7cba9215d120bb7",
       "summary": "世田谷美术馆位于东京世田谷区，举办美术收藏展、专题展和教育活动。",
       "text": "世田谷美术馆位于东京世田谷区，举办美术收藏展、专题展和教育活动。",
       "date": "",
@@ -4827,7 +6689,7 @@
       "key": "institutions:shibuya-hikarie",
       "title": "渋谷ヒカリエ",
       "path": "/institutions/shibuya-hikarie/",
-      "contentHash": "dfa452bfab40d0ecaca3f49cb85d27db8a9a4160ae333e363272450d589836aa",
+      "contentHash": "a25e35da0713c19e475a29a7556039a2d94ab34ce056611105f8f71062618bdb",
       "summary": "涩谷 Hikarie 是东京的商业与文化综合设施，亦设有举办展览及文化项目的空间。",
       "text": "涩谷 Hikarie 是东京的商业与文化综合设施，亦设有举办展览及文化项目的空间。",
       "date": "",
@@ -4842,7 +6704,7 @@
       "key": "institutions:shugoarts",
       "title": "ShugoArts",
       "path": "/institutions/shugoarts/",
-      "contentHash": "645fdee596cad776ed4d7fb1aae0d5bf376315ba66bf84122bd155909775a5e3",
+      "contentHash": "5677aa309df5b8ea5eddd3965dcfb756d499d385a4814e0bdfbd25df63ae0804",
       "summary": "ShugoArts 是一家于2000年在东京成立的当代艺术商业画廊，由佐谷周吾（Shugo Satani）创立。其发展建立在创始人此前于父亲佐谷和彦经营的佐谷画廊（Satani Gallery）积累的经验之上，延续了日本战后及当代艺术推广的历史脉络。 画廊强调与少数艺术家建立长期合作关系，通过展览策划、艺术家支持及作品流通，为艺术史创造新的价值。近年来亦涉足以20世纪重要艺术作品为中心的二级市场，参与国内外艺术机构的收藏建设。",
       "text": "ShugoArts 是一家于2000年在东京成立的当代艺术商业画廊，由佐谷周吾（Shugo Satani）创立。其发展建立在创始人此前于父亲佐谷和彦经营的佐谷画廊（Satani Gallery）积累的经验之上，延续了日本战后及当代艺术推广的历史脉络。\n\n画廊强调与少数艺术家建立长期合作关系，通过展览策划、艺术家支持及作品流通，为艺术史创造新的价值。近年来亦涉足以20世纪重要艺术作品为中心的二级市场，参与国内外艺术机构的收藏建设。",
       "date": "",
@@ -4857,7 +6719,7 @@
       "key": "institutions:singapore-art-museum",
       "title": "Singapore Art Museum",
       "path": "/institutions/singapore-art-museum/",
-      "contentHash": "616f0f08d8c86551a4c4220e6d6a10108d4f198abe6f98788293b2cca150c2a4",
+      "contentHash": "0ec2417d06cc4e0d610133588398b6e8a3b16aeabf383235f9bd2a22aea1a743",
       "summary": "新加坡美术馆（SAM）以当代艺术为核心，其 Tanjong Pagar Distripark 场地开展展览及公共项目。",
       "text": "新加坡美术馆（SAM）以当代艺术为核心，其 Tanjong Pagar Distripark 场地开展展览及公共项目。",
       "date": "",
@@ -4872,7 +6734,7 @@
       "key": "institutions:skwat",
       "title": "SKWAT",
       "path": "/institutions/skwat/",
-      "contentHash": "0f165e93d559980c10e2971158f900ad7a0cad75d94d21adfcf56c168dc09187",
+      "contentHash": "5f4164076e7fdf5b77b4dd8bf9647fc5318370dda388e3b7dce980b5a06be45c",
       "summary": "SKWAT 是东京的文化及艺术空间项目，涉及书籍、艺术、设计和空间再利用。 SKWAT在东京多个场地开展项目，包括位于亀有的 SKAC；不同活动可能发生于不同场地，所列地址不代表项目的全部地点。 ### 关联场馆 **关联场馆：** SKAC (SKWAT KAMEARI ART CENTRE) **场馆地址：** 東京都葛飾区西亀有3-26-4 **地址说明：** 这是与该项目相关的场馆信息，不代表活动仅在此处举行；具体到访地点尚未核实。",
       "text": "SKWAT 是东京的文化及艺术空间项目，涉及书籍、艺术、设计和空间再利用。\n\nSKWAT在东京多个场地开展项目，包括位于亀有的 SKAC；不同活动可能发生于不同场地，所列地址不代表项目的全部地点。\n\n### 关联场馆\n\n**关联场馆：** SKAC (SKWAT KAMEARI ART CENTRE)  \n**场馆地址：** 東京都葛飾区西亀有3-26-4  \n**地址说明：** 这是与该项目相关的场馆信息，不代表活动仅在此处举行；具体到访地点尚未核实。",
       "date": "",
@@ -4887,7 +6749,7 @@
       "key": "institutions:somerset-house-studios",
       "title": "Somerset House Studios",
       "path": "/institutions/somerset-house-studios/",
-      "contentHash": "b50212837b0a04087baf4e60e209cfcb0f63d107ceb15653deea2606d8daf302",
+      "contentHash": "202006b141b8096963d1202cbee675fec4affd60fc806e6ff0893a7a6b922a33",
       "summary": "Somerset House Studios 成立于2016年10月，位于英国伦敦市中心的 Somerset House，由 Somerset House Trust 设立，是一个以跨学科艺术实践、实验性创作及艺术家发展为核心的文化平台。其空间由原英国税务部门办公场所改造而成，设立背景与伦敦艺术家面临的工作空间短缺及租金上涨问题密切相关。 media.somersethouse.org.uk+2 该平台通过提供补贴性工作室、长期创作支持、艺术家驻留、专业咨询、作品委托及跨机构合作，构建由艺术家、音乐家、表演者、作家、研究者及技术实践者组成的跨学科创作社群。其项目尤其关注新兴技术与艺术实践的结合，并鼓励不同专业领域之间的知识交流与实验性合作。 除支持艺术生产外，Somerset House Studios 还通过展览、现场表演、放映、公共讨论及线上平台 Channel，将艺术研究与创作过程向公众开放。截至2026年成立十周年，该平台已支持超过200位来自不同文化背景的艺术家。 somersethouse.or",
       "text": "Somerset House Studios 成立于2016年10月，位于英国伦敦市中心的 Somerset House，由 Somerset House Trust 设立，是一个以跨学科艺术实践、实验性创作及艺术家发展为核心的文化平台。其空间由原英国税务部门办公场所改造而成，设立背景与伦敦艺术家面临的工作空间短缺及租金上涨问题密切相关。\nmedia.somersethouse.org.uk+2\n\n\n该平台通过提供补贴性工作室、长期创作支持、艺术家驻留、专业咨询、作品委托及跨机构合作，构建由艺术家、音乐家、表演者、作家、研究者及技术实践者组成的跨学科创作社群。其项目尤其关注新兴技术与艺术实践的结合，并鼓励不同专业领域之间的知识交流与实验性合作。\n\n除支持艺术生产外，Somerset House Studios 还通过展览、现场表演、放映、公共讨论及线上平台 Channel，将艺术研究与创作过程向公众开放。截至2026年成立十周年，该平台已支持超过200位来自不同文化背景的艺术家。\nsomersethouse.org.uk+2\n\n\n从机构研究的角度来看，Somerset House Studios 的特点在于将艺术机构的职能从作品展示延伸至艺术生产条件的建设。其运作模式为研究艺术劳动、文化基础设施、跨学科知识生产，以及艺术机构在城市空间与创作社群之间扮演的角色提供了一个重要案例。此段为分析性定位，而非官方定义。\n- 成立时间： 2016年10月\n- 所在地： 英国伦敦\n- 所属机构： Somerset House Trust\n- 机构类型： 实验性艺术生产平台、艺术家驻留及跨学科创作中心\n- 官方网站： Somerset House Studios\n- 相关研究概念： Cultural Infrastructure（文化基础设施）、Artistic Labour（艺术劳动）、Artistic Production（艺术生产）、Interdisciplinarity（跨学科性）、Artist Residency（艺术家驻留）、Knowledge Production（知识生产）、Adaptive Reuse（建筑适应性再利用）",
       "date": "",
@@ -4902,7 +6764,7 @@
       "key": "institutions:space-un",
       "title": "SPACE UN",
       "path": "/institutions/space-un/",
-      "contentHash": "9113e025ddfe7b47cfc0be2cd5f7c1938adf9a68544edebcdf8e394c31d65c53",
+      "contentHash": "64f1db2c02bc1728c1cd6feb7aae4acf62a5cc385dc53cd7ea3f0d3b46768808",
       "summary": "SPACE UN 是东京的展览空间，相关记录涉及其当代艺术展览活动。",
       "text": "SPACE UN 是东京的展览空间，相关记录涉及其当代艺术展览活动。",
       "date": "",
@@ -4917,7 +6779,7 @@
       "key": "institutions:syndicate-takamatsu",
       "title": "SYNDICATE",
       "path": "/institutions/syndicate-takamatsu/",
-      "contentHash": "2bc5ccb7175a2c78649a58fd1e89daa8c1174b5432701748572707b83438eba8",
+      "contentHash": "d957e246e773005f582dc6512ec4aa96b7ae940080ced6698c5f5e0e3aab4061",
       "summary": "SYNDICATE 是位于日本香川县高松市的艺术家运营独立画廊与工作空间，2021年12月成立。空间举办日本国内外艺术家的展览，并销售艺术作品及出版物。 ### 相关记录 艺术家组合 [orm project](/people/orm-project/) 与该空间的运营及展览实践有关。SYNDICATE 是观察日本地方都市中艺术家自主组织、独立空间与跨地区文化交流的案例之一。 **地址：** 〒760-0047 香川県高松市塩屋町9-9 渡辺ビル2F西 **官网：** https://syndicate-tak.com/about",
       "text": "SYNDICATE 是位于日本香川县高松市的艺术家运营独立画廊与工作空间，2021年12月成立。空间举办日本国内外艺术家的展览，并销售艺术作品及出版物。\n\n### 相关记录\n\n艺术家组合 [orm project](/people/orm-project/) 与该空间的运营及展览实践有关。SYNDICATE 是观察日本地方都市中艺术家自主组织、独立空间与跨地区文化交流的案例之一。\n\n**地址：** 〒760-0047 香川県高松市塩屋町9-9 渡辺ビル2F西  \n**官网：** https://syndicate-tak.com/about",
       "date": "",
@@ -4932,7 +6794,7 @@
       "key": "institutions:take-ninagawa",
       "title": "Take Ninagawa",
       "path": "/institutions/take-ninagawa/",
-      "contentHash": "b6afe0ae2551e7d7649fc2dee550b8976c109b8992101fa504dc635fdab22894",
+      "contentHash": "37bb480a4909ff9d1c51f90d3d96f20d7eea2f8497c1caa2657e990a1c655dd7",
       "summary": "Take Ninagawa 是一家位于日本东京东麻布的当代艺术画廊，由蜷川敦子于2008年创立。画廊通过跨世代、跨地域的展览项目，将日本战后实验艺术与当代艺术实践联系起来，同时推动国际艺术家与日本文化语境之间的对话。通过展览、国际艺术博览会及跨机构合作，Take Ninagawa 致力于拓展艺术生产与流通的可能性，并探索能够挑战既有艺术及社会权力结构的新价值。",
       "text": "Take Ninagawa 是一家位于日本东京东麻布的当代艺术画廊，由蜷川敦子于2008年创立。画廊通过跨世代、跨地域的展览项目，将日本战后实验艺术与当代艺术实践联系起来，同时推动国际艺术家与日本文化语境之间的对话。通过展览、国际艺术博览会及跨机构合作，Take Ninagawa 致力于拓展艺术生产与流通的可能性，并探索能够挑战既有艺术及社会权力结构的新价值。",
       "date": "",
@@ -4949,7 +6811,7 @@
       "key": "institutions:thailand-biennale",
       "title": "Pearl Bowl",
       "path": "/institutions/thailand-biennale/",
-      "contentHash": "cc8755b39680637d7a38f8cb7d82fe31b8ca9ffd71a9a969e3c3508313325de3",
+      "contentHash": "6c21525b4cf312c2676501a5bea2fea3ba9e9efb84aa6c8a0bb7a526ba09d634",
       "summary": "泰国双年展的普吉地区活动记录。此项目跨不同场地举行，没有可以代表全部活动的单一街道地址。 ### 关联场馆 **关联场馆：** Pearl Bowl **场馆地址：** 154 Phangnga Road, Talat Yai, Mueang Phuket, Phuket 83000, Thailand **关联项目：** Thailand Biennale, Phuket 2025 **地址说明：** 这是与该项目相关的场馆信息，不代表活动仅在此处举行；具体到访地点尚未核实。",
       "text": "泰国双年展的普吉地区活动记录。此项目跨不同场地举行，没有可以代表全部活动的单一街道地址。\n\n### 关联场馆\n\n**关联场馆：** Pearl Bowl  \n**场馆地址：** 154 Phangnga Road, Talat Yai, Mueang Phuket, Phuket 83000, Thailand  \n**关联项目：** Thailand Biennale, Phuket 2025  \n**地址说明：** 这是与该项目相关的场馆信息，不代表活动仅在此处举行；具体到访地点尚未核实。",
       "date": "",
@@ -4964,7 +6826,7 @@
       "key": "institutions:tokas",
       "title": "Tokyo Arts and Space",
       "path": "/institutions/tokas/",
-      "contentHash": "f69bf24f0c43cc0f2e1a5334dc13e6751ad467860eef92e750c168c4243e3317",
+      "contentHash": "7261cd8647c9c2683bb0f3564423ed1ba3c71b09aa7f0b9f419ca6eeee3897bb",
       "summary": "Tokyo Arts and Space（TOKAS）是东京都运营的艺术支持体系，开展展览、驻留与创作者支持项目，设有多个场所。",
       "text": "Tokyo Arts and Space（TOKAS）是东京都运营的艺术支持体系，开展展览、驻留与创作者支持项目，设有多个场所。",
       "date": "",
@@ -4979,7 +6841,7 @@
       "key": "institutions:tokyo-bunka-kaikan",
       "title": "東京文化会館",
       "path": "/institutions/tokyo-bunka-kaikan/",
-      "contentHash": "4dfb6a37fd19b0a17110a71750ced8f2c05f683d5caa435cc579f03b2e5094fb",
+      "contentHash": "59402c524e385620fcbd19f34e1439359185661175953372597a150e0244c6bb",
       "summary": "东京文化会馆位于上野公园，是音乐会、歌剧、舞蹈及表演艺术的重要场馆。",
       "text": "东京文化会馆位于上野公园，是音乐会、歌剧、舞蹈及表演艺术的重要场馆。",
       "date": "",
@@ -4994,7 +6856,7 @@
       "key": "institutions:tokyo-gendai",
       "title": "パシフィコ横浜",
       "path": "/institutions/tokyo-gendai/",
-      "contentHash": "e6b26d0b18dc6e57fe6be3fe9bf481eb9999138eb67a593ae542de886a21140d",
+      "contentHash": "5b8c03f23b39301506039c9ad69d5d50e9965dca11a51f3b816a64a3d386893d",
       "summary": "横滨国际平和会议场（Pacifico Yokohama）是会议和展会设施，也作为 Tokyo Gendai 艺术博览会的举办场地。",
       "text": "横滨国际平和会议场（Pacifico Yokohama）是会议和展会设施，也作为 Tokyo Gendai 艺术博览会的举办场地。",
       "date": "",
@@ -5009,7 +6871,7 @@
       "key": "institutions:tokyo-metropolitan-theatre",
       "title": "東京芸術劇場",
       "path": "/institutions/tokyo-metropolitan-theatre/",
-      "contentHash": "cc6bf78c3e00285e155351f0c7462f147e3ef2873a00a469da7ac8873c869dab",
+      "contentHash": "7fd5c68049c179f3f5f18e9875e9d99ff9590cc8000396a88a2d9222cfa61bd8",
       "summary": "东京艺术剧场位于池袋，举办戏剧、舞蹈、音乐与跨领域表演。",
       "text": "东京艺术剧场位于池袋，举办戏剧、舞蹈、音乐与跨领域表演。",
       "date": "",
@@ -5020,11 +6882,31 @@
     },
     {
       "type": "institutions",
+      "id": "tokyo-node",
+      "key": "institutions:tokyo-node",
+      "title": "TOKYO NODE",
+      "path": "/institutions/tokyo-node/",
+      "contentHash": "6026644d19251446487cb2ccb6130455a02bf9da510bd6edca8bdd2a3a19116a",
+      "summary": "2023年10月、森ビルが虎ノ門ヒルズ ステーションタワーに開設した複合文化・情報発信拠点。ギャラリー、ホール、研究開発拠点「TOKYO NODE LAB」などで構成され、アート、テクノロジー、エンターテインメント、ビジネスを横断する展覧会や実験的プロジェクトを展開する。都市開発と文化創造を結びつける、新たな文化プラットフォームとして位置づけられる。",
+      "text": "2023年10月、森ビルが虎ノ門ヒルズ ステーションタワーに開設した複合文化・情報発信拠点。ギャラリー、ホール、研究開発拠点「TOKYO NODE LAB」などで構成され、アート、テクノロジー、エンターテインメント、ビジネスを横断する展覧会や実験的プロジェクトを展開する。都市開発と文化創造を結びつける、新たな文化プラットフォームとして位置づけられる。",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "TOKYO NODE",
+        "ja: 東京ノード",
+        "Tokyo Node",
+        "トウキョウノード"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "institutions",
       "id": "tokyo-opera-city",
       "key": "institutions:tokyo-opera-city",
       "title": "東京オペラシティ アートギャラリー",
       "path": "/institutions/tokyo-opera-city/",
-      "contentHash": "d83991504f80e62ed8a1d1d9b3fcf87e536bed2d6cf885db00fe7dfdb388dc9f",
+      "contentHash": "a43105a72fc119484b1f1b5a34ea08f33aca6544ce6e0f66be5a68f619985b6b",
       "summary": "东京歌剧城美术馆位于新宿东京歌剧城，举办现代及当代艺术展览。",
       "text": "东京歌剧城美术馆位于新宿东京歌剧城，举办现代及当代艺术展览。",
       "date": "",
@@ -5039,7 +6921,7 @@
       "key": "institutions:tokyo-photographic-art-museum",
       "title": "東京都写真美術館",
       "path": "/institutions/tokyo-photographic-art-museum/",
-      "contentHash": "c807a870535d9af3d38b19f94b40c4befbc266442ec6190d9745c203224cba58",
+      "contentHash": "781c31ef2a9bce8048bfcb923512d47a989335ac5b3e7df1ed0316e1bcc3e4d2",
       "summary": "东京都写真美术馆位于惠比寿，主要关注摄影与影像艺术的收藏、展览及研究。",
       "text": "东京都写真美术馆位于惠比寿，主要关注摄影与影像艺术的收藏、展览及研究。",
       "date": "",
@@ -5054,7 +6936,7 @@
       "key": "institutions:victoria-and-albert-museum",
       "title": "Victoria and Albert Museum (V&A)",
       "path": "/institutions/victoria-and-albert-museum/",
-      "contentHash": "8f4d236789168e42df8541bc4e49e378fd74f61ec9d3446d15a4613a189dc9a6",
+      "contentHash": "9d211c5c9ebe9882f0c421a9d195c1031d802ac1d02a29f4a4e04a627ddc4c74",
       "summary": "伦敦维多利亚与阿尔伯特博物馆（V&A）以装饰艺术、设计、时尚与视觉文化收藏著称。 ### 相关记录 伦敦设计与艺术文化博物馆，在有关知识展示设计的笔记中被作为比较对象。",
       "text": "伦敦维多利亚与阿尔伯特博物馆（V&A）以装饰艺术、设计、时尚与视觉文化收藏著称。\n\n### 相关记录\n\n伦敦设计与艺术文化博物馆，在有关知识展示设计的笔记中被作为比较对象。",
       "date": "",
@@ -5069,7 +6951,7 @@
       "key": "institutions:waitingroom",
       "title": "WAITINGROOM",
       "path": "/institutions/waitingroom/",
-      "contentHash": "089b868b64b426683b533962e54db7e50b7ade0107f18b41cb1c2b1385c8ac62",
+      "contentHash": "be3984630cd593f2bc596a639e432f0b9b2ccfe98ce3d185e4bdaeeccd94bc33",
       "summary": "WAITINGROOM 是一家位于日本东京的当代艺术商业画廊，由芦川朋子（Tomoko Ashikawa）于2010年秋在惠比寿创立，2017年迁至江户川桥与神乐坂地区。 画廊致力于呈现跨越媒介与形式界限的当代艺术实践，尤其关注性别、身体、记忆、身份认同，以及个人叙事与社会结构之间的关系。同时也重视感官经验、物质性、数字技术与虚拟空间的艺术探索。 其名称意为“候车室／等候室”，体现了画廊试图打破商业艺术空间的进入门槛，为观众、艺术家与画廊经营者创造自然交流的开放环境的理念。",
       "text": "WAITINGROOM 是一家位于日本东京的当代艺术商业画廊，由芦川朋子（Tomoko Ashikawa）于2010年秋在惠比寿创立，2017年迁至江户川桥与神乐坂地区。\n画廊致力于呈现跨越媒介与形式界限的当代艺术实践，尤其关注性别、身体、记忆、身份认同，以及个人叙事与社会结构之间的关系。同时也重视感官经验、物质性、数字技术与虚拟空间的艺术探索。\n其名称意为“候车室／等候室”，体现了画廊试图打破商业艺术空间的进入门槛，为观众、艺术家与画廊经营者创造自然交流的开放环境的理念。",
       "date": "",
@@ -5084,7 +6966,7 @@
       "key": "institutions:waseda-library",
       "title": "早稲田大学",
       "path": "/institutions/waseda-library/",
-      "contentHash": "9da4b81282ced8db4d7d01b053f95cd45c9cb8c08fb95cec598932f0f140feb7",
+      "contentHash": "1b78994bc79439ae81cdb4599f7249b3596db09e966192d72345feded6778180",
       "summary": "早稻田大学是东京的研究与教育机构。这里收录的项目尚未对应到校内的具体展览／活动场所。",
       "text": "早稻田大学是东京的研究与教育机构。这里收录的项目尚未对应到校内的具体展览／活动场所。",
       "date": "",
@@ -5099,7 +6981,7 @@
       "key": "institutions:watari-um-the-watari-museum-of-contemporary-art",
       "title": "WATARI-UM, The Watari Museum of Contemporary Art",
       "path": "/institutions/watari-um-the-watari-museum-of-contemporary-art/",
-      "contentHash": "6e75b2dcb09fed75285548240f9cb39d59dec4d48ec334b5ea143fabc40f2c4a",
+      "contentHash": "7fc932d0e012362a269d2ac29cd343fe7e81f95aa32404dc1a1de883f75ca821",
       "summary": "WATARI-UM 是位于日本东京都涩谷区神宫前的私人当代艺术美术馆，于1990年开馆。其前身为渡边和子（Shizuko Watari）于1972年创立的 Galerie Watari。该画廊长期致力于日本与欧美当代艺术之间的交流，并逐步发展为具有独立策展实践与国际艺术网络的美术馆。 美术馆建筑由瑞士建筑师 Mario Botta（马里奥·博塔）设计，以其几何构成、条纹立面及紧凑的垂直空间结构为特征，是东京城市空间中具有代表性的当代美术馆建筑之一。 其馆藏以创始人和多利志津子（Shizuko Watari）长期收藏的战后当代艺术作品为基础。自画廊时期起，机构便积极向日本介绍 Joseph Beuys、Nam June Paik、Andy Warhol、Keith Haring、Donald Judd 等国际艺术家的实践，在战后日本与欧美当代艺术之间的知识传播和文化交流中发挥了重要作用。 美术馆的展览项目涵盖当代美术、摄影、建筑、设计、影像、行为艺术及社会实践，并通过讲座、工作坊、出版活动及艺术书店 On S",
       "text": "WATARI-UM 是位于日本东京都涩谷区神宫前的私人当代艺术美术馆，于1990年开馆。其前身为渡边和子（Shizuko Watari）于1972年创立的 Galerie Watari。该画廊长期致力于日本与欧美当代艺术之间的交流，并逐步发展为具有独立策展实践与国际艺术网络的美术馆。\n\n美术馆建筑由瑞士建筑师 Mario Botta（马里奥·博塔）设计，以其几何构成、条纹立面及紧凑的垂直空间结构为特征，是东京城市空间中具有代表性的当代美术馆建筑之一。\n\n其馆藏以创始人和多利志津子（Shizuko Watari）长期收藏的战后当代艺术作品为基础。自画廊时期起，机构便积极向日本介绍 Joseph Beuys、Nam June Paik、Andy Warhol、Keith Haring、Donald Judd 等国际艺术家的实践，在战后日本与欧美当代艺术之间的知识传播和文化交流中发挥了重要作用。\n\n美术馆的展览项目涵盖当代美术、摄影、建筑、设计、影像、行为艺术及社会实践，并通过讲座、工作坊、出版活动及艺术书店 On Sundays，将艺术展示与知识传播相结合。其运营具有鲜明的家族经营特征，由和多利家族延续创始人的策展理念与国际艺术网络。\n\n从机构研究的角度来看，WATARI-UM 是考察日本私人美术馆发展、商业画廊向文化机构转型、个人收藏与艺术史叙事之间关系的重要案例。其历史也体现了独立文化机构如何通过长期积累的个人关系、国际艺术网络与策展实践，参与日本当代艺术知识体系的形成，以及在公共文化资助体系之外维持文化生产的可能性与局限。\n- 开馆时间： 1990年9月\n- 历史起点： 1972年，Galerie Watari 成立\n- 创始人： 和多利志津子（1932–2012）\n- 所在地： Tokyo, Japan\n- 建筑设计： Mario Botta\n- 机构类型： 私立当代艺术美术馆\n- 官方网站： https://www.watarium.co.jp/\n- 相关研究概念： Private Museum（私人美术馆）、Institutional Transformation（机构转型）、Curatorial Practice（策展实践）、Art Historiography（艺术史书写）、Transnational Cultural Circulation（跨国文化流通）、Cultural Infrastructure（文化基础设施）、Artistic Autonomy（艺术自主性）",
       "date": "",
@@ -5114,7 +6996,7 @@
       "key": "institutions:what-museum",
       "title": "WHAT MUSEUM",
       "path": "/institutions/what-museum/",
-      "contentHash": "a873b3e6d485467b9eb27d4dc9ee9c1b91f80fc93110cf750f8e63b1fc5a3ef0",
+      "contentHash": "8cdf6ee8fac90e18bab85edee26e06e2d5e87727b0338d290a4b68623ca6f236",
       "summary": "WHAT MUSEUM 位于东京天王洲，展示当代艺术及收藏相关专题项目。",
       "text": "WHAT MUSEUM 位于东京天王洲，展示当代艺术及收藏相关专题项目。",
       "date": "",
@@ -5129,7 +7011,7 @@
       "key": "institutions:yamaguchi-center-for-arts-and-media-ycam",
       "title": "Yamaguchi Center for Arts and Media（YCAM）",
       "path": "/institutions/yamaguchi-center-for-arts-and-media-ycam/",
-      "contentHash": "aa1d8177ce8b889df3bc936b83631f84eb97e7f02513aa4e6baa22a877c162c8",
+      "contentHash": "df8144076f85eaedc397f23492c77826f3ccbc8b051dca25d62aae92d9c8267e",
       "summary": "山口信息艺术中心是日本以媒体艺术、科技研究、跨学科协作及地方社会实践为核心的公共文化机构，集展览空间、剧场、电影院、图书馆和研究实验室于一体。 YCAM区别于传统美术馆的地方，在于其不仅展示艺术作品，也直接参与艺术作品的研究、开发与生产。通过内部研究开发团队 YCAM InterLab，与艺术家、工程师、研究者及地方居民展开长期合作，探索媒体技术在艺术、教育和社会中的应用。",
       "text": "山口信息艺术中心是日本以媒体艺术、科技研究、跨学科协作及地方社会实践为核心的公共文化机构，集展览空间、剧场、电影院、图书馆和研究实验室于一体。\n\nYCAM区别于传统美术馆的地方，在于其不仅展示艺术作品，也直接参与艺术作品的研究、开发与生产。通过内部研究开发团队 YCAM InterLab，与艺术家、工程师、研究者及地方居民展开长期合作，探索媒体技术在艺术、教育和社会中的应用。",
       "date": "",
@@ -5149,7 +7031,7 @@
       "key": "institutions:yokohama-museum",
       "title": "横浜美術館",
       "path": "/institutions/yokohama-museum/",
-      "contentHash": "39542a9d4fdf738e5ed6b1de926e8f3f914af905bdbf5296313d1131840588ca",
+      "contentHash": "d088f4c82d625f5477d23492d432ec92d25db0d318322768979fe1a39e401f3d",
       "summary": "横滨美术馆位于港未来地区，举办收藏展、专题展览及公共教育项目。",
       "text": "横滨美术馆位于港未来地区，举办收藏展、专题展览及公共教育项目。",
       "date": "",
@@ -5214,6 +7096,36 @@
       "contentHash": "a2e52b89e3265c28d725bfe01258a0eae3df630e552e0879e0c0ab3b51433646",
       "summary": "该概念关联的展览与事件。",
       "text": "该概念关联的展览与事件。",
+      "date": "",
+      "conceptStage": "unclassified",
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "concepts",
+      "id": "concepts-8ee9b0463eb6c4b5",
+      "key": "concepts:concepts-8ee9b0463eb6c4b5",
+      "title": "艺术教育",
+      "path": "/concepts/concepts-8ee9b0463eb6c4b5/",
+      "contentHash": "ee16d2e085dce723a259f21197d06a35b248bc770604541e34e28b93da255866",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": "unclassified",
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "concepts",
+      "id": "concepts-bce9849f3ebf314c",
+      "key": "concepts:concepts-bce9849f3ebf314c",
+      "title": "公共空間",
+      "path": "/concepts/concepts-bce9849f3ebf314c/",
+      "contentHash": "ad39f8ae6a1479157c19c25842828fbb9f402bbebe6d87317a1ef8ee4d5eec14",
+      "summary": "",
+      "text": "",
       "date": "",
       "conceptStage": "unclassified",
       "aliases": [],
@@ -5555,6 +7467,18 @@
         {
           "method": "frontmatter",
           "source": "people:hiroyuki-oki",
+          "field": "linkedConcepts"
+        }
+      ]
+    },
+    {
+      "source": "concepts:sound-and-technology",
+      "target": "institutions:tokyo-node",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "institutions:tokyo-node",
           "field": "linkedConcepts"
         }
       ]
@@ -8982,6 +10906,880 @@
       ]
     },
     {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "concepts:concepts-8ee9b0463eb6c4b5",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "concepts:concepts-bce9849f3ebf314c",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "concepts:institutional-studies",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "concepts:site-specificity",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "concepts:sustainability",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "institutions:arts-maebashi",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:alexa-kumiko-hatanaka",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:atsushi-tadokoro",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:ayaka-wada-loloet-loloet",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:carl-stone",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:christophe-charles",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:dot-architects",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:ikuko-harada",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:izumi-aoyagi",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:jim-o-rourke",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:kagami-kigitsu",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:kaho-kogure",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:katsu-naito",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:keiichiro-shibuya",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:ken-ikeda",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:kenichi-obana-toshiaki-ishikura",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:kotaro-sekiguchi",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:lea-embeli",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:martin-margiela",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:micah-silver",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:michael-schumacher",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:mika-ninagawa-with-eim-with-eim",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:mike-abelson",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:mineko-kato-ayako-suwa",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:mirocomachiko",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:nao-yoshigai",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:naoki-ishikawa",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:rasmus-munk",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:ryota-kuwakubo",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:s-proski",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:sakumi-hagiwara",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:sam-falls",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:suzueri",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:suzuko-yamada",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:tadashi-kawamata",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:tahi-saihate-shun-sasaki",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:takahiro-fujita",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:takefumi-hamada",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:tetsuo-azuma",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:yennie-ebihara",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:yoichi-ochiai",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:yoshikazu-yamagata",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:yoshio-shirakawa",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:yumiko-tanaka",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-14-2026",
+      "target": "people:yusuke-takada",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-14-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "concepts:concepts-bce9849f3ebf314c",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "concepts:curatorial-practices",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "concepts:moving-image",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "institutions:executive-committee-for-the-tokyo-international-festival-of-arts-and-cultur",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:abraham-poincheval",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:akiko-miki",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas",
+          "field": "curators"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:akira-tatehata",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas",
+          "field": "curators"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:goat-s-eyes",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:han-ishu",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:haroon-mirza",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:hikotaro-kanehira",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas",
+          "field": "curators"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:ipeh-nur",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:julian-charriere",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:junya-yamamine",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas",
+          "field": "curators"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:katie-paterson",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:kawita-vatanajyankur",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:keita-mori",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:kenta-ishige",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:kimsooja",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:leiko-ikemura",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:mengyuan-huang",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas",
+          "field": "curators"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:moon-kyungwon-jeon-joon",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:muhannad-shono",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:rui-mizuki",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:taro-shinoda",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:yayoi-kusama",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:yuji-takeoka",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:yuriko-sasaoka",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-23-tokyo-atlas",
+      "target": "people:zhao-yao",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-23-tokyo-atlas"
+        }
+      ]
+    },
+    {
       "source": "exhibitions:2026-11-26-nam-june-paik-the-20th-anniversary-of-his-passing",
       "target": "concepts:curatorial-practices",
       "kind": "recorded-link",
@@ -9066,6 +11864,73 @@
         {
           "method": "frontmatter",
           "source": "exhibitions:2026-11-26-nam-june-paik-the-20th-anniversary-of-his-passing"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026",
+      "target": "concepts:concepts-bce9849f3ebf314c",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026",
+      "target": "concepts:curatorial-practices",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026",
+      "target": "institutions:roof-park-art-fes",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026",
+      "target": "people:brian-eno",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026",
+      "target": "people:seiichi-saito",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026",
+          "field": "curators"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026",
+      "target": "people:yoshirotten",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026"
         }
       ]
     },
@@ -9688,6 +12553,381 @@
       ]
     },
     {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "concepts:concepts-8ee9b0463eb6c4b5",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "institutions:institutions-3e3a079cf327c4b4",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "institutions:institutions-5c2f1de3ba2005a8",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:atsushi-hosoi",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:ayaka-furui",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:canon-asayama",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:ding-jianxin",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:jin-xinyang",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:junichi-kurakake",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:kenichi-kanazawa",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:lee-shang-ying",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:li-bochen",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:liu-ruiqi",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:masumi-aono",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:mayuko-yumira",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:mayumi-suzuki",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:nonoka-ban",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:rintaro-kotsugai",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:roku-suganuma",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:ryo-matsumoto",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:ryuta-iida",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:saburo-kaizaki",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:saki-kobayashi",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:shu-mochizuki",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:takayuki-ohtsuki",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:takeshi-tsuchitani",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:takuro-ishii",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:yo-hirabayashi",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-28-11-portail",
+      "target": "people:yoko-terauchi",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-28-11-portail"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-30-exhibitions-aad6a9e7519424f9",
+      "target": "concepts:performance",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-30-exhibitions-aad6a9e7519424f9"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-30-exhibitions-aad6a9e7519424f9",
+      "target": "institutions:tokyo-node",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-30-exhibitions-aad6a9e7519424f9"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-30-exhibitions-aad6a9e7519424f9",
+      "target": "people:ging-st",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-30-exhibitions-aad6a9e7519424f9"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-30-exhibitions-aad6a9e7519424f9",
+      "target": "people:people-53fa5354f0db9ac7",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-30-exhibitions-aad6a9e7519424f9",
+          "field": "curators"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-11-30-exhibitions-aad6a9e7519424f9",
+      "target": "people:yoshirotten",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-11-30-exhibitions-aad6a9e7519424f9"
+        }
+      ]
+    },
+    {
       "source": "institutions:anomaly",
       "target": "people:hiroyuki-oki",
       "kind": "archive-association",
@@ -9796,6 +13036,18 @@
       ]
     },
     {
+      "source": "institutions:tokyo-node",
+      "target": "people:yoshirotten",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "institutions:tokyo-node",
+          "field": "linkedPeople"
+        }
+      ]
+    },
+    {
       "source": "institutions:waitingroom",
       "target": "people:fuyuhiko-takata",
       "kind": "archive-association",
@@ -9829,8 +13081,9 @@
     "people:linda-iha": 2,
     "concepts:queer": 1,
     "people:hiroyuki-oki": 3,
+    "concepts:sound-and-technology": 10,
+    "institutions:tokyo-node": 3,
     "exhibitions:2026-01-07-02": 3,
-    "concepts:sound-and-technology": 9,
     "institutions:hosoo-gallery": 2,
     "people:carsten-nicolai": 1,
     "exhibitions:2026-01-08-03": 4,
@@ -9843,7 +13096,7 @@
     "institutions:icc": 2,
     "people:mikami-seiko": 1,
     "exhibitions:2026-01-24-05": 2,
-    "concepts:curatorial-practices": 13,
+    "concepts:curatorial-practices": 15,
     "institutions:curation-fair": 1,
     "exhibitions:2026-01-24-06": 2,
     "concepts:identity-and-representation": 2,
@@ -9853,17 +13106,17 @@
     "institutions:skwat": 1,
     "people:wolfgang-tillmans": 1,
     "exhibitions:2026-02-08-08": 2,
-    "concepts:moving-image": 3,
+    "concepts:moving-image": 4,
     "institutions:tokyo-photographic-art-museum": 3,
     "exhibitions:2026-02-13-09": 3,
-    "concepts:performance": 9,
+    "concepts:performance": 10,
     "institutions:tokyo-metropolitan-theatre": 2,
     "people:saeborg": 1,
     "exhibitions:2026-02-14-10": 2,
     "concepts:transcultural-studies": 8,
     "institutions:yokohama-museum": 1,
     "exhibitions:2026-03-04-11": 2,
-    "concepts:institutional-studies": 18,
+    "concepts:institutional-studies": 19,
     "institutions:national-art-center-tokyo": 1,
     "exhibitions:2026-03-04-12": 4,
     "institutions:museum-of-contemporary-art-tokyo-mot": 3,
@@ -9898,7 +13151,7 @@
     "institutions:gyre-gallery": 2,
     "people:zadok-ben-david": 1,
     "exhibitions:2026-04-24-24": 2,
-    "concepts:site-specificity": 5,
+    "concepts:site-specificity": 6,
     "institutions:thailand-biennale": 1,
     "exhibitions:2026-04-26-25": 2,
     "institutions:singapore-art-museum": 3,
@@ -9992,7 +13245,7 @@
     "institutions:mmca": 1,
     "people:do-ho-suh": 1,
     "exhibitions:2026-10-27-57": 54,
-    "concepts:sustainability": 1,
+    "concepts:sustainability": 2,
     "institutions:gwangju-biennale-foundation": 1,
     "people:a-k-dolven": 1,
     "people:amanda-heng": 1,
@@ -10109,10 +13362,90 @@
     "people:keiichi-tanaami": 1,
     "people:ken-okiishi": 1,
     "people:x-zhu-nowell": 1,
+    "exhibitions:2026-11-14-2026": 50,
+    "concepts:concepts-8ee9b0463eb6c4b5": 2,
+    "concepts:concepts-bce9849f3ebf314c": 3,
+    "institutions:arts-maebashi": 1,
+    "people:alexa-kumiko-hatanaka": 1,
+    "people:atsushi-tadokoro": 1,
+    "people:ayaka-wada-loloet-loloet": 1,
+    "people:carl-stone": 1,
+    "people:christophe-charles": 1,
+    "people:dot-architects": 1,
+    "people:ikuko-harada": 1,
+    "people:izumi-aoyagi": 1,
+    "people:jim-o-rourke": 1,
+    "people:kagami-kigitsu": 1,
+    "people:kaho-kogure": 1,
+    "people:katsu-naito": 1,
+    "people:keiichiro-shibuya": 1,
+    "people:ken-ikeda": 1,
+    "people:kenichi-obana-toshiaki-ishikura": 1,
+    "people:kotaro-sekiguchi": 1,
+    "people:lea-embeli": 1,
+    "people:martin-margiela": 1,
+    "people:micah-silver": 1,
+    "people:michael-schumacher": 1,
+    "people:mika-ninagawa-with-eim-with-eim": 1,
+    "people:mike-abelson": 1,
+    "people:mineko-kato-ayako-suwa": 1,
+    "people:mirocomachiko": 1,
+    "people:nao-yoshigai": 1,
+    "people:naoki-ishikawa": 1,
+    "people:rasmus-munk": 1,
+    "people:ryota-kuwakubo": 1,
+    "people:s-proski": 1,
+    "people:sakumi-hagiwara": 1,
+    "people:sam-falls": 1,
+    "people:suzueri": 1,
+    "people:suzuko-yamada": 1,
+    "people:tadashi-kawamata": 1,
+    "people:tahi-saihate-shun-sasaki": 1,
+    "people:takahiro-fujita": 1,
+    "people:takefumi-hamada": 1,
+    "people:tetsuo-azuma": 1,
+    "people:yennie-ebihara": 1,
+    "people:yoichi-ochiai": 1,
+    "people:yoshikazu-yamagata": 1,
+    "people:yoshio-shirakawa": 1,
+    "people:yumiko-tanaka": 1,
+    "people:yusuke-takada": 1,
+    "exhibitions:2026-11-23-tokyo-atlas": 29,
+    "institutions:executive-committee-for-the-tokyo-international-festival-of-arts-and-cultur": 1,
+    "people:abraham-poincheval": 1,
+    "people:akiko-miki": 1,
+    "people:akira-tatehata": 1,
+    "people:goat-s-eyes": 1,
+    "people:han-ishu": 1,
+    "people:haroon-mirza": 1,
+    "people:hikotaro-kanehira": 1,
+    "people:ipeh-nur": 1,
+    "people:julian-charriere": 1,
+    "people:junya-yamamine": 1,
+    "people:katie-paterson": 1,
+    "people:kawita-vatanajyankur": 1,
+    "people:keita-mori": 1,
+    "people:kenta-ishige": 1,
+    "people:kimsooja": 1,
+    "people:leiko-ikemura": 1,
+    "people:mengyuan-huang": 1,
+    "people:moon-kyungwon-jeon-joon": 1,
+    "people:muhannad-shono": 1,
+    "people:rui-mizuki": 1,
+    "people:taro-shinoda": 1,
+    "people:yayoi-kusama": 1,
+    "people:yuji-takeoka": 1,
+    "people:yuriko-sasaoka": 1,
+    "people:zhao-yao": 1,
     "exhibitions:2026-11-26-nam-june-paik-the-20th-anniversary-of-his-passing": 8,
     "institutions:arts-council-tokyo": 1,
     "institutions:watari-um-the-watari-museum-of-contemporary-art": 1,
     "people:nam-june-paik": 1,
+    "exhibitions:2026-11-26-tokyo-sky-corridor-kk-roof-park-art-fes-2026": 6,
+    "institutions:roof-park-art-fes": 1,
+    "people:brian-eno": 1,
+    "people:seiichi-saito": 1,
+    "people:yoshirotten": 3,
     "exhibitions:2026-11-27-feel-the-sound-sound-reaches-the-body-before-it-reaches-the-ear": 40,
     "exhibitions:2026-11-27-where-art-and-music-meet-technology-new-possibilities-for-creative-collabor": 17,
     "institutions:barbican-centre": 3,
@@ -10156,6 +13489,38 @@
     "people:jacob-silkin": 1,
     "people:marie-mcpartlin": 1,
     "people:rivca-burns": 1,
+    "exhibitions:2026-11-28-11-portail": 29,
+    "institutions:institutions-3e3a079cf327c4b4": 1,
+    "institutions:institutions-5c2f1de3ba2005a8": 1,
+    "people:atsushi-hosoi": 1,
+    "people:ayaka-furui": 1,
+    "people:canon-asayama": 1,
+    "people:ding-jianxin": 1,
+    "people:jin-xinyang": 1,
+    "people:junichi-kurakake": 1,
+    "people:kenichi-kanazawa": 1,
+    "people:lee-shang-ying": 1,
+    "people:li-bochen": 1,
+    "people:liu-ruiqi": 1,
+    "people:masumi-aono": 1,
+    "people:mayuko-yumira": 1,
+    "people:mayumi-suzuki": 1,
+    "people:nonoka-ban": 1,
+    "people:rintaro-kotsugai": 1,
+    "people:roku-suganuma": 1,
+    "people:ryo-matsumoto": 1,
+    "people:ryuta-iida": 1,
+    "people:saburo-kaizaki": 1,
+    "people:saki-kobayashi": 1,
+    "people:shu-mochizuki": 1,
+    "people:takayuki-ohtsuki": 1,
+    "people:takeshi-tsuchitani": 1,
+    "people:takuro-ishii": 1,
+    "people:yo-hirabayashi": 1,
+    "people:yoko-terauchi": 1,
+    "exhibitions:2026-11-30-exhibitions-aad6a9e7519424f9": 5,
+    "people:ging-st": 1,
+    "people:people-53fa5354f0db9ac7": 1,
     "institutions:anomaly": 1,
     "institutions:art-basel": 1,
     "institutions:take-ninagawa": 1,
