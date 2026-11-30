@@ -144,5 +144,18 @@
       "シャンハイ",
       "しゃんはい"
     ]
+  },
+  "Saitama": {
+    "lon": 139.6456,
+    "lat": 35.8616,
+    "country": "Japan",
+    "aliases": [
+      "埼玉",
+      "埼玉市",
+      "さいたま",
+      "さいたま市",
+      "Saitama City",
+      "Saitama-shi"
+    ]
   }
 }

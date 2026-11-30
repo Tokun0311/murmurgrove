@@ -1,3 +1,4 @@
+// MURMURGROVE_MULTILINGUAL_PARTICIPANTS_V1
 // MURMURGROVE_INSTITUTION_VISITS_V1
 // MURMURGROVE_LATENT_ENCOUNTERS_V1
 /** murmurgrove editor v0.3. Local-only, dependency-free Markdown editor. */
@@ -188,7 +189,7 @@ export async function createEditor({root=path.resolve(here,'..'),port=4317,openB
   let updateQueue=Promise.resolve();
   async function serializeWrite(fn){const prior=updateQueue;let release;updateQueue=new Promise(resolve=>release=resolve);await prior;try{return await fn()}finally{release()}}
   const manager=createRecordManager({root,privateDir,types:[...ALLOWED_TYPES],relations:RELATIONS,requireType,requireSlug,getPaths,splitMd,blocksOf,readFields,renderValue,exists,saveAtomic,sha,syncGraph,apiError});
-  const files={'/':{file:'index.html',mime:'text/html; charset=utf-8'},'/assets/editor.css':{file:'assets/editor.css',mime:'text/css; charset=utf-8'},'/assets/editor.js':{file:'assets/editor.js',mime:'application/javascript; charset=utf-8'},'/assets/bundle-links.mjs':{file:'assets/bundle-links.mjs',mime:'application/javascript; charset=utf-8'},'/assets/people-evidence.mjs':{file:'assets/people-evidence.mjs',mime:'application/javascript; charset=utf-8'},'/assets/research.js':{file:'assets/research.js',mime:'application/javascript; charset=utf-8'}};
+  const files={'/':{file:'index.html',mime:'text/html; charset=utf-8'},'/assets/editor.css':{file:'assets/editor.css',mime:'text/css; charset=utf-8'},'/assets/editor.js':{file:'assets/editor.js',mime:'application/javascript; charset=utf-8'},'/assets/participant-names.mjs':{file:'assets/participant-names.mjs',mime:'application/javascript; charset=utf-8'},'/assets/bundle-links.mjs':{file:'assets/bundle-links.mjs',mime:'application/javascript; charset=utf-8'},'/assets/people-evidence.mjs':{file:'assets/people-evidence.mjs',mime:'application/javascript; charset=utf-8'},'/assets/research.js':{file:'assets/research.js',mime:'application/javascript; charset=utf-8'}};
   async function readCatalog(){
     const entries=await Promise.all(['people','institutions','concepts','exhibitions'].map(t=>recordList(root,t)));
     const cmeta=await readConceptMeta(root);

@@ -1,3 +1,5 @@
+// MURMURGROVE_MULTILINGUAL_PARTICIPANTS_V1
+import {parseParticipantList,planParticipants as planMultilingualParticipants,participantSignature} from './participant-names.mjs';
 // MURMURGROVE_INSTITUTION_VISITS_V1
 // MURMURGROVE_DOCUMENTED_DEFAULT_V1
 // MURMURGROVE_LATENT_ENCOUNTERS_V1
@@ -26,38 +28,15 @@ function warn(text,error=false){
 }
 function clearWarn(){const a=$('alert'),t=$('editor-toast');if(a)a.hidden=true;if(t)t.hidden=true;clearTimeout(v15ToastTimer);}
 function refreshLinkedUI(){for(const node of $('connect-fields').querySelectorAll('[data-field]'))node.refreshLinkedRecords?.();renderBundleReview();refreshV13();}
-function parseParticipantList(raw){
- const text=String(raw||'').replace(/\r\n?/g,'\n').replace(/^\s*(?:participating artists|artists|参展艺术家|参加アーティスト)\s*[:：]\s*/i,'');
- const parts=[];let chunk='',quote='',stack=[];const opens={'(':')','（':'）','[':']','［':'］','【':'】'};
- const close=new Set(Object.values(opens));
- const flush=()=>{const v=chunk.trim().replace(/^\s*(?:[•・●]\s*|\d{1,3}[.)、]\s+)/,'').replace(/\s+/g,' ').trim();chunk='';if(v&&!/^(?:and more|and others|etc\.?|其他|等|ほか|…|\.\.\.)[.!。]?$/i.test(v))parts.push(v);};
- for(const c of text){if(quote){if(c===quote){quote='';}else chunk+=c;continue;}if(c==='"'||c==='“'){quote=c==='“'?'”':'"';continue;}if(opens[c]){stack.push(opens[c]);chunk+=c;continue;}if(close.has(c)){if(stack.pop()!==c)throw Error('Unbalanced brackets / 括号不匹配，请检查名单。');chunk+=c;continue;}if(!stack.length&&/[,，、;；\n\t]/.test(c)){flush();continue;}chunk+=c;}
- if(stack.length||quote)throw Error('Unclosed brackets or quotation marks / 请检查括号或引号。');flush();
- const seen=new Set(),names=[],duplicates=[];for(const name of parts){if(name.length>300)throw Error('One name is too long. Use one participant per line / 单个名称过长，请检查分隔符。');const key=bundleNorm(name);if(!key)continue;if(seen.has(key)){duplicates.push(name);continue;}seen.add(key);names.push(name);}
- if(names.length>300)throw Error('At most 300 names per import / 单批最多 300 个名称。');
- return {names,duplicates};
-}
+
 function participantVariants(row){const f=row.fields||{};return [row.title,row.slug,f.name,f.nativeName,f.reading,f.sortName,...(Array.isArray(f.aliases)?f.aliases:[]),...(Array.isArray(f.alternativeNames)?f.alternativeNames:[])].flatMap(x=>conceptNameVariants([x])).map(bundleNorm).filter(Boolean);}
 function conceptVariants(row){const f=row.fields||{};return [...new Set([...participantVariants(row),...conceptNameVariants([row.title,f.title,f.nativeName,...(f.alternativeNames||[])]).map(bundleNorm)])].filter(Boolean);}
 async function participantId(name){let id=slugify(name);if(id==='new-record'){const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(name.normalize('NFKC').toLowerCase()));id='people-'+Array.from(new Uint8Array(bytes)).slice(0,8).map(b=>b.toString(16).padStart(2,'0')).join('');}return id;}
-async function planParticipants(names,published,pending,drafts,linked){
- const candidates=pending.filter(n=>n.type==='people').map(n=>({slug:n.slug,title:n.name,pending:true}));const all=[...published,...candidates],occupied=new Set(all.map(x=>x.slug)),results=[];const plannedNames=new Set();
- for(const name of names){const key=bundleNorm(name),matches=all.filter(x=>participantVariants(x).includes(key));
-  if(matches.length>1){results.push({name,status:'conflict',note:'多个可能匹配 / Multiple matches: '+matches.map(x=>x.title+' ('+x.slug+')').join(', ')});continue;}
-  if(matches.length===1){const hit=matches[0];results.push({name,slug:hit.slug,title:hit.title,status:linked.includes(hit.slug)?'linked':hit.pending?'staged':'existing'});continue;}
-  const id=await participantId(name),keys=[...new Set([key,bundleNorm(id)])];
-  const draft=drafts.find(x=>x.slug===id||participantVariants(x).includes(key)||participantVariants(x).includes(bundleNorm(id)));
-  if(draft){results.push({name,status:'conflict',note:'另有私人草稿 / Separate private draft: '+draft.title+' ('+draft.slug+')'});continue;}
-  if(occupied.has(id)||keys.some(k=>plannedNames.has(k))||all.some(x=>participantVariants(x).includes(bundleNorm(id)))){results.push({name,status:'conflict',note:'名称或 ID 冲突 / Name or ID conflict: '+id});continue;}
-  occupied.add(id);keys.forEach(k=>plannedNames.add(k));results.push({name,slug:id,title:name,status:'new'});
- }
- return results;
-}
-function participantSignature(rows){return JSON.stringify(rows.map(({name,slug,title,status,note})=>[name,slug,title,status,note]));}
+async function planParticipants(names,published,pending,drafts,linked){return planMultilingualParticipants(names,published,pending,drafts,linked,participantId);}
 function participantImport(box){
  const wrap=el('details','v15-bulk');wrap.append(el('summary','','批量添加艺术家 / Paste participant list'));
- const help=el('p','micro-copy','从官网复制整份名单。支持逗号、分号、换行、顿号。保留括号、& 和合作组合；不需要填写每位艺术家的简介。');
- const input=el('textarea','bundle-input');input.rows=5;input.placeholder='Miyu Hosoi, Evan Ifekoya, Jan St. Werner, …';input.setAttribute('aria-label','Paste participant names');
+ const help=el('p','micro-copy','从官网复制整份名单。支持 Markdown、日英双语（两个顺序）、逗号、分号、换行。片假名读音保留为别名；不推测原文姓名。已有档案不自动改名。');
+ const input=el('textarea','bundle-input');input.rows=5;input.placeholder='- **青野真澄** (Masumi Aono)\n- LIU RUIQI (リュウ ズイキ)';input.setAttribute('aria-label','Paste participant names');
  const sourceLabel=el('label','micro-copy','Participant-list source / 名单来源（网址或书目）');const source=el('input','bundle-input');source.type='text';source.placeholder='Official exhibition page / catalogue';sourceLabel.append(source);
  const preview=el('button','action-link','Preview matches / 预览匹配');preview.type='button';
  const message=el('p','v15-bulk-message');message.setAttribute('role','status');const results=el('div','v15-bulk-results');
@@ -71,7 +50,7 @@ function participantImport(box){
  allButton.onclick=()=>{for(const x of checks)x.check.checked=true;update();};noneButton.onclick=()=>{for(const x of checks)x.check.checked=false;update();};
  async function freshPlan(list){const [p,d]=await Promise.all([api('/api/records?type=people'),api('/api/drafts?type=people')]);state.lists.people=p.items||[];return planParticipants(list,state.lists.people,state.pendingNodes,d.items||[],state.fields.artists||[]);}
  function show(){results.replaceChildren();checks=[];const counts={existing:0,staged:0,linked:0,new:0,conflict:0};const labels={existing:'已有 / Existing',staged:'已暂存 / Staged',linked:'已关联 / Linked',new:'新候选 / New',conflict:'冲突 / Check'};
-  for(const row of rows){counts[row.status]++;const line=el('label','v15-bulk-row');line.dataset.status=row.status;const check=el('input');check.type='checkbox';check.disabled=row.status==='conflict'||(row.status==='linked'&&(state.fields.documentedArtists||[]).includes(row.slug));check.checked=!check.disabled;const label=el('div','v15-bulk-name');label.append(el('strong','',row.name));if(row.title&&row.title!==row.name)label.append(el('small','',`→ ${row.title}`));if(row.note)label.append(el('small','',row.note));line.append(check,label,el('span','v15-match-status',labels[row.status]));results.append(line);if(!check.disabled){checks.push({row,check});check.onchange=update;}}
+  for(const row of rows){counts[row.status]++;const line=el('label','v15-bulk-row');line.dataset.status=row.status;const check=el('input');check.type='checkbox';check.disabled=row.status==='conflict'||(row.status==='linked'&&(state.fields.documentedArtists||[]).includes(row.slug));check.checked=!check.disabled;const label=el('div','v15-bulk-name');label.append(el('strong','',row.name));if(row.nativeName)label.append(el('small','',`Native name / 原文：${row.nativeName}`));if(row.alternativeNames?.length)label.append(el('small','',`Aliases / 别名：${row.alternativeNames.join(' · ')}`));if(row.status==='existing'||row.status==='linked'||row.status==='staged')label.append(el('small','','Existing names are preserved / 保留已有姓名'));if(row.title&&row.title!==row.name)label.append(el('small','',`→ ${row.title}`));if(row.note)label.append(el('small','',row.note));line.append(check,label,el('span','v15-match-status',labels[row.status]));results.append(line);if(!check.disabled){checks.push({row,check});check.onchange=update;}}
   message.textContent=`${rows.length} 个名称 · ${counts.existing} 已有 · ${counts.new} 新候选 · ${counts.linked+counts.staged} 已关联或暂存 · ${counts.conflict} 需处理 · ${parsed.duplicates.length} 重复输入已去重。`;
   controls.hidden=false;update();}
  preview.onclick=async()=>{reset();const id=run;record=state.fields;preview.disabled=true;try{const p=parseParticipantList(input.value);if(!p.names.length)throw Error('Paste at least one participant name / 请粘贴名单。');const plan=await freshPlan(p.names);if(id!==run||record!==state.fields||!wrap.isConnected)return;parsed=p;rows=plan;show();}catch(e){if(id===run)message.textContent=e.message;}finally{if(id===run)preview.disabled=false;}};
@@ -81,7 +60,7 @@ function participantImport(box){
   if(participantSignature(latest)!==participantSignature(rows)){rows=latest;show();message.textContent+=' 档案状态已变化，请重新核对后再添加。';return;}
   const incoming=chosen.filter(r=>r.status==='new');if(state.pendingNodes.length+incoming.length>200)throw Error('每篇展览最多暂存 200 个新档案 / Up to 200 new linked records per Exhibition.');
   // All validated before mutation. Names only; no invented biographies or automatic approval.
-  state.pendingNodes.push(...incoming.map(r=>({type:'people',slug:r.slug,name:r.name,body:'',kind:'other',reviewed:false})));
+  state.pendingNodes.push(...incoming.map(r=>({type:'people',slug:r.slug,name:r.name,nativeName:r.nativeName||'',alternativeNames:r.alternativeNames||[],body:'',kind:'other',reviewed:false})));
   for(const r of chosen){bundleLink('artists',r.slug);bundleLink('documentedArtists',r.slug);}state.fields.participantSources=[...new Set([...(state.fields.participantSources||[]),citation])];if($('field-participantSources'))$('field-participantSources').value=state.fields.participantSources.join('\n');setDirty();refreshLinkedUI();const added=new Set(chosen.map(r=>r.name));rows=rows.map(r=>added.has(r.name)?{...r,status:'linked'}:r);show();for(const x of checks)x.check.checked=false;update();
   warn(`Added ${chosen.length} participants / 已添加 ${chosen.length} 项关联 · ${incoming.length} new names need review / 个新名称待审核（发布区）。`);
  }catch(e){if(id===run)message.textContent=e.message;}finally{if(id===run){preview.disabled=false;update();}}};
@@ -268,10 +247,10 @@ function associationEditor(type,record,onChange){
 function renderBundleReview(){
  const pane=$('bundle-review');const open=new Map([...pane.querySelectorAll('[data-node-key]')].map(row=>[row.dataset.nodeKey,[...row.querySelectorAll('details')].map(d=>d.open)]));pane.replaceChildren();pane.hidden=!state.pendingNodes.length;if(pane.hidden)return;
  pane.append(el('h3','',`New linked records · ${state.pendingNodes.length}`),el('p','micro-copy','新档案与当前档案一起暂存，包括二级关联。仅审核确认可公开的内容；恢复的独立草稿保留原副本。'));
- const eligible=()=>state.pendingNodes.filter(n=>state.type==='exhibitions'&&(state.fields.artists||[]).includes(n.slug)&&n.type==='people'&&!n.sourceDraftHash&&!n.reviewed&&!n.body.trim()&&!n.nativeName&&!(n.alternativeNames||[]).length&&!Object.values(n.profile||{}).some(v=>Array.isArray(v)?v.length:!!v)&&!['linkedInstitutions','linkedPeople','linkedExhibitions','linkedConcepts','linkedWriting'].some(k=>(n[k]||[]).length)&&isBundleLinked(n));
+ const eligible=()=>state.pendingNodes.filter(n=>state.type==='exhibitions'&&(state.fields.artists||[]).includes(n.slug)&&n.type==='people'&&!n.sourceDraftHash&&!n.reviewed&&!n.body.trim()&&!Object.values(n.profile||{}).some(v=>Array.isArray(v)?v.length:!!v)&&!['linkedInstitutions','linkedPeople','linkedExhibitions','linkedConcepts','linkedWriting'].some(k=>(n[k]||[]).length)&&isBundleLinked(n));
  const reviewTools=el('div','v15-review-tools'),approveAll=el('button','action-link','Review all name-only participants / 批量审核仅姓名的参展者');approveAll.type='button';approveAll.disabled=!eligible().length;
- approveAll.onclick=()=>{const list=eligible();if(!list.length)return;if(!window.confirm(`Confirm that you have checked these ${list.length} participant names, their identity/type and participation against the source, and approve these name-only records for public use?\n\n${list.map(n=>n.name).join('\n')}\n\n确认已核对以上名单及参展关系，同意公开仅姓名的档案。此操作不会发布，也不会审核含简介的记录。`))return;for(const n of list)n.reviewed=true;setDirty();renderBundleReview();refreshV13();warn(`Reviewed ${list.length} name-only participants / 已审核 ${list.length} 个仅姓名的参展者。尚未发布。`);};reviewTools.append(approveAll);pane.append(reviewTools);const reviewList=el('div','v15-review-list');pane.append(reviewList);
- for(const n of state.pendingNodes){const row=el('section','bundle-node v15-review-row');row.dataset.nodeKey=refKey(n);row.append(el('strong','',n.name),el('small','micro-copy',`${n.type} / ${n.slug}`+(n.sourceDraftHash?' · 已恢复私人草稿 / Recovered draft':'')));
+ approveAll.onclick=()=>{const list=eligible();if(!list.length)return;if(!window.confirm(`Confirm that you have checked these ${list.length} participant names, their identity/type and participation against the source, and approve these name-only records for public use?\n\n${list.map(n=>[n.name,n.nativeName,...(n.alternativeNames||[])].filter(Boolean).join(' / ')).join('\n')}\n\n确认已核对以上名单及参展关系，同意公开仅姓名的档案。此操作不会发布，也不会审核含简介的记录。`))return;for(const n of list)n.reviewed=true;setDirty();renderBundleReview();refreshV13();warn(`Reviewed ${list.length} name-only participants / 已审核 ${list.length} 个仅姓名的参展者。尚未发布。`);};reviewTools.append(approveAll);pane.append(reviewTools);const reviewList=el('div','v15-review-list');pane.append(reviewList);
+ for(const n of state.pendingNodes){const row=el('section','bundle-node v15-review-row');row.dataset.nodeKey=refKey(n);row.append(el('strong','',n.name+(n.type==='people'?[n.nativeName,...(n.alternativeNames||[])].filter(Boolean).map(v=>' / '+v).join(''):'')),el('small','micro-copy',`${n.type} / ${n.slug}`+(n.sourceDraftHash?' · 已恢复私人草稿 / Recovered draft':'')));
   const detail=el('details','v15-review-detail');detail.append(el('summary','','Edit details / 补充或编辑资料（选填）'));let approve;
   function invalidate(){n.reviewed=false;approve.checked=false;setDirty();approveAll.disabled=!eligible().length;}
   if(n.type==='people'){for(const [key,label] of [['name','Name / 主姓名'],['nativeName','Native name / 原文姓名']]){const l=el('label','micro-copy',label),i=el('input','bundle-input');i.value=key==='alternativeNames'?(n[key]||[]).join(', '):n[key]||'';i.oninput=()=>{n[key]=key==='alternativeNames'?i.value.split(',').map(x=>x.trim()).filter(Boolean):i.value;invalidate();};l.append(i);detail.append(l);}const lab=el('label','micro-copy','Person type / 类型');const select=el('select','bundle-input');for(const k of ['other','artist','collective','curator','writer','researcher','architect','designer','critic']){const op=el('option','',k);op.value=k;select.append(op);}select.value=n.kind;select.onchange=()=>{n.kind=select.value;invalidate();};lab.append(select);detail.append(lab);}
