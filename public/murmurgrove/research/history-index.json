@@ -1320,5 +1320,36 @@
     "edgeCount": 636,
     "priorHash": "8ad4ec55a27aa09017405ae2b4f68765321f09fca68c76a4ddb2aba22f0db96d",
     "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
+  },
+  {
+    "file": "versions/2026-11-30T09-59-19-688Z-7d0a7a342546.json",
+    "graphHash": "7d0a7a342546ce360e86cd5236d19b6b97fd92ef15b41c6bd7c319c5984e1034",
+    "at": "2026-11-30T09:59:19.679Z",
+    "added": [],
+    "changed": [
+      "exhibitions:2026-06-27-34"
+    ],
+    "removed": [],
+    "recordCount": 565,
+    "edgeCount": 636,
+    "priorHash": "d0fe97bbe9ccbc82d48a011bacab5b753bab30545eb4dc3b9e6205f0d193c741",
+    "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
+  },
+  {
+    "file": "versions/2026-11-30T10-05-42-836Z-04efdf913b44.json",
+    "graphHash": "04efdf913b44e226f526170d1dc1e65a7daeabfd1fefb39c66df10979db67635",
+    "at": "2026-11-30T10:05:42.825Z",
+    "added": [
+      "institutions:former-busan-nam-high-school",
+      "institutions:space-onez"
+    ],
+    "changed": [
+      "exhibitions:2026-10-30-59"
+    ],
+    "removed": [],
+    "recordCount": 567,
+    "edgeCount": 638,
+    "priorHash": "7d0a7a342546ce360e86cd5236d19b6b97fd92ef15b41c6bd7c319c5984e1034",
+    "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
   }
 ]

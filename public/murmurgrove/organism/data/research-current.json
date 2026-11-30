@@ -1,8 +1,8 @@
 {
   "schema": "murmurgrove.read-only-research-optics.1",
   "mode": "DERIVED_CURRENT_SOURCE_READING",
-  "graphHash": "d0fe97bbe9ccbc82d48a011bacab5b753bab30545eb4dc3b9e6205f0d193c741",
-  "generatedAt": "2026-11-30T07:43:29.345Z",
+  "graphHash": "04efdf913b44e226f526170d1dc1e65a7daeabfd1fefb39c66df10979db67635",
+  "generatedAt": "2026-11-30T10:05:42.825Z",
   "links": [
     {
       "source": "concepts:archival-practices",
@@ -1811,6 +1811,16 @@
     },
     {
       "source": "exhibitions:2026-10-30-59",
+      "target": "institutions:former-busan-nam-high-school",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-30-59",
+      "target": "institutions:space-onez",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-30-59",
       "target": "people:5d-sammy-lee-mark-lowe-sarah-shin",
       "kind": "recorded-link"
     },
@@ -3520,8 +3530,10 @@
     "people:wang-tuo": 1,
     "exhibitions:2026-10-28-58": 2,
     "institutions:acc": 1,
-    "exhibitions:2026-10-30-59": 56,
+    "exhibitions:2026-10-30-59": 58,
     "institutions:busan-biennale": 1,
+    "institutions:former-busan-nam-high-school": 1,
+    "institutions:space-onez": 1,
     "people:5d-sammy-lee-mark-lowe-sarah-shin": 1,
     "people:aliaskar-abarkas": 1,
     "people:alison-nguyen": 1,

@@ -1,10 +1,10 @@
 {
   "schema": "murmurgrove.current-research.1",
   "provenance": "DERIVED_FROM_PUBLISHED_ARCHIVE_NOT_A_LIVED_BODY",
-  "generatedAt": "2026-11-30T07:43:29.345Z",
-  "sourceDigest": "9c3012af1f3a95d5a596f7e06fec5f39c604fc35f158fd3d798765fc26cfb78e",
+  "generatedAt": "2026-11-30T10:05:42.825Z",
+  "sourceDigest": "91c1ee06ea30eb2eca6c08d6b6c6798c3c1e5b12a35253290d6af2a539eb90fa",
   "relationDigest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "graphHash": "d0fe97bbe9ccbc82d48a011bacab5b753bab30545eb4dc3b9e6205f0d193c741",
+  "graphHash": "04efdf913b44e226f526170d1dc1e65a7daeabfd1fefb39c66df10979db67635",
   "records": [
     {
       "type": "exhibitions",
@@ -624,7 +624,7 @@
       "key": "exhibitions:2026-06-27-34",
       "title": "田中信太郎《意味から遠く離れて》",
       "path": "/exhibitions/2026-06-27-34/",
-      "contentHash": "0ee98f49c4b2e1ab263b70e94a9731aca4e1fbfc8fb83997f3081c8b830664b5",
+      "contentHash": "2c210a4f96aa9f4847453770f378e250e606db8b75b0e40b0e0913a2efc2e0f5",
       "summary": "在[世田谷美术馆](/institutions/setagaya-art-museum/)观看[田中信太郎](/people/tanaka-shintaro/)的《意味から遠く離れて》，让我认识了一位此前不太熟悉、却想继续了解的艺术家。整体而言我很喜欢这场展览。作品选择和陈列协调，展览清晰呈现了他不同时期的创作，即使不了解他的背景，也能够建立初步的认识。 最吸引我的是1980年代以后的作品，尤其是绘画与立体之间的形式实验。色彩、表面和材料的关系很有魅力，几乎不需要复杂的概念解释就足以让我停下来观看。绘画不再只是平面，立体也不完全按传统雕塑的方式被理解。这些作品使我更想知道，他是如何逐渐形成这样的形式语言的。 但作为一场回顾性质的展览，我又觉得内容稍显不足。展览能够让我看见不同时期作品的变化，却没有充分解释变化如何发生。相比一场深入展开研究的回顾展，它更像经过精心组织的精选作品展。除了代表作，我还希望看到更多同一时期的作品、手稿、历史照片或访谈，帮助理解创作中的实验与转折。 田中信太郎与日本战后艺术的历史有关",
       "text": "在[世田谷美术馆](/institutions/setagaya-art-museum/)观看[田中信太郎](/people/tanaka-shintaro/)的《意味から遠く離れて》，让我认识了一位此前不太熟悉、却想继续了解的艺术家。整体而言我很喜欢这场展览。作品选择和陈列协调，展览清晰呈现了他不同时期的创作，即使不了解他的背景，也能够建立初步的认识。\n\n最吸引我的是1980年代以后的作品，尤其是绘画与立体之间的形式实验。色彩、表面和材料的关系很有魅力，几乎不需要复杂的概念解释就足以让我停下来观看。绘画不再只是平面，立体也不完全按传统雕塑的方式被理解。这些作品使我更想知道，他是如何逐渐形成这样的形式语言的。\n\n但作为一场回顾性质的展览，我又觉得内容稍显不足。展览能够让我看见不同时期作品的变化，却没有充分解释变化如何发生。相比一场深入展开研究的回顾展，它更像经过精心组织的精选作品展。除了代表作，我还希望看到更多同一时期的作品、手稿、历史照片或访谈，帮助理解创作中的实验与转折。\n\n田中信太郎与日本战后艺术的历史有关，但我并不想仅凭这次参观就确定他的艺术史位置。真正让我产生兴趣的，首先还是作品本身的视觉和物质经验。也正因为喜欢这些作品，我才想继续了解它们背后的创作过程。\n\n这是一场值得推荐的展览：它为我打开了认识艺术家的入口，也提醒我，清晰呈现一位艺术家的创作轨迹，与充分解释这一轨迹，并不是同一回事。",
       "date": "2026-06-27",
@@ -1092,7 +1092,7 @@
       "key": "exhibitions:2026-10-30-59",
       "title": "Busan Biennale 2026《Dissident Chorus》",
       "path": "/exhibitions/2026-10-30-59/",
-      "contentHash": "e51d7cc0ded7acecaa7215fee92ef3a908058b04d7b7563d0d3e4268afcdb60c",
+      "contentHash": "c7e18227b0e2b927d2c1c46256e39551f766145860c59771e5a9fb92085126e0",
       "summary": "Busan Biennale（釜山双年展）是在韩国釜山举办的国际当代艺术双年展，其历史可以追溯至1981年由当地青年艺术家发起的 Busan Youth Biennale（釜山青年双年展）。 不同于自上而下建立的国际大型艺术展览，釜山双年展具有地方艺术家自主组织的历史背景。其发展与釜山作为港口城市的地理条件、产业历史、人口迁移及跨国文化交流密切相关。 双年展通过不同的策展主题与城市展览空间，探索地方经验与全球当代艺术话语之间的关系。",
       "text": "Busan Biennale（釜山双年展）是在韩国釜山举办的国际当代艺术双年展，其历史可以追溯至1981年由当地青年艺术家发起的 Busan Youth Biennale（釜山青年双年展）。\n\n不同于自上而下建立的国际大型艺术展览，釜山双年展具有地方艺术家自主组织的历史背景。其发展与釜山作为港口城市的地理条件、产业历史、人口迁移及跨国文化交流密切相关。\n\n双年展通过不同的策展主题与城市展览空间，探索地方经验与全球当代艺术话语之间的关系。",
       "date": "2026-10-30",
@@ -7865,6 +7865,21 @@
     },
     {
       "type": "institutions",
+      "id": "former-busan-nam-high-school",
+      "key": "institutions:former-busan-nam-high-school",
+      "title": "Former Busan Nam High School",
+      "path": "/institutions/former-busan-nam-high-school/",
+      "contentHash": "f5240ef0c3fa47a91b72db251899d1e6c0c5c3e1ff16f928c3c339196c94c902",
+      "summary": "Dismantled high school on the island, used for exhibition in Busan Biennale 2026",
+      "text": "Dismantled high school on the island, used for exhibition in Busan Biennale 2026",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "institutions",
       "id": "fukuoka-asian-art-museum",
       "key": "institutions:fukuoka-asian-art-museum",
       "title": "福岡アジア美術館",
@@ -8518,6 +8533,21 @@
       "contentHash": "202006b141b8096963d1202cbee675fec4affd60fc806e6ff0893a7a6b922a33",
       "summary": "Somerset House Studios 成立于2016年10月，位于英国伦敦市中心的 Somerset House，由 Somerset House Trust 设立，是一个以跨学科艺术实践、实验性创作及艺术家发展为核心的文化平台。其空间由原英国税务部门办公场所改造而成，设立背景与伦敦艺术家面临的工作空间短缺及租金上涨问题密切相关。 media.somersethouse.org.uk+2 该平台通过提供补贴性工作室、长期创作支持、艺术家驻留、专业咨询、作品委托及跨机构合作，构建由艺术家、音乐家、表演者、作家、研究者及技术实践者组成的跨学科创作社群。其项目尤其关注新兴技术与艺术实践的结合，并鼓励不同专业领域之间的知识交流与实验性合作。 除支持艺术生产外，Somerset House Studios 还通过展览、现场表演、放映、公共讨论及线上平台 Channel，将艺术研究与创作过程向公众开放。截至2026年成立十周年，该平台已支持超过200位来自不同文化背景的艺术家。 somersethouse.or",
       "text": "Somerset House Studios 成立于2016年10月，位于英国伦敦市中心的 Somerset House，由 Somerset House Trust 设立，是一个以跨学科艺术实践、实验性创作及艺术家发展为核心的文化平台。其空间由原英国税务部门办公场所改造而成，设立背景与伦敦艺术家面临的工作空间短缺及租金上涨问题密切相关。\nmedia.somersethouse.org.uk+2\n\n\n该平台通过提供补贴性工作室、长期创作支持、艺术家驻留、专业咨询、作品委托及跨机构合作，构建由艺术家、音乐家、表演者、作家、研究者及技术实践者组成的跨学科创作社群。其项目尤其关注新兴技术与艺术实践的结合，并鼓励不同专业领域之间的知识交流与实验性合作。\n\n除支持艺术生产外，Somerset House Studios 还通过展览、现场表演、放映、公共讨论及线上平台 Channel，将艺术研究与创作过程向公众开放。截至2026年成立十周年，该平台已支持超过200位来自不同文化背景的艺术家。\nsomersethouse.org.uk+2\n\n\n从机构研究的角度来看，Somerset House Studios 的特点在于将艺术机构的职能从作品展示延伸至艺术生产条件的建设。其运作模式为研究艺术劳动、文化基础设施、跨学科知识生产，以及艺术机构在城市空间与创作社群之间扮演的角色提供了一个重要案例。此段为分析性定位，而非官方定义。\n- 成立时间： 2016年10月\n- 所在地： 英国伦敦\n- 所属机构： Somerset House Trust\n- 机构类型： 实验性艺术生产平台、艺术家驻留及跨学科创作中心\n- 官方网站： Somerset House Studios\n- 相关研究概念： Cultural Infrastructure（文化基础设施）、Artistic Labour（艺术劳动）、Artistic Production（艺术生产）、Interdisciplinarity（跨学科性）、Artist Residency（艺术家驻留）、Knowledge Production（知识生产）、Adaptive Reuse（建筑适应性再利用）",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "institutions",
+      "id": "space-onez",
+      "key": "institutions:space-onez",
+      "title": "Space OneZ",
+      "path": "/institutions/space-onez/",
+      "contentHash": "ba7df1afc95ec56027994e3ef6b04bf259ff80c9e53e2be76ff49a7b0b7f9a4d",
+      "summary": "Exhibition site of Busan Biennale 2026, a factory space by the port.",
+      "text": "Exhibition site of Busan Biennale 2026, a factory space by the port.",
       "date": "",
       "conceptStage": null,
       "aliases": [],
@@ -13180,6 +13210,28 @@
     },
     {
       "source": "exhibitions:2026-10-30-59",
+      "target": "institutions:former-busan-nam-high-school",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-30-59"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-30-59",
+      "target": "institutions:space-onez",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-30-59"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-30-59",
       "target": "people:5d-sammy-lee-mark-lowe-sarah-shin",
       "kind": "recorded-link",
       "provenance": [
@@ -16565,8 +16617,10 @@
     "people:wang-tuo": 1,
     "exhibitions:2026-10-28-58": 2,
     "institutions:acc": 1,
-    "exhibitions:2026-10-30-59": 56,
+    "exhibitions:2026-10-30-59": 58,
     "institutions:busan-biennale": 1,
+    "institutions:former-busan-nam-high-school": 1,
+    "institutions:space-onez": 1,
     "people:5d-sammy-lee-mark-lowe-sarah-shin": 1,
     "people:aliaskar-abarkas": 1,
     "people:alison-nguyen": 1,
