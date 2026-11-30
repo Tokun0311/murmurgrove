@@ -1,8 +1,8 @@
 {
   "schema": "murmurgrove.read-only-research-optics.1",
   "mode": "DERIVED_CURRENT_SOURCE_READING",
-  "graphHash": "7e5cb20516c064e31124da7040f8f647383450b35d65bd8cf562c2c08928466a",
-  "generatedAt": "2026-11-30T05:22:45.438Z",
+  "graphHash": "7c5e3f2fe937de8695da79be861951277fce75e5451877a75368893e0b3e11d0",
+  "generatedAt": "2026-11-30T06:04:03.867Z",
   "links": [
     {
       "source": "concepts:archival-practices",
@@ -28,6 +28,146 @@
       "source": "concepts:sound-and-technology",
       "target": "institutions:tokyo-node",
       "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "concepts:curatorial-practices",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "concepts:institutional-studies",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "institutions:mori-art-museum",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:a-a-murakami",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:amefurashi",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:araki-yu",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:carrie-yamaoka",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:gardar-eide-einarsson",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:higaleo",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:hiro-naotaka",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:kelly-akashi",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:kihara-tomo",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:kim-haeju",
+      "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:kim-insook",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:kitazawa-jun",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:kuwata-takuro",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:leonhard-bartolomeus",
+      "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:maya-watanabe",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:miyata-asuka",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:miyu-hosoi",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:multiple-spirits",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:oki-junko",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:shoji-asami",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:shooshie-sulaiman",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:tokuyama-hirokazu",
+      "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:wada-reijiro",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:yahagi-manabu",
+      "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:zugakousaku-kurieito",
+      "kind": "recorded-link"
     },
     {
       "source": "exhibitions:2026-01-07-02",
@@ -2565,6 +2705,35 @@
     "people:hiroyuki-oki": 3,
     "concepts:sound-and-technology": 10,
     "institutions:tokyo-node": 3,
+    "exhibitions:2026-01-02-01": 28,
+    "concepts:curatorial-practices": 16,
+    "concepts:institutional-studies": 20,
+    "institutions:mori-art-museum": 2,
+    "people:a-a-murakami": 1,
+    "people:amefurashi": 1,
+    "people:araki-yu": 1,
+    "people:carrie-yamaoka": 1,
+    "people:gardar-eide-einarsson": 1,
+    "people:higaleo": 1,
+    "people:hiro-naotaka": 1,
+    "people:kelly-akashi": 1,
+    "people:kihara-tomo": 1,
+    "people:kim-haeju": 1,
+    "people:kim-insook": 1,
+    "people:kitazawa-jun": 1,
+    "people:kuwata-takuro": 1,
+    "people:leonhard-bartolomeus": 1,
+    "people:maya-watanabe": 2,
+    "people:miyata-asuka": 1,
+    "people:miyu-hosoi": 2,
+    "people:multiple-spirits": 1,
+    "people:oki-junko": 1,
+    "people:shoji-asami": 1,
+    "people:shooshie-sulaiman": 1,
+    "people:tokuyama-hirokazu": 1,
+    "people:wada-reijiro": 1,
+    "people:yahagi-manabu": 1,
+    "people:zugakousaku-kurieito": 1,
     "exhibitions:2026-01-07-02": 3,
     "institutions:hosoo-gallery": 2,
     "people:carsten-nicolai": 1,
@@ -2578,7 +2747,6 @@
     "institutions:icc": 2,
     "people:mikami-seiko": 1,
     "exhibitions:2026-01-24-05": 2,
-    "concepts:curatorial-practices": 15,
     "institutions:curation-fair": 1,
     "exhibitions:2026-01-24-06": 2,
     "concepts:identity-and-representation": 2,
@@ -2598,7 +2766,6 @@
     "concepts:transcultural-studies": 8,
     "institutions:yokohama-museum": 1,
     "exhibitions:2026-03-04-11": 2,
-    "concepts:institutional-studies": 19,
     "institutions:national-art-center-tokyo": 1,
     "exhibitions:2026-03-04-12": 4,
     "institutions:museum-of-contemporary-art-tokyo-mot": 3,
@@ -2657,7 +2824,6 @@
     "people:fuse-rintaro": 1,
     "exhibitions:2026-06-13-33": 5,
     "concepts:material-and-memory": 3,
-    "institutions:mori-art-museum": 1,
     "people:theaster-gates": 1,
     "exhibitions:2026-06-27-34": 3,
     "concepts:postwar-art": 1,
@@ -2755,7 +2921,6 @@
     "people:lygia-clark": 1,
     "people:matthew-barney": 1,
     "people:may-mothers-house": 1,
-    "people:maya-watanabe": 1,
     "people:melvin-moti": 1,
     "people:mona-benyamin": 1,
     "people:nam-hwayeon": 1,
@@ -2950,7 +3115,6 @@
     "people:kinda-studios": 1,
     "people:luke-kemp": 2,
     "people:max-cooper": 1,
-    "people:miyu-hosoi": 1,
     "people:mutek-sarah-mackenzie": 1,
     "people:nexus-studios": 1,
     "people:nicola-privato": 1,

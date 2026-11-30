@@ -1,10 +1,10 @@
 {
   "schema": "murmurgrove.current-research.1",
   "provenance": "DERIVED_FROM_PUBLISHED_ARCHIVE_NOT_A_LIVED_BODY",
-  "generatedAt": "2026-11-30T05:22:45.438Z",
-  "sourceDigest": "420138b558985358161360b647551c02ff704737eca505e6d91e4204a6a21ee7",
+  "generatedAt": "2026-11-30T06:04:03.867Z",
+  "sourceDigest": "26d46ac0c9195b0dbbc704c966222ed66adaa0e336f9ce0c2a3f6a20c66db1ff",
   "relationDigest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "graphHash": "7e5cb20516c064e31124da7040f8f647383450b35d65bd8cf562c2c08928466a",
+  "graphHash": "7c5e3f2fe937de8695da79be861951277fce75e5451877a75368893e0b3e11d0",
   "records": [
     {
       "type": "exhibitions",
@@ -12,9 +12,9 @@
       "key": "exhibitions:2026-01-02-01",
       "title": "六本木クロッシング2025展：時間は過ぎ去る わたしたちは永遠",
       "path": "/exhibitions/2026-01-02-01/",
-      "contentHash": "1086b9c8a092be2e768c36c0f61a5f1e059e51e1b37e1ca563a0e7f79a329e85",
-      "summary": "## Exhibition Overview 森美术馆以「时间」为主题举办的日本当代艺术群展，邀请21组与日本具有联系的艺术家，通过多种媒介探讨时间、记忆、历史与当代生活之间的关系。展览由四位日本及海外策展人共同策划，是「六本木クロッシング」系列的第八届。",
-      "text": "## Exhibition Overview\n\n森美术馆以「时间」为主题举办的日本当代艺术群展，邀请21组与日本具有联系的艺术家，通过多种媒介探讨时间、记忆、历史与当代生活之间的关系。展览由四位日本及海外策展人共同策划，是「六本木クロッシング」系列的第八届。",
+      "contentHash": "917f9333ee023e2bff98dc1563bc182d491500ad01a165e1c2381ba3d014e3bf",
+      "summary": "森美术馆以「时间」为主题举办的日本当代艺术群展，邀请21组与日本具有联系的艺术家，通过多种媒介探讨时间、记忆、历史与当代生活之间的关系。展览由四位日本及海外策展人共同策划，是「六本木クロッシング」系列的第八届。",
+      "text": "森美术馆以「时间」为主题举办的日本当代艺术群展，邀请21组与日本具有联系的艺术家，通过多种媒介探讨时间、记忆、历史与当代生活之间的关系。展览由四位日本及海外策展人共同策划，是「六本木クロッシング」系列的第八届。",
       "date": "2026-01-02",
       "engagement": "visited",
       "visitedOn": "2026-01-02",
@@ -1319,6 +1319,21 @@
     },
     {
       "type": "people",
+      "id": "a-a-murakami",
+      "key": "people:a-a-murakami",
+      "title": "A.A.Murakami",
+      "path": "/people/a-a-murakami/",
+      "contentHash": "272e70a04632a6df8097416c71248c8c8c89655d5a04a1d1fd0dcd6656214e95",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "a-k-dolven",
       "key": "people:a-k-dolven",
       "title": "A K Dolven",
@@ -1490,6 +1505,21 @@
     },
     {
       "type": "people",
+      "id": "amefurashi",
+      "key": "people:amefurashi",
+      "title": "Amefurashi",
+      "path": "/people/amefurashi/",
+      "contentHash": "050009ef67d909f3ba5deb8e2f8c9e37d1f790a5849acfe3a25a367b52747587",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "angela-goh",
       "key": "people:angela-goh",
       "title": "Angela Goh",
@@ -1500,6 +1530,23 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "araki-yu",
+      "key": "people:araki-yu",
+      "title": "Araki Yu",
+      "path": "/people/araki-yu/",
+      "contentHash": "9eead87b281d9820064dedcdd9be119875fdb5b0e819473c9796599ada012d2e",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "荒木悠"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -1726,6 +1773,21 @@
       "aliases": [
         "カール・ストーン"
       ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "carrie-yamaoka",
+      "key": "people:carrie-yamaoka",
+      "title": "Carrie Yamaoka",
+      "path": "/people/carrie-yamaoka/",
+      "contentHash": "798b543bd1040541152494d293b2e5784af800cec8acd9298d0256bc089dc717",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -2177,6 +2239,21 @@
     },
     {
       "type": "people",
+      "id": "gardar-eide-einarsson",
+      "key": "people:gardar-eide-einarsson",
+      "title": "Gardar Eide Einarsson",
+      "path": "/people/gardar-eide-einarsson/",
+      "contentHash": "8590fcd2000e3d0d8fed5f98152276194453902ba243a07600981a0f8c9c3be8",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "giacomo-lepri",
       "key": "people:giacomo-lepri",
       "title": "Giacomo Lepri",
@@ -2368,6 +2445,23 @@
     },
     {
       "type": "people",
+      "id": "higaleo",
+      "key": "people:higaleo",
+      "title": "Higaleo",
+      "path": "/people/higaleo/",
+      "contentHash": "c71741273a4b2d915273647d0dbd4135cc6e595fe072bab2900d36df30b830b6",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "ひがれお"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "hikotaro-kanehira",
       "key": "people:hikotaro-kanehira",
       "title": "Hikotaro Kanehira",
@@ -2379,6 +2473,23 @@
       "conceptStage": null,
       "aliases": [
         "兼平彦太郎"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "hiro-naotaka",
+      "key": "people:hiro-naotaka",
+      "title": "Hiro Naotaka",
+      "path": "/people/hiro-naotaka/",
+      "contentHash": "ad44e507c3ea784c911e37ef0c3a87595e16a7034c091f9e58d76ca14d35fcc6",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "廣直高"
       ],
       "conceptReading": "",
       "mergedInto": null
@@ -3110,6 +3221,21 @@
     },
     {
       "type": "people",
+      "id": "kelly-akashi",
+      "key": "people:kelly-akashi",
+      "title": "Kelly Akashi",
+      "path": "/people/kelly-akashi/",
+      "contentHash": "290466763eacc387242179cb51a3d5f1c9ba8d08c5f4e0b313595e877c79d069",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "ken-ikeda",
       "key": "people:ken-ikeda",
       "title": "Ken Ikeda",
@@ -3193,6 +3319,57 @@
     },
     {
       "type": "people",
+      "id": "kihara-tomo",
+      "key": "people:kihara-tomo",
+      "title": "Kihara Tomo",
+      "path": "/people/kihara-tomo/",
+      "contentHash": "9826f994490924d72fc600c6c7e1d4627e4b11e7e5bb8d68be02be62abefa917",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "木原共"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "kim-haeju",
+      "key": "people:kim-haeju",
+      "title": "Kim Haeju",
+      "path": "/people/kim-haeju/",
+      "contentHash": "11a787f168f13f848a8741ca8e2799783c29853ba7aee7662290d3ad276eff57",
+      "summary": "韩国策展人，新加坡美术馆（SAM）高级策展人兼驻留项目负责人。曾任 Art Sonje Center 副馆长及2022年釜山双年展艺术总监。关注亚洲当代艺术、迁徙、记忆与共存。",
+      "text": "韩国策展人，新加坡美术馆（SAM）高级策展人兼驻留项目负责人。曾任 Art Sonje Center 副馆长及2022年釜山双年展艺术总监。关注亚洲当代艺术、迁徙、记忆与共存。",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "金海珠"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "kim-insook",
+      "key": "people:kim-insook",
+      "title": "Kim Insook",
+      "path": "/people/kim-insook/",
+      "contentHash": "49c3830ae14afe778bd4964f654a39f37f3d975e2758c0f19eb2b7523985221e",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "金仁淑"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "kimsooja",
       "key": "people:kimsooja",
       "title": "Kimsooja",
@@ -3245,6 +3422,23 @@
     },
     {
       "type": "people",
+      "id": "kitazawa-jun",
+      "key": "people:kitazawa-jun",
+      "title": "Kitazawa Jun",
+      "path": "/people/kitazawa-jun/",
+      "contentHash": "9b4f336558016c93e5d2a54c55bc1d642d271ba58c17cd4dfe0754ee46285035",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "北澤潤"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "kotaro-sekiguchi",
       "key": "people:kotaro-sekiguchi",
       "title": "Kotaro Sekiguchi",
@@ -3256,6 +3450,23 @@
       "conceptStage": null,
       "aliases": [
         "関口光太郎"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "kuwata-takuro",
+      "key": "people:kuwata-takuro",
+      "title": "Kuwata Takuro",
+      "path": "/people/kuwata-takuro/",
+      "contentHash": "8f1d45655c464634dce8d728e1d068a465ba53d7775494f53ee77ebbf58d63df",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "桑田卓郎"
       ],
       "conceptReading": "",
       "mergedInto": null
@@ -3368,6 +3579,21 @@
       "aliases": [
         "イケムラレイコ"
       ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "leonhard-bartolomeus",
+      "key": "people:leonhard-bartolomeus",
+      "title": "Leonhard Bartolomeus",
+      "path": "/people/leonhard-bartolomeus/",
+      "contentHash": "9975bcc3cb474fd688a550bc909b9dbe611d8d0b37248df0c3452c4a4eb9c37a",
+      "summary": "印度尼西亚策展人，山口信息艺术中心（YCAM）策展人，曾参与艺术团体 ruangrupa 和 Gudskul Ekosistem。关注集体实践、艺术教育、社区参与及另类知识生产。",
+      "text": "印度尼西亚策展人，山口信息艺术中心（YCAM）策展人，曾参与艺术团体 ruangrupa 和 Gudskul Ekosistem。关注集体实践、艺术教育、社区参与及另类知识生产。",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -3868,6 +4094,23 @@
     },
     {
       "type": "people",
+      "id": "miyata-asuka",
+      "key": "people:miyata-asuka",
+      "title": "Miyata Asuka",
+      "path": "/people/miyata-asuka/",
+      "contentHash": "bedbe43303b84272601d61aa18a2808538e30c6b40640813cacf9ce5dd72b67f",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "宮田明日鹿"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "miyu-hosoi",
       "key": "people:miyu-hosoi",
       "title": "Miyu Hosoi",
@@ -3941,6 +4184,21 @@
       "title": "Muhannad Shono",
       "path": "/people/muhannad-shono/",
       "contentHash": "f792c0e171bafbf534223a01a830c4387e701091e751debed1032f28c2c196c5",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "multiple-spirits",
+      "key": "people:multiple-spirits",
+      "title": "Multiple Spirits",
+      "path": "/people/multiple-spirits/",
+      "contentHash": "204c1a8c53b213295ba65e5eb990a52147da8ee4c5761ca73c42061183579deb",
       "summary": "",
       "text": "",
       "date": "",
@@ -4169,6 +4427,23 @@
       "conceptStage": null,
       "aliases": [
         "伴野乃花"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "oki-junko",
+      "key": "people:oki-junko",
+      "title": "Oki Junko",
+      "path": "/people/oki-junko/",
+      "contentHash": "65d37d3269c9c25428b13c042ac5de0513cc1d861d43eb2d20a34fd2c9fff66a",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "沖潤子"
       ],
       "conceptReading": "",
       "mergedInto": null
@@ -4654,6 +4929,38 @@
         "しがりえこ",
         "Shiga Lieko"
       ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "shoji-asami",
+      "key": "people:shoji-asami",
+      "title": "Shoji Asami",
+      "path": "/people/shoji-asami/",
+      "contentHash": "5ea1d038ea539cdba60fbeaf42f976495fb513cc35e222ae0293bd1c65e88c8e",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "庄司朝美"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "shooshie-sulaiman",
+      "key": "people:shooshie-sulaiman",
+      "title": "Shooshie Sulaiman",
+      "path": "/people/shooshie-sulaiman/",
+      "contentHash": "3d16977fa6e0ae589944aa1dc8817b5d4c5684ef5e83b64dc12c06419eb39a01",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -5162,6 +5469,23 @@
     },
     {
       "type": "people",
+      "id": "tokuyama-hirokazu",
+      "key": "people:tokuyama-hirokazu",
+      "title": "Tokuyama Hirokazu",
+      "path": "/people/tokuyama-hirokazu/",
+      "contentHash": "1843f60a3f893f461c59bcc737c56b11cce50412c70972d2297734a0fbfedba5",
+      "summary": "日本策展人，森美术馆高级策展人。曾任京都市立艺术大学 ART GALLERY @KCUA 策展人，2016年加入森美术馆。关注当代艺术与建筑、科技及社会文化之间的交叉关系。 ASIA CORRIDOR CONTEMPORARY ART EXHIBITION+1",
+      "text": "日本策展人，森美术馆高级策展人。曾任京都市立艺术大学 ART GALLERY @KCUA 策展人，2016年加入森美术馆。关注当代艺术与建筑、科技及社会文化之间的交叉关系。\nASIA CORRIDOR CONTEMPORARY ART EXHIBITION+1",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "徳山拓一"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "tom-hallet",
       "key": "people:tom-hallet",
       "title": "Tom Hallet",
@@ -5307,6 +5631,23 @@
     },
     {
       "type": "people",
+      "id": "wada-reijiro",
+      "key": "people:wada-reijiro",
+      "title": "Wada Reijiro",
+      "path": "/people/wada-reijiro/",
+      "contentHash": "0ab52d49f2cc0b4687152f8b5475d04e86cb16cf0a21df199df41d2f499aaa27",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "和田礼治郎"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "wang-jiahao",
       "key": "people:wang-jiahao",
       "title": "Wang Jiahao",
@@ -5385,6 +5726,23 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "yahagi-manabu",
+      "key": "people:yahagi-manabu",
+      "title": "Yahagi Manabu",
+      "path": "/people/yahagi-manabu/",
+      "contentHash": "b8767e122d86d804f2a9322b6c5c11a9e7ae1a840a17d3744d448f8559c4a5e1",
+      "summary": "日本策展人，森美术馆副策展人，2018年加入森美术馆。具有比较文学及艺术史背景，主要关注亚洲当代艺术、移民文化与媒介研究。",
+      "text": "日本策展人，森美术馆副策展人，2018年加入森美术馆。具有比较文学及艺术史背景，主要关注亚洲当代艺术、移民文化与媒介研究。",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "矢作学"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -5795,6 +6153,21 @@
         "趙要",
         "zh: 赵要"
       ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "zugakousaku-kurieito",
+      "key": "people:zugakousaku-kurieito",
+      "title": "ZUGAKOUSAKU & KURIEITO（ズガ・コーサクとクリ・エイト）",
+      "path": "/people/zugakousaku-kurieito/",
+      "contentHash": "172981845512587fd0fdeadcad22c934a99119367f85127c6b80e1d6ae4c0482",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -7480,6 +7853,318 @@
           "method": "frontmatter",
           "source": "institutions:tokyo-node",
           "field": "linkedConcepts"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "concepts:curatorial-practices",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "concepts:institutional-studies",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "institutions:mori-art-museum",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:a-a-murakami",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:amefurashi",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:araki-yu",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:carrie-yamaoka",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:gardar-eide-einarsson",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:higaleo",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:hiro-naotaka",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:kelly-akashi",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:kihara-tomo",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:kim-haeju",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01",
+          "field": "curators"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:kim-insook",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:kitazawa-jun",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:kuwata-takuro",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:leonhard-bartolomeus",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01",
+          "field": "curators"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:maya-watanabe",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:miyata-asuka",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:miyu-hosoi",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:multiple-spirits",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:oki-junko",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:shoji-asami",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:shooshie-sulaiman",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:tokuyama-hirokazu",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01",
+          "field": "curators"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:wada-reijiro",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:yahagi-manabu",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01",
+          "field": "curators"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-01-02-01",
+      "target": "people:zugakousaku-kurieito",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-01-02-01"
         }
       ]
     },
@@ -13083,6 +13768,35 @@
     "people:hiroyuki-oki": 3,
     "concepts:sound-and-technology": 10,
     "institutions:tokyo-node": 3,
+    "exhibitions:2026-01-02-01": 28,
+    "concepts:curatorial-practices": 16,
+    "concepts:institutional-studies": 20,
+    "institutions:mori-art-museum": 2,
+    "people:a-a-murakami": 1,
+    "people:amefurashi": 1,
+    "people:araki-yu": 1,
+    "people:carrie-yamaoka": 1,
+    "people:gardar-eide-einarsson": 1,
+    "people:higaleo": 1,
+    "people:hiro-naotaka": 1,
+    "people:kelly-akashi": 1,
+    "people:kihara-tomo": 1,
+    "people:kim-haeju": 1,
+    "people:kim-insook": 1,
+    "people:kitazawa-jun": 1,
+    "people:kuwata-takuro": 1,
+    "people:leonhard-bartolomeus": 1,
+    "people:maya-watanabe": 2,
+    "people:miyata-asuka": 1,
+    "people:miyu-hosoi": 2,
+    "people:multiple-spirits": 1,
+    "people:oki-junko": 1,
+    "people:shoji-asami": 1,
+    "people:shooshie-sulaiman": 1,
+    "people:tokuyama-hirokazu": 1,
+    "people:wada-reijiro": 1,
+    "people:yahagi-manabu": 1,
+    "people:zugakousaku-kurieito": 1,
     "exhibitions:2026-01-07-02": 3,
     "institutions:hosoo-gallery": 2,
     "people:carsten-nicolai": 1,
@@ -13096,7 +13810,6 @@
     "institutions:icc": 2,
     "people:mikami-seiko": 1,
     "exhibitions:2026-01-24-05": 2,
-    "concepts:curatorial-practices": 15,
     "institutions:curation-fair": 1,
     "exhibitions:2026-01-24-06": 2,
     "concepts:identity-and-representation": 2,
@@ -13116,7 +13829,6 @@
     "concepts:transcultural-studies": 8,
     "institutions:yokohama-museum": 1,
     "exhibitions:2026-03-04-11": 2,
-    "concepts:institutional-studies": 19,
     "institutions:national-art-center-tokyo": 1,
     "exhibitions:2026-03-04-12": 4,
     "institutions:museum-of-contemporary-art-tokyo-mot": 3,
@@ -13175,7 +13887,6 @@
     "people:fuse-rintaro": 1,
     "exhibitions:2026-06-13-33": 5,
     "concepts:material-and-memory": 3,
-    "institutions:mori-art-museum": 1,
     "people:theaster-gates": 1,
     "exhibitions:2026-06-27-34": 3,
     "concepts:postwar-art": 1,
@@ -13273,7 +13984,6 @@
     "people:lygia-clark": 1,
     "people:matthew-barney": 1,
     "people:may-mothers-house": 1,
-    "people:maya-watanabe": 1,
     "people:melvin-moti": 1,
     "people:mona-benyamin": 1,
     "people:nam-hwayeon": 1,
@@ -13468,7 +14178,6 @@
     "people:kinda-studios": 1,
     "people:luke-kemp": 2,
     "people:max-cooper": 1,
-    "people:miyu-hosoi": 1,
     "people:mutek-sarah-mackenzie": 1,
     "people:nexus-studios": 1,
     "people:nicola-privato": 1,

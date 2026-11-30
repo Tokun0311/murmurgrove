@@ -1070,5 +1070,43 @@
     "edgeCount": 510,
     "priorHash": "b6eeaf846109a26c30eef36a7fbae0fa972e4413d6db3e046f5a7666f1802740",
     "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
+  },
+  {
+    "file": "versions/2026-11-30T06-04-03-876Z-7c5e3f2fe937.json",
+    "graphHash": "7c5e3f2fe937de8695da79be861951277fce75e5451877a75368893e0b3e11d0",
+    "at": "2026-11-30T06:04:03.867Z",
+    "added": [
+      "people:a-a-murakami",
+      "people:amefurashi",
+      "people:araki-yu",
+      "people:carrie-yamaoka",
+      "people:gardar-eide-einarsson",
+      "people:higaleo",
+      "people:hiro-naotaka",
+      "people:kelly-akashi",
+      "people:kihara-tomo",
+      "people:kim-haeju",
+      "people:kim-insook",
+      "people:kitazawa-jun",
+      "people:kuwata-takuro",
+      "people:leonhard-bartolomeus",
+      "people:miyata-asuka",
+      "people:multiple-spirits",
+      "people:oki-junko",
+      "people:shoji-asami",
+      "people:shooshie-sulaiman",
+      "people:tokuyama-hirokazu",
+      "people:wada-reijiro",
+      "people:yahagi-manabu",
+      "people:zugakousaku-kurieito"
+    ],
+    "changed": [
+      "exhibitions:2026-01-02-01"
+    ],
+    "removed": [],
+    "recordCount": 479,
+    "edgeCount": 538,
+    "priorHash": "7e5cb20516c064e31124da7040f8f647383450b35d65bd8cf562c2c08928466a",
+    "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
   }
 ]

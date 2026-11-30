@@ -1,0 +1,15 @@
+---
+name: "Gardar Eide Einarsson"
+kind: "artist"
+alternativeNames: []
+linkedInstitutions: []
+practiceFields: []
+roles: []
+sources: []
+linkedPeople: []
+linkedExhibitions: []
+linkedConcepts: []
+linkedWriting: []
+---
+
+
