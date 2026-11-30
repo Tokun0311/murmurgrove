@@ -1,5 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
+import {currentGraph} from '../../lib/current-research.mjs';
+import {buildPeopleTraces,encounterMeta,encounterPools,chooseEncounters} from '../../lib/people-encounters.mjs';
 import {getCollection} from 'astro:content';
 import {recordNames} from '../../lib/record-names.mjs';
 import {aliasesForPath} from '../../lib/archive-navigation.mjs';
@@ -11,10 +13,23 @@ const indexed = (await getCollection('people')).map(item=>{
 }).sort((a,b)=>comparePeople(a.names.primary,b.names.primary)||a.item.id.localeCompare(b.item.id,'en'));
 const items=indexed.map(x=>x.item);
 const usedLatin = new Set(indexed.map(x=>x.letter));
+// MURMURGROVE_ENCOUNTERS_V1
+const traces=buildPeopleTraces(currentGraph);
+const meta=indexed.map(({item})=>encounterMeta(item.id,traces.get(item.id)));
+const slots=chooseEncounters(encounterPools(meta));
+const peopleById=new Map(indexed.map(x=>[x.item.id,x]));
+const slotLabels=['First encounter','Reencounter','Rediscovery'];
 ---
 <Base title="People & Collectives | murmurgrove" description="Browse the artists, curators and collectives connected to exhibition records in the murmurgrove research archive.">
   <section class="archive people-index">
     <h1 class="sr-only">People &amp; Collectives</h1>
+    {slots.length>0 && <section class="people-encounters" aria-label="Discover people">
+      <div class="encounter-heading"><h2>Encounters</h2><button type="button" id="other-encounters" class="encounter-next">Other encounters <span aria-hidden="true">↗</span></button></div>
+      <div id="encounter-entries" class="encounter-entries" aria-live="polite">
+        {slots.map(({slot,id,first,last})=>{const p=peopleById.get(id)!;return <div class="encounter-entry"><span class="encounter-kind">{slotLabels[slot]}</span><a href={`/people/${id}/`}><span class="person-latin">{p.names.primary}</span>{p.names.native&&<span class="person-native">{p.names.native}</span>}</a>{p.item.data.researchContext&&<span class="people-context">{p.item.data.researchContext}</span>}<span class="encounter-date">{slot===0?first:slot===1?last:last||'From the archive'}</span></div>;})}
+      </div>
+      <p class="encounter-note">Through recorded works, exhibitions and writing. Dates refer to archive records, not personal meetings.</p>
+    </section>}
     <div class="people-search-area">
       <label class="sr-only" for="people-search">Search people and collectives</label>
       <input id="people-search" type="search" placeholder="Find a person or collective" autocomplete="off" />
@@ -28,14 +43,28 @@ const usedLatin = new Set(indexed.map(x=>x.letter));
       <p id="people-result-count" class="people-result-count" role="status" aria-live="polite">{items.length} people &amp; collectives</p>
     </div>
     <ol class="archive-list" id="people-list">
-      {indexed.map(({item,letter,names})=><li class="archive-entry" data-people-name={[...names.terms,...aliasesForPath('/people/'+item.id+'/')].join(' ').toLocaleLowerCase()} data-letter={letter}>
-        <a href={`/people/${item.id}/`}><span class="person-latin">{names.primary}</span>{names.native && <span class="person-native">{names.native}</span>}</a>
+      {indexed.map(({item,letter,names})=><li class="archive-entry" data-people-name={[...names.terms,...aliasesForPath('/people/'+item.id+'/')].join(' ').toLocaleLowerCase()} data-letter={letter} data-person-id={item.id} data-trace={JSON.stringify(encounterMeta(item.id,traces.get(item.id)))} data-context={item.data.researchContext||''}>
+        <a href={`/people/${item.id}/`}><span class="person-latin">{names.primary}</span>{names.native && <span class="person-native">{names.native}</span>}</a>{item.data.researchContext && <span class="people-context">{item.data.researchContext}</span>}
       </li>)}
     </ol>
     <p id="people-empty" class="people-result-count" hidden>No matching people found.</p>
   </section>
 </Base>
 <style>
+  .people-encounters{margin:0 0 2rem;padding:0 0 1.4rem;border-bottom:1px solid var(--rule)}
+  .encounter-heading{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin-bottom:1rem}
+  .encounter-heading h2{font-size:14px;font-weight:400;margin:0;color:var(--quiet)}
+  .encounter-next{border:0;background:transparent;color:var(--ink);font:inherit;font-size:12px;cursor:pointer;padding:.4rem 0}
+  .encounter-next:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+  .encounter-entries{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px)}
+  .encounter-entry{min-width:0;display:flex;flex-direction:column;gap:.3rem;overflow-wrap:anywhere}
+  .encounter-entry a{font-size:clamp(16px,1.6vw,23px);line-height:1.35;font-weight:400}
+  .encounter-entry .person-native{display:block;font-size:.68em;margin-top:.15rem}
+  .encounter-kind,.encounter-date,.encounter-note,.people-context{font-size:11px;color:var(--quiet);line-height:1.45}
+  .people-context{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+  .encounter-note{margin:1rem 0 0}
+  @media(max-width:600px){.encounter-entries{grid-template-columns:1fr;gap:.8rem}.encounter-entry a{font-size:16px}.encounter-entry .person-native{display:inline;margin-left:.4rem}.encounter-entry{gap:.15rem}.encounter-note{font-size:10px}.people-encounters{margin-bottom:1.2rem}}
+
   /* Compact name index: readable columns, never full-width rows for single names. */
   #people-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(18px,2.4vw,38px);row-gap:7px;border:0}
   .people-index .archive-entry{display:block;min-width:0;padding:11px 0;border:0}
@@ -58,6 +87,7 @@ const usedLatin = new Set(indexed.map(x=>x.letter));
   [hidden]{display:none!important}
 </style>
 <script>
+  import {encounterPools,chooseEncounters} from '../../lib/people-encounters.mjs';
   const search = document.querySelector<HTMLInputElement>('#people-search');
   const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-people-filter]')];
   const rows = [...document.querySelectorAll<HTMLLIElement>('#people-list .archive-entry')];
@@ -83,4 +113,22 @@ const usedLatin = new Set(indexed.map(x=>x.letter));
     updatePeople();
   }));
   search?.addEventListener('input',updatePeople);
+  const host=document.querySelector<HTMLElement>('#encounter-entries');
+  const next=document.querySelector<HTMLButtonElement>('#other-encounters');
+  const byId=new Map(rows.map(r=>[r.dataset.personId,r]));
+  const pools=encounterPools(rows.flatMap(r=>{try{return [JSON.parse(r.dataset.trace||'')]}catch{return []}}));
+  let step=0;
+  next?.addEventListener('click',()=>{
+    if(!host)return;
+    const entries=chooseEncounters(pools,++step).flatMap(p=>{
+      const row=byId.get(p.id);const a=row?.querySelector('a');if(!row||!a)return [];
+      const div=document.createElement('div');div.className='encounter-entry';
+      const span=(className:string,text:string)=>{const el=document.createElement('span');el.className=className;el.textContent=text;return el;};
+      div.append(span('encounter-kind',['First encounter','Reencounter','Rediscovery'][p.slot]),a.cloneNode(true));
+      if(row.dataset.context)div.append(span('people-context',row.dataset.context));
+      div.append(span('encounter-date',p.slot===0?p.first:p.slot===1?p.last:p.last||'From the archive'));
+      return [div];
+    });host.replaceChildren(...entries);
+  });
+  if(next&&rows.length<=1)next.hidden=true;
 </script>
