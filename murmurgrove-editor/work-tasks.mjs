@@ -1,3 +1,4 @@
+// MURMURGROVE_PARTIAL_PUBLICATION_V11
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {randomUUID} from 'node:crypto';
@@ -9,7 +10,14 @@ const exists=async p=>{try{await fs.access(p);return true;}catch(e){if(e.code===
 export async function workTasks(root,privateDir,p){
  const file=path.join(privateDir,'work-tasks.json');let rows=[];
  try{rows=JSON.parse(await fs.readFile(file,'utf8'));if(!Array.isArray(rows))throw Error('Invalid private task file');}catch(e){if(e.code!=='ENOENT')throw e;}
- if(p.action!=='list'){
+ if(p.action==='publication'){
+  const {type,slug,plan}=p;if(!types.has(type)||!slugOk(slug)||!plan||!Array.isArray(plan.open)||plan.open.length>3||plan.open.some(t=>!['document','reflect','connect'].includes(t))||(plan.complete!=null&&!['document','reflect','connect'].includes(plan.complete)))throw err('Invalid publication task plan');
+  if(!await exists(path.join(root,'src/data',type,slug+'.md')))throw err('Publish the record first.');
+  const title=String(p.title||slug).slice(0,300),updatedAt=new Date().toISOString();
+  for(const task of new Set(plan.open)){if(task!==plan.complete&&!rows.some(r=>r.type===type&&r.slug===slug&&r.task===task))rows.push({type,slug,task,title,status:'open',updatedAt});}
+  if(plan.complete){const i=rows.findIndex(r=>r.type===type&&r.slug===slug&&r.task===plan.complete),item={type,slug,task:plan.complete,title,status:'completed',updatedAt};if(i<0)rows.push(item);else rows[i]={...rows[i],...item};}
+  await fs.mkdir(privateDir,{recursive:true});const temp=file+'.'+randomUUID()+'.tmp';try{await fs.writeFile(temp,JSON.stringify(rows,null,2)+'\n',{mode:0o600});await fs.rename(temp,file);}finally{await fs.rm(temp,{force:true});}
+ }else if(p.action!=='list'){
   const {type,slug,task}=p;if(!types.has(type)||!slugOk(slug)||!kinds.has(task)||!['keep','complete','reopen'].includes(p.action))throw err('Invalid research task');
   const i=rows.findIndex(r=>r.type===type&&r.slug===slug&&r.task===task);
   if(p.action==='keep'){

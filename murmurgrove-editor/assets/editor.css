@@ -257,3 +257,6 @@ body[data-workspace=research] #publication-progress{display:none}
 @media(max-width:760px){#mg-task-nav{gap:5px 15px}#edit-form[data-mg-task=reflect] .body-field textarea{min-height:300px}}
 
 #mg-task-list .mg-task-filter{border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--muted);font:inherit;font-size:12px;padding:6px 0;margin:6px 0 10px;width:auto;max-width:100%}
+
+/* MURMURGROVE_PARTIAL_PUBLICATION_V11 */
+#mg-publication-plan{margin:12px 0;padding:10px 0;border-bottom:1px solid var(--line);color:var(--green);font-size:13px}#mg-publication-plan .mg-followup-choice{display:flex;gap:10px;align-items:center;margin:8px 0;color:var(--green)}#mg-publication-plan input[type=checkbox]{width:auto;accent-color:var(--green)}#mg-publication-plan select{margin:10px 0;width:auto;max-width:100%}#mg-task-actions #mg-publish-current{font-weight:600}

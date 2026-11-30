@@ -1,3 +1,4 @@
+// MURMURGROVE_PARTIAL_PUBLICATION_V11
 // MURMURGROVE_TASK_WORKSPACE_V1
 import {workTasks} from './work-tasks.mjs';
 import {archiveAfterPublish,cleanPublishedCopies,fingerprint} from './draft-lifecycle.mjs';
@@ -395,7 +396,7 @@ export async function createEditor({root=path.resolve(here,'..'),port=4317,openB
             try{const bytes=await fsp.readFile(file);items.push({type,slug,status:'draft',candidate:candidateFromDraft(type,slug,bytes,sha)});}catch(e){items.push({type,slug,status:'separate',message:e.status?e.message:'Linked private draft could not be read.'});}
           }return json(res,200,{items});
         }
-        if(u.pathname==='/api/bundle-publish')return await serializeWrite(async()=>{await manager.assertAvailable(p.type,p.slug);for(const n of p.bundle||[])await manager.assertAvailable(n.type,n.slug);const result=await publishBundle(p,{root,privateDir,draftDir,backupDir,normalise,getPaths,recordList,readCatalog,readConceptMeta,renderMd,saveAtomic,syncGraph,sha,exists});result.draftCleanup=await archiveAfterPublish(privateDir,p,normalise,cleanBundle);return json(res,200,result);});
+        if(u.pathname==='/api/bundle-publish')return await serializeWrite(async()=>{await manager.assertAvailable(p.type,p.slug);for(const n of p.bundle||[])await manager.assertAvailable(n.type,n.slug);const result=await publishBundle(p,{root,privateDir,draftDir,backupDir,normalise,getPaths,recordList,readCatalog,readConceptMeta,renderMd,saveAtomic,syncGraph,sha,exists});result.draftCleanup=await archiveAfterPublish(privateDir,p,normalise,cleanBundle);if(p.workPlan)try{await workTasks(root,privateDir,{action:'publication',type:p.type,slug:p.slug,title:p.fields?.title||p.fields?.name,plan:p.workPlan});}catch(e){result.workTaskWarning=e.message;}return json(res,200,result);});
         return await serializeWrite(async()=>{
         const type=requireType(p.type),slug=requireSlug(p.slug),paths=getPaths(root,type,slug);
         if(u.pathname==='/api/delete-draft'){
@@ -455,7 +456,7 @@ export async function createEditor({root=path.resolve(here,'..'),port=4317,openB
           await saveAtomic(link,JSON.stringify({type,slug,originalTextSha,linkedAt:new Date().toISOString(),privacy:'PRIVATE_LOCAL_REFERENCE'},null,2)+'\n');
         }
         const draftCleanup=await archiveAfterPublish(privateDir,p,normalise,cleanBundle);
-        return json(res,200,{ok:true,kind:'published',draftCleanup,relativePath:'src/data/'+type+'/'+slug+'.md',updated:!!old,sha256:sha(raw),research:{graphHash:syncResult.graph.graphHash,changed:syncResult.changed},warning:'Research source index synced. Pinned T0 and historical organism snapshots remain unchanged.'});
+        let workTaskWarning;if(p.workPlan)try{await workTasks(root,privateDir,{action:'publication',type,slug,title:fields.title||fields.name,plan:p.workPlan});}catch(e){workTaskWarning=e.message;}return json(res,200,{ok:true,kind:'published',draftCleanup,workTaskWarning,relativePath:'src/data/'+type+'/'+slug+'.md',updated:!!old,sha256:sha(raw),research:{graphHash:syncResult.graph.graphHash,changed:syncResult.changed},warning:'Research source index synced. Pinned T0 and historical organism snapshots remain unchanged.'});
         });
       }
       return json(res,404,{error:'Not found'});
