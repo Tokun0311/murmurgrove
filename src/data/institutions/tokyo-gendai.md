@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Yokohama
 name: パシフィコ横浜
 addressStatus: verified

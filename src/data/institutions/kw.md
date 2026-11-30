@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Berlin
 name: KW
 addressStatus: verified

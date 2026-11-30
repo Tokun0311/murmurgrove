@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Tokyo
 name: 森美術館 / Mori Art Museum
 addressStatus: verified

@@ -1,4 +1,5 @@
 ---
+visitStatus: researched
 city: East Java
 name: Biennale Jatim / 東ジャワビエンナーレ
 addressStatus: needs-review

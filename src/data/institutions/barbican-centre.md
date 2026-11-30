@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 name: "Barbican Centre"
 city: "London"
 website: "https://www.barbican.org.uk/"

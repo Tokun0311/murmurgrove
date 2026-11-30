@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 name: "Rockbund Art Museum"
 linkedPeople: []
 linkedExhibitions: []

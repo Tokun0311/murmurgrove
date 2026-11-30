@@ -1,3 +1,4 @@
+// MURMURGROVE_INSTITUTION_VISITS_V1
 // MURMURGROVE_LATENT_ENCOUNTERS_V1
 /** murmurgrove editor v0.3. Local-only, dependency-free Markdown editor. */
 import http from 'node:http';
@@ -21,7 +22,7 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const TYPE_FIELDS = {
   exhibitions: { required: ['title','region','location','kind'], optional: ['visitedOn','engagement','researchOn','plannedOn','recordedOn','researchSources','dateLabel','artists','documentedArtists','encounteredArtists','participantSources','concepts','institution','relatedInstitutions','exhibitionStart','exhibitionEnd','verification','website','curators','sources','linkedPeople','linkedInstitutions','linkedExhibitions','linkedConcepts','linkedWriting'] },
   people: { required: ['name'], optional: ['researchContext','kind','reading','sortName','nativeName','alternativeNames','linkedInstitutions','birthYear','deathYear','birthplace','basedIn','practiceFields','website','roles','sources','linkedPeople','linkedExhibitions','linkedConcepts','linkedWriting'] },
-  institutions: { required: ['name'], optional: ['city','longitude','latitude','locationType','address','addressStatus','addressSource','venueName','venueAddress','venueStatus','associatedProject','linkedPeople','linkedExhibitions','linkedConcepts','nativeName','alternativeNames','foundedYear','closedYear','country','institutionTypes','website','sources','linkedInstitutions','linkedWriting'] },
+  institutions: { required: ['name'], optional: ['visitStatus','city','longitude','latitude','locationType','address','addressStatus','addressSource','venueName','venueAddress','venueStatus','associatedProject','linkedPeople','linkedExhibitions','linkedConcepts','nativeName','alternativeNames','foundedYear','closedYear','country','institutionTypes','website','sources','linkedInstitutions','linkedWriting'] },
   concepts: { required: ['title'], optional: ['nativeName','alternativeNames','theoreticalSource','sources','linkedPeople','linkedInstitutions','linkedExhibitions','linkedConcepts','linkedWriting'] },
   writing: { required: ['title','date','description'], optional: ['type','language','tags','draft','website','sources','linkedPeople','linkedInstitutions','linkedExhibitions','linkedConcepts','linkedWriting'] }
 };
@@ -127,7 +128,7 @@ function normalise(type,submitted,{strict=false}={}){
       fields.verification ||= 'needs-review';
     }
     if(type==='institutions'){
-      for(const [k,valid] of Object.entries({locationType:['site','city','variable'],addressStatus:['verified','needs-review'],venueStatus:['user-supplied','reference']}))if(fields[k]&&!valid.includes(fields[k]))throw Object.assign(new Error('Invalid '+k),{status:422});
+      for(const [k,valid] of Object.entries({visitStatus:['visited','researched','unspecified'],locationType:['site','city','variable'],addressStatus:['verified','needs-review'],venueStatus:['user-supplied','reference']}))if(fields[k]&&!valid.includes(fields[k]))throw Object.assign(new Error('Invalid '+k),{status:422});
       if(fields.addressSource){try{new URL(fields.addressSource)}catch{throw Object.assign(new Error('Invalid address source URL'),{status:422})}}
     }
     if(type==='writing'){

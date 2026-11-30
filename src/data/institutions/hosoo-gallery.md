@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Kyoto
 name: HOSOO GALLERY
 addressStatus: verified

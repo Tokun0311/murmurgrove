@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Berlin
 name: Hamburger Bahnhof
 addressStatus: verified

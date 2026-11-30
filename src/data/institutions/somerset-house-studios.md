@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 name: "Somerset House Studios"
 city: "London"
 institutionTypes: ["实验性艺术生产平台","艺术家驻留及跨学科创作中心"]

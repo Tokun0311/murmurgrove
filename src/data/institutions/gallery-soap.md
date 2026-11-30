@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Kitakyushu
 name: GALLERY SOAP
 addressStatus: verified

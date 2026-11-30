@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Tokyo
 name: 世田谷美術館
 addressStatus: verified

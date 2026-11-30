@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Copenhagen
 name: Cisternerne
 addressStatus: verified

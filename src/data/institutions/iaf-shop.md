@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Fukuoka
 name: IAF SHOP*
 addressStatus: verified

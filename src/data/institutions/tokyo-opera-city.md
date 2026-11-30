@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Tokyo
 name: 東京オペラシティ アートギャラリー
 addressStatus: verified

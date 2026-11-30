@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 name: "Take Ninagawa"
 city: "Tokyo"
 locationType: "city"

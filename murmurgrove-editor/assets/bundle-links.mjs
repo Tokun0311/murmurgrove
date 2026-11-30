@@ -1,8 +1,9 @@
+// MURMURGROVE_INSTITUTION_VISITS_V1
 // Shared by the local editor UI and publication validator. Only explicit links count.
 export const ROOT_GROUPS={artists:'people',curators:'people',institution:'institutions',relatedInstitutions:'institutions',concepts:'concepts'};
 export const ASSOCIATIONS={linkedPeople:'people',linkedInstitutions:'institutions',linkedExhibitions:'exhibitions',linkedConcepts:'concepts',linkedWriting:'writing'};
 export const STAGE_TYPES=['people','institutions','concepts'];
-export const PROFILE_KEYS={people:['reading','sortName','birthYear','deathYear','birthplace','basedIn','practiceFields','website','roles','sources'],institutions:['nativeName','alternativeNames','foundedYear','closedYear','institutionTypes','country','address','website','sources','longitude','latitude','locationType','addressStatus','addressSource','venueName','venueAddress','venueStatus','associatedProject'],concepts:['nativeName','alternativeNames','theoreticalSource','sources']};
+export const PROFILE_KEYS={people:['reading','sortName','birthYear','deathYear','birthplace','basedIn','practiceFields','website','roles','sources'],institutions:['visitStatus','nativeName','alternativeNames','foundedYear','closedYear','institutionTypes','country','address','website','sources','longitude','latitude','locationType','addressStatus','addressSource','venueName','venueAddress','venueStatus','associatedProject'],concepts:['nativeName','alternativeNames','theoreticalSource','sources']};
 export const refKey=({type,slug})=>type+':'+slug;
 export function recordRefs(type,fields={}){
  const groups=type==='exhibitions'?{...ROOT_GROUPS,...ASSOCIATIONS}:ASSOCIATIONS;

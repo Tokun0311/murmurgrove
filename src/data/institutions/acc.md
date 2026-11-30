@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Gwangju
 name: ACC
 addressStatus: verified

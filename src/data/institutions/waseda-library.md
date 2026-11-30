@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Tokyo
 name: 早稲田大学
 addressStatus: verified

@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: London
 name: Victoria and Albert Museum (V&A)
 addressStatus: verified

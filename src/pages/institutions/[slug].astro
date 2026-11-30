@@ -1,7 +1,10 @@
 ---
+// MURMURGROVE_INSTITUTION_VISITS_V1
 import geography from "../../lib/geographic-index.json";
 import {recordNames} from '../../lib/record-names.mjs';
 import ArchiveProfile from "../../components/ArchiveProfile.astro";
+import InstitutionVisitMark from "../../components/InstitutionVisitMark.astro";
+import {visitLabel} from "../../lib/institution-visit.mjs";
 import ArchiveSources from "../../components/ArchiveSources.astro";
 import {archiveDay,engagementLabel} from '../../lib/exhibition-engagement.mjs';
 import Base from '../../layouts/Base.astro';
@@ -20,6 +23,8 @@ const exhibitions=(await getCollection('exhibitions')).filter(e=>relatedIds.has(
 ---
 <Base title={`${names.primary} | murmurgrove`} description={`Research notes and related exhibitions for ${names.primary}${item.data.city ? ` in ${item.data.city}` : ""} in the murmurgrove archive.`}><article class="article"><nav class="record-nav" aria-label="Record navigation"><a class="eyebrow" href="/institutions/">← Institutions & Spaces</a><OrganismLink path={`/institutions/${item.id}/`}/></nav><h1>{names.primary}</h1>{names.native && <p class="lead">{names.native}</p>}{names.aliases.length>0 && <p class="note">{names.aliases.join(" · ")}</p>}
   <div class="institution-location-info">
+    <p><InstitutionVisitMark status={item.data.visitStatus}/><strong>{visitLabel(item.data.visitStatus)}</strong></p>
+    {item.data.visitStatus==='visited' && <p>Recorded as visited; related exhibition dates are not necessarily dates of a visit to this institution.</p>}
     {item.data.associatedProject && <p><strong>Related programme</strong> · {item.data.associatedProject}</p>}
     {item.data.venueName && item.data.venueName!==item.data.name && <p><strong>Venue</strong> · {item.data.venueName}</p>}
     {item.data.venueAddress && <p><strong>Recorded venue address</strong> · {item.data.venueAddress} {item.data.venueStatus==='reference' && <em>(historical reference; not confirmed as this event’s venue)</em>}</p>}

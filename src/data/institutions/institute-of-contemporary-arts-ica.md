@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 name: "Institute of Contemporary Arts (ICA)"
 city: "London"
 website: "https://www.ica.art/"

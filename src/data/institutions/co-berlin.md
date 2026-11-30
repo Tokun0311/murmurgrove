@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Berlin
 name: C/O Berlin
 addressStatus: verified

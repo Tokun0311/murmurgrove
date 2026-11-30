@@ -1,6 +1,8 @@
 ---
+// MURMURGROVE_INSTITUTION_VISITS_V1
 import {institutionListNames} from '../../lib/record-names.mjs';
 import Base from '../../layouts/Base.astro';
+import InstitutionVisitMark from '../../components/InstitutionVisitMark.astro';
 import {getCollection} from 'astro:content';
 const sourceItems=await getCollection('institutions');
 
@@ -104,7 +106,7 @@ const unmapped = items.filter(item => !item.data.city || !cityMeta[item.data.cit
                 {cities.map(({city,entries}) => (
                   <section class="map-popup-group">
                     <h3>{city}</h3>
-                    <ul>{entries.map(item=><li><a href={`/institutions/${item.id}/`}>{institutionListNames(item.data,item.id).display}</a></li>)}</ul>
+                    <ul>{entries.map(item=><li><a href={`/institutions/${item.id}/`}><InstitutionVisitMark status={item.data.visitStatus}/>{institutionListNames(item.data,item.id).display}</a></li>)}</ul>
                   </section>
                 ))}
               </div>
@@ -131,6 +133,7 @@ const unmapped = items.filter(item => !item.data.city || !cityMeta[item.data.cit
       </div>
     </section>
 
+    <p class="institution-visit-legend" aria-label="Institution visit status"><InstitutionVisitMark status="visited"/> Visited <span>·</span> <InstitutionVisitMark status="researched"/> Research / reference only <span>·</span> <InstitutionVisitMark status="unspecified"/> Not specified</p>
     <label class="sr-only" for="institution-search">Find an institution</label>
     <input id="institution-search" type="search" placeholder="Find an institution" autocomplete="off" />
     <p class="institution-search-count" id="institution-filter-count" role="status" aria-live="polite">{items.length} institutions</p>
@@ -146,7 +149,7 @@ const unmapped = items.filter(item => !item.data.city || !cityMeta[item.data.cit
               <section class="institution-city-group" aria-label={`${city} institutions`}>
                 <h3>{city}</h3>
                 <ul class="institution-city-list">
-                  {cityEntries.map(item => <li data-name-terms={[...institutionListNames(item.data,item.id).terms,item.data.venueName||''].join(' ')}><a href={`/institutions/${item.id}/`}>{institutionListNames(item.data,item.id).display}{institutionListNames(item.data,item.id).related && <small class="institution-related-title">{institutionListNames(item.data,item.id).related}</small>}</a></li>)}
+                  {cityEntries.map(item => <li data-name-terms={[...institutionListNames(item.data,item.id).terms,item.data.venueName||''].join(' ')}><a href={`/institutions/${item.id}/`}><InstitutionVisitMark status={item.data.visitStatus}/>{institutionListNames(item.data,item.id).display}{institutionListNames(item.data,item.id).related && <small class="institution-related-title">{institutionListNames(item.data,item.id).related}</small>}</a></li>)}
                 </ul>
               </section>
             ))}
@@ -157,7 +160,7 @@ const unmapped = items.filter(item => !item.data.city || !cityMeta[item.data.cit
         <section class="institution-country-group" data-institution-group="unmapped" aria-label="Unclassified institutions">
           <header class="institution-country-header"><h2>Location not yet specified</h2></header>
           <ul class="institution-city-list institution-ungrouped-list">
-            {unmapped.map(item => <li data-name-terms={[...institutionListNames(item.data,item.id).terms,item.data.venueName||''].join(' ')}><a href={`/institutions/${item.id}/`}>{institutionListNames(item.data,item.id).display}{institutionListNames(item.data,item.id).related && <small class="institution-related-title">{institutionListNames(item.data,item.id).related}</small>}</a></li>)}
+            {unmapped.map(item => <li data-name-terms={[...institutionListNames(item.data,item.id).terms,item.data.venueName||''].join(' ')}><a href={`/institutions/${item.id}/`}><InstitutionVisitMark status={item.data.visitStatus}/>{institutionListNames(item.data,item.id).display}{institutionListNames(item.data,item.id).related && <small class="institution-related-title">{institutionListNames(item.data,item.id).related}</small>}</a></li>)}
           </ul>
         </section>
       )}
@@ -168,6 +171,8 @@ const unmapped = items.filter(item => !item.data.city || !cityMeta[item.data.cit
 <style>
   /* murmurgrove geographic index: one map plane, one text grid, no nested cards. */
   .institutions-page { position:relative; isolation:auto; }
+  .institution-visit-legend {color:var(--quiet);font-size:.75rem;line-height:1.7;margin:.6rem 0;}
+  .institution-visit-legend span{margin:0 .3rem;}
   .world-map-section { position:relative; margin:0; min-height:0; }
   .institutions-page.archive { padding-top:clamp(12px,1.6vw,22px); }
   .map-heading { display:none; }

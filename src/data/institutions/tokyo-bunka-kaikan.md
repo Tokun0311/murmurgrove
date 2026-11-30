@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Tokyo
 name: 東京文化会館
 addressStatus: verified

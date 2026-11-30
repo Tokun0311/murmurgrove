@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Hong Kong
 name: M+
 addressStatus: verified

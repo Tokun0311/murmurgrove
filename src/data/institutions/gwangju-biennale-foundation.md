@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 name: "Gwangju Biennale Foundation"
 city: "Gwangju"
 linkedPeople: []

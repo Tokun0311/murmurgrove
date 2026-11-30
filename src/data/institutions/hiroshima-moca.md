@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Hiroshima
 name: 広島市現代美術館
 addressStatus: verified

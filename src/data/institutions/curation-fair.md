@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Tokyo
 name: kudan house
 addressStatus: needs-review

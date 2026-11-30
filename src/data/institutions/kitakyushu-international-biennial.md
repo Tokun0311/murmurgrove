@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Kitakyushu
 name: 北九州国際ビエンナーレ
 addressStatus: needs-review

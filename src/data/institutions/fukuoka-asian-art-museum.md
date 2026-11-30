@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Fukuoka
 name: 福岡アジア美術館
 addressStatus: verified

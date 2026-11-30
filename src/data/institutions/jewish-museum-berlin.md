@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Berlin
 name: Jewish Museum Berlin
 addressStatus: verified

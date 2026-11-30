@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Takamatsu
 name: SYNDICATE
 address: "〒760-0047 香川県高松市塩屋町9-9 渡辺ビル2F西"

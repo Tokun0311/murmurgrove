@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 name: "British Council"
 city: "London"
 website: "https://www.britishcouncil.org/"

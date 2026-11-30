@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Phuket
 name: Pearl Bowl
 addressStatus: needs-review

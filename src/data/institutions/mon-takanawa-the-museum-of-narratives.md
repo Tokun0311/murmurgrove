@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 name: "MoN Takanawa:The Museum of Narratives"
 city: "Tokyo"
 website: "https://montakanawa.jp/"

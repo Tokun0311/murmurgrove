@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Tokyo
 name: WHAT MUSEUM
 addressStatus: verified

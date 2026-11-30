@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Tokyo
 name: 21_21 DESIGN SIGHT
 addressStatus: verified

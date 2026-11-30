@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 name: "Arts Council Tokyo"
 city: "Tokyo"
 linkedPeople: []

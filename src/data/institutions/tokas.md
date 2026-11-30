@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Tokyo
 name: Tokyo Arts and Space
 addressStatus: verified

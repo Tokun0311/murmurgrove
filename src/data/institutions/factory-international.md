@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 name: "Factory International"
 city: "Manchester"
 linkedPeople: []

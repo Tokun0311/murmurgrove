@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Tokyo
 name: 東京国際フォーラム
 addressStatus: verified

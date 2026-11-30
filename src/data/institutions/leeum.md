@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Seoul
 name: Leeum Museum
 addressStatus: verified

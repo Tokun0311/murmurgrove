@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Tokyo
 name: 国立新美術館
 addressStatus: verified

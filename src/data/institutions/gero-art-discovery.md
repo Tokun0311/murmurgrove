@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Gero
 name: Gero Art Discovery 2026
 addressStatus: needs-review

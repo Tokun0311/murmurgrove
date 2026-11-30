@@ -1,3 +1,4 @@
+// MURMURGROVE_INSTITUTION_VISITS_V1
 // MURMURGROVE_LATENT_ENCOUNTERS_V1
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
@@ -32,7 +33,7 @@ const people = defineCollection({
 });
 const institutions = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/data/institutions' }),
-  schema: z.object({ name: z.string(), city: z.string().optional(), longitude: z.number().optional(), latitude: z.number().optional(), locationType: z.enum(['site','city','variable']).optional(), address: z.string().optional(), addressStatus: z.enum(['verified','needs-review']).optional(), addressSource: z.string().url().optional(), venueName: z.string().optional(), venueAddress: z.string().optional(), venueStatus: z.enum(['user-supplied','reference']).optional(), associatedProject: z.string().optional(), linkedPeople: z.array(z.string()).default([]), linkedExhibitions: z.array(z.string()).default([]), linkedConcepts: z.array(z.string()).default([]), nativeName: z.string().optional(), alternativeNames: z.array(z.string()).default([]), foundedYear: z.string().optional(), closedYear: z.string().optional(), country: z.string().optional(), institutionTypes: z.array(z.string()).default([]), website: z.string().optional(), sources: z.array(z.string()).default([]), linkedInstitutions: z.array(z.string()).default([]), linkedWriting: z.array(z.string()).default([]) })
+  schema: z.object({ name: z.string(), visitStatus: z.enum(['visited','researched','unspecified']).optional(), city: z.string().optional(), longitude: z.number().optional(), latitude: z.number().optional(), locationType: z.enum(['site','city','variable']).optional(), address: z.string().optional(), addressStatus: z.enum(['verified','needs-review']).optional(), addressSource: z.string().url().optional(), venueName: z.string().optional(), venueAddress: z.string().optional(), venueStatus: z.enum(['user-supplied','reference']).optional(), associatedProject: z.string().optional(), linkedPeople: z.array(z.string()).default([]), linkedExhibitions: z.array(z.string()).default([]), linkedConcepts: z.array(z.string()).default([]), nativeName: z.string().optional(), alternativeNames: z.array(z.string()).default([]), foundedYear: z.string().optional(), closedYear: z.string().optional(), country: z.string().optional(), institutionTypes: z.array(z.string()).default([]), website: z.string().optional(), sources: z.array(z.string()).default([]), linkedInstitutions: z.array(z.string()).default([]), linkedWriting: z.array(z.string()).default([]) })
 });
 const concepts = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/data/concepts' }),

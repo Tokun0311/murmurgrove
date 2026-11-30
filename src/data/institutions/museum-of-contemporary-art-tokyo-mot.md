@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 name: "Museum of Contemporary Art Tokyo（MOT）"
 city: "Tokyo"
 locationType: "site"

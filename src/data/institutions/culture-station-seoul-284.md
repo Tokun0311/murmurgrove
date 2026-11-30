@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Seoul
 name: 文化駅ソウル284
 addressStatus: verified

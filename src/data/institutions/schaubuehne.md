@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Berlin
 name: Schaubühne
 addressStatus: verified

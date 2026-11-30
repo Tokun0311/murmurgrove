@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Tokyo
 name: MIDORI.so
 addressStatus: verified

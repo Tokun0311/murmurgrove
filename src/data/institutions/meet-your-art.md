@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Tokyo
 name: 寺田倉庫
 addressStatus: verified

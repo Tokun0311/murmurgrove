@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 name: "ANOMALY"
 city: "Tokyo"
 locationType: "city"

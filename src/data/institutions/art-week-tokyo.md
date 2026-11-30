@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: "Tokyo"
 name: "Art Week Tokyo (AWT)"
 addressStatus: "needs-review"

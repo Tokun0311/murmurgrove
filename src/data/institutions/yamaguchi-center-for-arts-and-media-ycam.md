@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 name: "Yamaguchi Center for Arts and Media（YCAM）"
 city: "Yamaguchi"
 longitude: 129.467278

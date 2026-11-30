@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Tokyo
 name: NTT InterCommunication Center (ICC)
 addressStatus: verified

@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 name: "ShugoArts"
 linkedPeople: []
 linkedExhibitions: []

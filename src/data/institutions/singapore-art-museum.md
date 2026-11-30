@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Singapore
 name: Singapore Art Museum
 addressStatus: verified

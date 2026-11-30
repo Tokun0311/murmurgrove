@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Tokamachi
 name: 奴奈川キャンパス
 addressStatus: verified

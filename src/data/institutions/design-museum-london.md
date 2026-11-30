@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: London
 name: Design Museum (London)
 addressStatus: verified

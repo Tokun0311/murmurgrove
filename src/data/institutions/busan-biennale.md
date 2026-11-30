@@ -1,4 +1,5 @@
 ---
+visitStatus: visited
 city: Busan
 name: Busan Museum of Contemporary Art
 addressStatus: needs-review

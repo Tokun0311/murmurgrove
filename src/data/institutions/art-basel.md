@@ -1,4 +1,5 @@
 ---
+visitStatus: researched
 name: "Art Basel"
 city: "Basel"
 locationType: "variable"
