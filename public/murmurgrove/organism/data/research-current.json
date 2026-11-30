@@ -1,8 +1,8 @@
 {
   "schema": "murmurgrove.read-only-research-optics.1",
   "mode": "DERIVED_CURRENT_SOURCE_READING",
-  "graphHash": "8ad4ec55a27aa09017405ae2b4f68765321f09fca68c76a4ddb2aba22f0db96d",
-  "generatedAt": "2026-11-30T07:17:31.716Z",
+  "graphHash": "d0fe97bbe9ccbc82d48a011bacab5b753bab30545eb4dc3b9e6205f0d193c741",
+  "generatedAt": "2026-11-30T07:43:29.345Z",
   "links": [
     {
       "source": "concepts:archival-practices",
@@ -28,6 +28,41 @@
       "source": "concepts:sound-and-technology",
       "target": "institutions:tokyo-node",
       "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "concepts:artist-residency",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "concepts:concepts-bce9849f3ebf314c",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "concepts:curatorial-practices",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "concepts:institutional-studies",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "concepts:memory-and-place",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "concepts:performance",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "concepts:site-specificity",
+      "kind": "recorded-link"
     },
     {
       "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
@@ -3160,7 +3195,14 @@
     "people:hiroyuki-oki": 3,
     "concepts:sound-and-technology": 10,
     "institutions:tokyo-node": 3,
-    "exhibitions:2025-04-01-setouchi-triennale-2025": 91,
+    "exhibitions:2025-04-01-setouchi-triennale-2025": 98,
+    "concepts:artist-residency": 4,
+    "concepts:concepts-bce9849f3ebf314c": 4,
+    "concepts:curatorial-practices": 17,
+    "concepts:institutional-studies": 21,
+    "concepts:memory-and-place": 8,
+    "concepts:performance": 11,
+    "concepts:site-specificity": 7,
     "institutions:fukutake-foundation": 1,
     "institutions:setouchi-triennale-executive-committee": 1,
     "people:aki-yamamoto": 1,
@@ -3253,8 +3295,6 @@
     "people:yusuke-asai": 1,
     "people:zen-teh": 1,
     "exhibitions:2026-01-02-01": 28,
-    "concepts:curatorial-practices": 16,
-    "concepts:institutional-studies": 20,
     "institutions:mori-art-museum": 2,
     "people:a-a-murakami": 1,
     "people:amefurashi": 1,
@@ -3285,7 +3325,6 @@
     "institutions:hosoo-gallery": 2,
     "people:carsten-nicolai": 1,
     "exhibitions:2026-01-08-03": 4,
-    "concepts:memory-and-place": 7,
     "institutions:artizon-museum": 1,
     "people:shiga-lieko": 1,
     "people:yamashiro-chikako": 1,
@@ -3306,7 +3345,6 @@
     "concepts:moving-image": 4,
     "institutions:tokyo-photographic-art-museum": 3,
     "exhibitions:2026-02-13-09": 3,
-    "concepts:performance": 10,
     "institutions:tokyo-metropolitan-theatre": 2,
     "people:saeborg": 1,
     "exhibitions:2026-02-14-10": 2,
@@ -3345,7 +3383,6 @@
     "institutions:gyre-gallery": 2,
     "people:zadok-ben-david": 1,
     "exhibitions:2026-04-24-24": 2,
-    "concepts:site-specificity": 6,
     "institutions:thailand-biennale": 1,
     "exhibitions:2026-04-26-25": 2,
     "institutions:singapore-art-museum": 3,
@@ -3358,7 +3395,6 @@
     "institutions:midori-so": 1,
     "people:ruangrupa": 1,
     "exhibitions:2026-05-23-29": 2,
-    "concepts:artist-residency": 3,
     "institutions:tokas": 2,
     "exhibitions:2026-05-23-30": 2,
     "exhibitions:2026-05-29-31": 3,
@@ -3553,7 +3589,6 @@
     "people:x-zhu-nowell": 1,
     "exhibitions:2026-11-14-2026": 50,
     "concepts:concepts-8ee9b0463eb6c4b5": 2,
-    "concepts:concepts-bce9849f3ebf314c": 3,
     "institutions:arts-maebashi": 1,
     "people:alexa-kumiko-hatanaka": 1,
     "people:atsushi-tadokoro": 1,
