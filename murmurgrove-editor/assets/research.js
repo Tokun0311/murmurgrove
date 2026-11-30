@@ -65,9 +65,9 @@ async function loadRelations(){try{const data=await req('/api/relations');claims
  }catch(e){status('relation-message',e.message,true)}}
 async function loadConceptMeta(){try{const r=await req('/api/concept-meta');conceptsMeta=r.concepts||{};showConcept()}catch(e){status('concept-message',e.message,true)}}
 function showConcept(){const ref=value('concept-pick'),id=ref.split(':')[1],c=conceptsMeta[id]||{};$('concept-stage').value=c.status||'provisional';$('concept-aliases').value=(c.aliases||[]).join('\n');
- for(const field of ['definition','interpretation','development'])$('concept-'+field).value=c[field]||'';}
+ for(const field of ['definition','interpretation','development','questions','tensions'])$('concept-'+field).value=c[field]||'';}
 async function saveConcept(){const id=value('concept-pick').split(':')[1];if(!id)return status('concept-message','Choose a published concept first.',true);
- const payload={id,status:value('concept-stage'),aliases:value('concept-aliases').split(/\r?\n/).map(s=>s.trim()).filter(Boolean),definition:value('concept-definition'),interpretation:value('concept-interpretation'),development:value('concept-development'),confirm:true};
+ const payload={id,status:value('concept-stage'),aliases:value('concept-aliases').split(/\r?\n/).map(s=>s.trim()).filter(Boolean),definition:value('concept-definition'),interpretation:value('concept-interpretation'),development:value('concept-development'),questions:value('concept-questions'),tensions:value('concept-tensions'),confirm:true};
  if(!confirm('Save concept memory and aliases to the PUBLIC local research layer? Private Word files will not be included.'))return;
  try{const r=await req('/api/concept-meta',payload);status('concept-message',`Saved ${id}. Lifecycle: ${r.meta.status}. The current source graph is regenerated; previous source versions remain available.`);await loadConceptMeta()}catch(e){status('concept-message',e.message,true)}}
 async function mergeConceptUI(){const from=value('concept-merge-from').split(':')[1],to=value('concept-merge-to').split(':')[1],reason=value('concept-merge-reason').trim();

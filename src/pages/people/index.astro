@@ -35,6 +35,13 @@ const traces=buildPeopleTraces(currentGraph,peopleEvidenceSource);
         </div>
         <button type="button" id="people-drift-again" hidden>Drift again <span aria-hidden="true">↻</span></button>
       </div>
+      <div id="people-evidence-filters" class="people-mode-options people-evidence-filters" role="group" aria-label="Research relationship" hidden>
+        <button type="button" data-evidence-filter="all" aria-pressed="true">All records</button>
+        <button type="button" data-evidence-filter="documented" aria-pressed="false">Documented only</button>
+        <button type="button" data-evidence-filter="encountered" aria-pressed="false">Encountered</button>
+        <button type="button" data-evidence-filter="engaged" aria-pressed="false">Engaged</button>
+      </div>
+      <p id="people-evidence-note" class="people-result-count" hidden>Filters reflect recorded relationships, not a ranking. Encountered and Engaged can overlap.</p>
       <nav id="people-alphabet" class="people-index-nav" aria-label="Browse people alphabetically">
         <div class="filter-languages people-index-buttons" aria-label="Latin alphabet filters">
           <button type="button" data-people-filter="all" aria-pressed="true">All</button>
@@ -45,7 +52,7 @@ const traces=buildPeopleTraces(currentGraph,peopleEvidenceSource);
       <p id="people-result-count" class="people-result-count" role="status" aria-live="polite">{items.length} people &amp; collectives</p>
     </div>
     <ol class="archive-list" id="people-list">
-      {indexed.map(({item,letter,names})=>{const history=traces.get(item.id);const n=traceCount(history);const counts=evidenceCounts(history);const summary=evidenceSummary(counts);return <li class="archive-entry" data-people-name={[...names.terms,...aliasesForPath('/people/'+item.id+'/')].join(' ').toLocaleLowerCase()} data-letter={letter} data-person-id={item.id}>
+      {indexed.map(({item,letter,names})=>{const history=traces.get(item.id);const n=traceCount(history);const counts=evidenceCounts(history);const summary=evidenceSummary(counts);return <li class="archive-entry" data-people-name={[...names.terms,...aliasesForPath('/people/'+item.id+'/')].join(' ').toLocaleLowerCase()} data-letter={letter} data-person-id={item.id} data-documented={counts.documented>0?"yes":"no"} data-encountered={counts.encountered>0?"yes":"no"} data-engaged={counts.engaged>0?"yes":"no"}>
         <a href={`/people/${item.id}/`}><span class="person-latin">{names.primary}</span>{names.native && <span class="person-native">{names.native}</span>}</a>{item.data.researchContext && <span class="people-context">{item.data.researchContext}</span>}
         {n>0&&<button type="button" class="people-trace" aria-label={`${n} archive ${n===1?'record':'records'}: ${summary}`} aria-expanded="false" title={`${n} archive records · ${summary}`}><span class="trace-dots" aria-hidden="true">{evidenceDots(counts).map(kind=><TraceMark kind={kind}/>)}</span><span class="trace-total" aria-hidden="true">{summary}</span></button>}
       </li>})}
@@ -58,9 +65,10 @@ const traces=buildPeopleTraces(currentGraph,peopleEvidenceSource);
   .people-context{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;font-size:11px;color:var(--quiet);line-height:1.45}
   .people-modes,.people-mode-options{display:flex;align-items:center;gap:1.25rem}
   .people-modes{justify-content:space-between;margin-top:1rem}
-  .people-modes button,.people-trace{appearance:none;border:0;border-radius:0;background:transparent;box-shadow:none;color:var(--quiet);font:inherit;font-size:12px;cursor:pointer;padding:5px 0;line-height:1.5}
-  .people-modes button[aria-pressed="true"]{color:var(--ink);text-decoration:underline;text-underline-offset:5px}
-  .people-modes button:focus-visible,.people-trace:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+  .people-evidence-filters{margin-top:1rem;flex-wrap:wrap;gap:.5rem 1.25rem}
+  .people-evidence-filters button,.people-modes button,.people-trace{appearance:none;border:0;border-radius:0;background:transparent;box-shadow:none;color:var(--quiet);font:inherit;font-size:12px;cursor:pointer;padding:5px 0;line-height:1.5}
+  .people-evidence-filters button[aria-pressed="true"],.people-modes button[aria-pressed="true"]{color:var(--ink);text-decoration:underline;text-underline-offset:5px}
+  .people-evidence-filters button:focus-visible,.people-modes button:focus-visible,.people-trace:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
   .people-trace{display:flex;align-items:center;gap:8px;min-height:24px;max-width:100%;padding:3px 0}
   .trace-dots{display:flex;align-items:center;gap:2px;flex:none}
   .people-trace{flex-wrap:wrap;text-align:left}
@@ -97,6 +105,8 @@ const traces=buildPeopleTraces(currentGraph,peopleEvidenceSource);
   const count = document.querySelector<HTMLElement>('#people-result-count');
   const empty = document.querySelector<HTMLElement>('#people-empty');
   let selected = 'all';
+  let evidence = 'all';
+  const evidenceButtons=[...document.querySelectorAll<HTMLButtonElement>('[data-evidence-filter]')];
   const normalizeSearch=(value:string)=>value.normalize('NFKD').toLocaleLowerCase().replace(/[\p{M}\p{P}\p{Z}\s\u200B\uFEFF]/gu,'');
   function updatePeople() {
     const q=normalizeSearch(search?.value||'');
@@ -104,7 +114,8 @@ const traces=buildPeopleTraces(currentGraph,peopleEvidenceSource);
     for(const row of rows){
       const matchesFilter=selected==='all'||(selected==='other'?!row.dataset.letter:row.dataset.letter===selected);
       const matchesSearch=!q||normalizeSearch(row.dataset.peopleName||'').includes(q);
-      row.hidden=!(matchesFilter&&matchesSearch);
+      const matchesEvidence=evidence==='all'||(evidence==='documented'?row.dataset.documented==='yes'&&row.dataset.encountered!=='yes'&&row.dataset.engaged!=='yes':row.dataset[evidence]==='yes');
+      row.hidden=!(matchesFilter&&matchesSearch&&matchesEvidence);
       if(!row.hidden)shown++;
     }
     if(count)count.textContent=`${shown} ${shown===1?'person / collective':'people & collectives'}`;
@@ -116,6 +127,12 @@ const traces=buildPeopleTraces(currentGraph,peopleEvidenceSource);
     updatePeople();
   }));
   search?.addEventListener('input',updatePeople);
+  evidenceButtons.forEach(button=>button.addEventListener('click',()=>{
+    evidence=button.dataset.evidenceFilter||'all';
+    evidenceButtons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));updatePeople();
+  }));
+  document.querySelector<HTMLElement>('#people-evidence-filters')?.removeAttribute('hidden');
+  document.querySelector<HTMLElement>('#people-evidence-note')?.removeAttribute('hidden');
   const list=document.querySelector<HTMLOListElement>('#people-list');
   const modes=document.querySelector<HTMLElement>('#people-modes');
   const modeButtons=[...document.querySelectorAll<HTMLButtonElement>('[data-people-mode]')];

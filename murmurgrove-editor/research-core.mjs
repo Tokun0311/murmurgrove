@@ -89,7 +89,7 @@ export async function appendEvent(root,event){const dir=path.join(root,SOURCE_DI
 }
 export async function readConceptMeta(root){const p=path.join(root,SOURCE_DIR,'concepts.json');if(!await exists(p))return {};
  const obj=JSON.parse(await fs.readFile(p,'utf8'));if(!obj||typeof obj!=='object'||Array.isArray(obj))throw Error('Invalid concepts metadata');return obj;}
-export async function updateConceptMeta(root,{id,aliases=[],status='provisional',definition='',interpretation='',development=''}){
+export async function updateConceptMeta(root,{id,aliases=[],status='provisional',definition='',interpretation='',development='',questions,tensions}){
  if(!slugValid(id)||!['provisional','mature'].includes(status))throw Error('Invalid concept ID or lifecycle');
  const records=await readArchive(root);if(!records.some(r=>r.type==='concepts'&&r.id===id))throw Error('Publish concept before changing lifecycle');
  if(!Array.isArray(aliases)||aliases.length>30||aliases.some(x=>typeof x!=='string'||x.length>120))throw Error('Invalid aliases');
@@ -98,8 +98,11 @@ export async function updateConceptMeta(root,{id,aliases=[],status='provisional'
  if(existing[id]?.mergedInto)throw Error('This Concept has been merged into '+existing[id].mergedInto+'. Edit the canonical Concept; old research history stays preserved.');
  const allNames=new Map();for(const r of records.filter(r=>r.type==='concepts')){allNames.set(norm(r.title),r.id);for(const a of existing[r.id]?.aliases||[])allNames.set(norm(a),r.id);}
  for(const alias of cleaned){const owner=allNames.get(norm(alias));if(owner&&owner!==id)throw Error(`Alias already belongs to concept ${owner}. Request a human-reviewed merge instead.`);}
- const values=[definition,interpretation,development];if(values.some(v=>typeof v!=='string'||v.length>25000))throw Error('Concept notes exceed limits');
- const updated={...existing,[id]:{status,aliases:cleaned,definition,interpretation,development,updatedAt:new Date().toISOString(),previousHash:existing[id]?hash(existing[id]):null}};
+ // Omitted fields from older clients preserve existing notes; explicit empty text clears them.
+ questions=questions===undefined?(existing[id]?.questions||''):questions;
+ tensions=tensions===undefined?(existing[id]?.tensions||''):tensions;
+ const values=[definition,interpretation,development,questions,tensions];if(values.some(v=>typeof v!=='string'||v.length>25000))throw Error('Concept notes exceed limits');
+ const updated={...existing,[id]:{status,aliases:cleaned,definition,interpretation,development,questions,tensions,updatedAt:new Date().toISOString(),previousHash:existing[id]?hash(existing[id]):null}};
  const p=path.join(root,SOURCE_DIR,'concepts.json');await fs.mkdir(path.dirname(p),{recursive:true});
  // Save an immutable, source-readable revision of the concept thinking before advancing its current view.
  const historyDir=path.join(root,SOURCE_DIR,'concept-history',id);await fs.mkdir(historyDir,{recursive:true});
