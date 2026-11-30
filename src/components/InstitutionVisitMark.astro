@@ -3,10 +3,10 @@ import {visitLabel,visitStatus} from '../lib/institution-visit.mjs';
 const {status}=Astro.props;
 const kind=visitStatus(status);
 ---
-<span class:list={['institution-visit-mark',kind]} role="img" aria-label={visitLabel(kind)} title={visitLabel(kind)}></span>
+<svg class:list={['institution-visit-mark',kind]} width="6" height="6" viewBox="0 0 8 8" role="img" aria-label={visitLabel(kind)}>
+  <title>{visitLabel(kind)}</title>
+  <circle cx="4" cy="4" r="3.35" fill={kind==='visited'?'#659d80':'none'} stroke="#659d80" stroke-width="1.3" stroke-dasharray={kind==='unspecified'?'1.6 1.3':undefined} opacity={kind==='unspecified'?.55:1}/>
+</svg>
 <style>
-.institution-visit-mark{display:inline-block;box-sizing:border-box;width:6px;height:6px;border:1px solid #659d80;border-radius:50%;margin:0 .45em .12em 0;vertical-align:middle;flex:none;}
-.institution-visit-mark.visited{background:#659d80;}
-.institution-visit-mark.researched{background:transparent;}
-.institution-visit-mark.unspecified{background:transparent;border-style:dashed;opacity:.55;}
+.institution-visit-mark{display:inline-block;box-sizing:border-box;width:6px;height:6px;margin:0 .45em .12em 0;vertical-align:middle;flex:none;overflow:visible;}
 </style>
