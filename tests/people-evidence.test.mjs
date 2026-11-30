@@ -3,15 +3,15 @@ import {personEvidence,evidenceCounts,evidenceDots,priorPresences} from '../murm
 import {buildPeopleTraces} from '../src/lib/people-encounters.mjs';import {createEditor} from '../murmurgrove-editor/server.mjs';import {buildGraph,readArchive} from '../murmurgrove-editor/research-core.mjs';
 test('evidence is specific to one record, no implicit encounter or writing from reverse links',()=>{
  const f={artists:['a','b'],documentedArtists:['a','b'],participantSources:['Official catalogue'],encounteredArtists:['a']};
- assert.equal(personEvidence('exhibitions',f,'a'),'encountered');assert.equal(personEvidence('exhibitions',f,'b'),'documented');assert.equal(personEvidence('exhibitions',{artists:['a']},'a'),'unspecified');assert.equal(personEvidence('exhibitions',{...f,participantSources:[]},'b'),'unspecified');assert.equal(personEvidence('exhibitions',{...f,engagement:'planned'},'a'),'documented');assert.equal(personEvidence('writing',{linkedPeople:['a']},'a'),'engaged');assert.equal(personEvidence('writing',{linkedPeople:[]},'a'),'unspecified');
+ assert.equal(personEvidence('exhibitions',f,'a'),'encountered');assert.equal(personEvidence('exhibitions',f,'b'),'documented');assert.equal(personEvidence('exhibitions',{artists:['a']},'a'),'documented');assert.equal(personEvidence('exhibitions',{...f,participantSources:[]},'b'),'documented');assert.equal(personEvidence('exhibitions',{...f,engagement:'planned'},'a'),'documented');assert.equal(personEvidence('writing',{linkedPeople:['a']},'a'),'engaged');assert.equal(personEvidence('writing',{linkedPeople:[]},'a'),'unspecified');
 });
 test('compressed symbols preserve each existing kind, at most seven, exact counts deduplicate plans',()=>{
  for(const n of [1,3,10,100,1000,1000000]){const c={documented:n,encountered:1,engaged:1,unspecified:1},d=evidenceDots(c);assert.ok(d.length<=7);assert.equal(new Set(d).size,4);}
  assert.deepEqual(evidenceCounts([{key:'x',evidence:'documented'},{key:'x',evidence:'documented'},{key:'y',evidence:'encountered',engagement:'Planned'},{key:'z'}]),{documented:1,encountered:0,engaged:0,unspecified:1});
 });
-test('Archive Echo excludes current and private writing, keeps older unspecified associations',()=>{
+test('Archive Echo excludes current and private writing, keeps older documented artist links',()=>{
  const e=[{slug:'old',title:'Old',fields:{artists:['a'],visitedOn:'2026-01-01'}},{slug:'current',fields:{artists:['a']}},{slug:'other',fields:{artists:['b']}}],w=[{slug:'note',fields:{linkedPeople:['a'],date:'2027-02-01'}},{slug:'private',fields:{linkedPeople:['a'],draft:true}}];
- assert.deepEqual(priorPresences(e,w,{slug:'a'},'current').map(r=>[r.slug,r.evidence]),[['note','engaged'],['old','unspecified']]);
+ assert.deepEqual(priorPresences(e,w,{slug:'a'},'current').map(r=>[r.slug,r.evidence]),[['note','engaged'],['old','documented']]);
 });
 test('Editor serves new module, saves public evidence with old notes, rejects false or orphaned flags, supports bundled people and writing',async()=>{
  const root=await fs.mkdtemp(path.join(os.tmpdir(),'mg-evidence-'));let app;
@@ -29,3 +29,5 @@ test('Editor serves new module, saves public evidence with old notes, rejects fa
  assert.equal((await pub('old',{documentedArtists:['a'],participantSources:['Official programme'],encounteredArtists:[]},saved.hash)).status,200);const newer=await get('/api/record?type=exhibitions&slug=old');assert.deepEqual(newer.fields.encounteredArtists,[]);
  }finally{await app?.close();await fs.rm(root,{recursive:true,force:true});}
 });
+
+test('legacy default does not invent participant sources or classify unrelated people',()=>{const fields={artists:['a'],curators:['b']};assert.equal(personEvidence('exhibitions',fields,'a'),'documented');assert.equal(personEvidence('exhibitions',fields,'b'),'unspecified');assert.equal(personEvidence('exhibitions',{},'a'),'unspecified');assert.equal(personEvidence('writing',{},'a'),'unspecified');assert.deepEqual(fields,{artists:['a'],curators:['b']});});

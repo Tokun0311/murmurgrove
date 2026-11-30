@@ -1,4 +1,5 @@
 ---
+// MURMURGROVE_DOCUMENTED_DEFAULT_V1
 // MURMURGROVE_LATENT_ENCOUNTERS_V1
 import Base from '../../layouts/Base.astro';
 import {currentGraph} from '../../lib/current-research.mjs';
@@ -49,7 +50,7 @@ const traces=buildPeopleTraces(currentGraph,peopleEvidenceSource);
         {n>0&&<button type="button" class="people-trace" aria-label={`${n} archive ${n===1?'record':'records'}: ${summary}`} aria-expanded="false" title={`${n} archive records · ${summary}`}><span class="trace-dots" aria-hidden="true">{evidenceDots(counts).map(kind=><TraceMark kind={kind}/>)}</span><span class="trace-total" aria-hidden="true">{summary}</span></button>}
       </li>})}
     </ol>
-    <details class="trace-legend"><summary>About archive traces</summary><p>Compressed symbols, not a ranking or an exact count. Planned records are excluded. Select a trace for its exact breakdown.</p><div>{[['documented','Documented · sourced participation'],['encountered','Encountered · recorded impression'],['engaged','Engaged · explicit writing link'],['unspecified','Unspecified · relationship not classified']].map(([kind,label])=><span><TraceMark kind={kind}/>{label}</span>)}</div></details>
+    <details class="trace-legend"><summary>About archive traces</summary><p>Compressed symbols, not a ranking or an exact count. Planned records are excluded. Select a trace for its exact breakdown.</p><div>{[['documented','Documented · recorded artist link (source may be unrecorded)'],['encountered','Encountered · recorded impression'],['engaged','Engaged · explicit writing link'],['unspecified','Unspecified · relationship not classified']].map(([kind,label])=><span><TraceMark kind={kind}/>{label}</span>)}</div></details>
     <p id="people-empty" class="people-result-count" hidden>No matching people found.</p>
   </section>
 </Base>

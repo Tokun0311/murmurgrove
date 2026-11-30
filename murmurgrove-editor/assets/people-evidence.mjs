@@ -6,8 +6,8 @@ export function personEvidence(type,fields={},id){
  if(type==='writing')return arr(fields.linkedPeople).includes(id)?'engaged':'unspecified';
  if(type!=='exhibitions'||!arr(fields.artists).includes(id))return 'unspecified';
  if(fields.engagement!=='planned'&&arr(fields.encounteredArtists).includes(id))return 'encountered';
- if(arr(fields.documentedArtists).includes(id)&&arr(fields.participantSources).some(s=>typeof s==='string'&&s.trim()))return 'documented';
- return 'unspecified';
+ // A recorded artist link defaults to Documented, without asserting an independent source.
+ return 'documented';
 }
 export function evidenceCounts(traces=[]){
  const counts=Object.fromEntries(evidenceKinds.map(k=>[k,0]));const seen=new Set();
