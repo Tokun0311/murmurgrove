@@ -171,5 +171,13 @@
       "Maebashi City",
       "Maebashi-shi"
     ]
+  },
+  "Okayama": {
+    "lon": 133.93333,
+    "lat": 34.65,
+    "country": "Japan",
+    "source": "https://open-meteo.com/en/docs/geocoding-api",
+    "geonamesId": 1854383,
+    "retrievedOn": "2026-11-30"
   }
 }

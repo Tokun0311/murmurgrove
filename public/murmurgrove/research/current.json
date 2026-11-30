@@ -1,11 +1,29 @@
 {
   "schema": "murmurgrove.current-research.1",
   "provenance": "DERIVED_FROM_PUBLISHED_ARCHIVE_NOT_A_LIVED_BODY",
-  "generatedAt": "2026-11-30T06:04:03.867Z",
-  "sourceDigest": "26d46ac0c9195b0dbbc704c966222ed66adaa0e336f9ce0c2a3f6a20c66db1ff",
+  "generatedAt": "2026-11-30T07:11:07.141Z",
+  "sourceDigest": "3b543b624fbe882f91fff2f9e0d1d7e5498ae5db3e816d05ce7e19c608ce3d71",
   "relationDigest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "graphHash": "7c5e3f2fe937de8695da79be861951277fce75e5451877a75368893e0b3e11d0",
+  "graphHash": "5abd79c7f81b911f365110327b305eed7f71f98f7df5bf26f565300d75e9def2",
   "records": [
+    {
+      "type": "exhibitions",
+      "id": "2025-04-01-setouchi-triennale-2025",
+      "key": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "title": "瀬戸内国際芸術祭 Setouchi Triennale 2025",
+      "path": "/exhibitions/2025-04-01-setouchi-triennale-2025/",
+      "contentHash": "9962f3f770917d1ec789f1c25a6ca3572beeb5328f30d01b6123597bd8a007ee",
+      "summary": "",
+      "text": "",
+      "date": "2025-04-01",
+      "engagement": "visited",
+      "visitedOn": "2025-04-01",
+      "researchOn": null,
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
     {
       "type": "exhibitions",
       "id": "2026-01-02-01",
@@ -1364,6 +1382,23 @@
     },
     {
       "type": "people",
+      "id": "aki-yamamoto",
+      "key": "people:aki-yamamoto",
+      "title": "Aki Yamamoto",
+      "path": "/people/aki-yamamoto/",
+      "contentHash": "93a52a9848c5be76703bbbbfd0feb66f015eb49316e6a15b6b32751e1516e367",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "山本晶"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "akiko-miki",
       "key": "people:akiko-miki",
       "title": "Akiko Miki",
@@ -1450,6 +1485,21 @@
       "title": "Aliaskar Abarkas",
       "path": "/people/aliaskar-abarkas/",
       "contentHash": "69ae7461a78c6b7f8d5c21e2156a454a156f90b65aeede3c35788435ab2d5c9a",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "alicja-kwade",
+      "key": "people:alicja-kwade",
+      "title": "Alicja Kwade",
+      "path": "/people/alicja-kwade/",
+      "contentHash": "188f2b1a072ec9efa849f00b537c3688cbc66c4706d446409b65bad62763b718",
       "summary": "",
       "text": "",
       "date": "",
@@ -1652,6 +1702,23 @@
     },
     {
       "type": "people",
+      "id": "ayumi-shibata",
+      "key": "people:ayumi-shibata",
+      "title": "Ayumi Shibata",
+      "path": "/people/ayumi-shibata/",
+      "contentHash": "6b2e6d6943c2ca3184d444e20bd8008cb5db350a03856ea7b98e978a095dada0",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "柴田あゆみ"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "bagus-pandega",
       "key": "people:bagus-pandega",
       "title": "Bagus Pandega",
@@ -1667,11 +1734,58 @@
     },
     {
       "type": "people",
+      "id": "bankart1929",
+      "key": "people:bankart1929",
+      "title": "BankART1929",
+      "path": "/people/bankart1929/",
+      "contentHash": "f1a4658ebdd3c55f06bffd6f0606e7fa184fb3327f17da1b3b42102785522585",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "bhenji-ra",
       "key": "people:bhenji-ra",
       "title": "Bhenji Ra",
       "path": "/people/bhenji-ra/",
       "contentHash": "ffd7a77849fc9ee39941dafb440313dba84822767160eea8dc96139b54ee5569",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "boo-jihyun",
+      "key": "people:boo-jihyun",
+      "title": "Boo Jihyun",
+      "path": "/people/boo-jihyun/",
+      "contentHash": "7ea5bf9067750c69bc0ce46f8dbb7a292df07b0f074025a8572d104b845d46bd",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "부지현"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "bounpaul-phothyzan",
+      "key": "people:bounpaul-phothyzan",
+      "title": "Bounpaul Phothyzan",
+      "path": "/people/bounpaul-phothyzan/",
+      "contentHash": "45a5c5486d892411897b7b8f0a20002667961341f0274d3155412b2fad960ba1",
       "summary": "",
       "text": "",
       "date": "",
@@ -1826,6 +1940,53 @@
     },
     {
       "type": "people",
+      "id": "chiharu-shiota",
+      "key": "people:chiharu-shiota",
+      "title": "Chiharu Shiota",
+      "path": "/people/chiharu-shiota/",
+      "contentHash": "c46d8335cac950d18a32a38e333826e7e7bcf81b27782d2f0447f83bbf75e895",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "塩田千春"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "christiaan-bastiaans",
+      "key": "people:christiaan-bastiaans",
+      "title": "Christiaan Bastiaans",
+      "path": "/people/christiaan-bastiaans/",
+      "contentHash": "744b49a4e5ae855cf1d8df518d0aa7d621437f61eed53bbdaca0f659d9d8aab3",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "christian-boltanski",
+      "key": "people:christian-boltanski",
+      "title": "Christian Boltanski",
+      "path": "/people/christian-boltanski/",
+      "contentHash": "b7f99a0c3b37457843169cf57b7419016cfddd17826319f19d37cf75e327910b",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "christian-nyampeta",
       "key": "people:christian-nyampeta",
       "title": "Christian Nyampeta",
@@ -1884,6 +2045,23 @@
       "conceptStage": null,
       "aliases": [
         "武雨濛"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "cloud-gate-dance-theatre-of-taiwan",
+      "key": "people:cloud-gate-dance-theatre-of-taiwan",
+      "title": "Cloud Gate Dance Theatre of Taiwan",
+      "path": "/people/cloud-gate-dance-theatre-of-taiwan/",
+      "contentHash": "b2f078fd908e99ff3a1d28c614f714f848061dab13ee64f833927f9e2222662b",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "雲門舞集"
       ],
       "conceptReading": "",
       "mergedInto": null
@@ -2033,6 +2211,21 @@
     },
     {
       "type": "people",
+      "id": "eat-art-taro",
+      "key": "people:eat-art-taro",
+      "title": "EAT&ART TARO",
+      "path": "/people/eat-art-taro/",
+      "contentHash": "65fb28204f083f6b8328474803e8647ce196307a93490cabc8593bee0550334c",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "ei-wada",
       "key": "people:ei-wada",
       "title": "Ei Wada",
@@ -2045,6 +2238,21 @@
       "aliases": [
         "和田永"
       ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "ekaterina-muromtseva",
+      "key": "people:ekaterina-muromtseva",
+      "title": "Ekaterina Muromtseva（Екатерина Муромцева）",
+      "path": "/people/ekaterina-muromtseva/",
+      "contentHash": "5733572a17290be7573397c00e03cdbff78955bcfe2cf10ffa2ffe9f7bde6992",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -2095,6 +2303,21 @@
     },
     {
       "type": "people",
+      "id": "emilie-faif-emilie-faif",
+      "key": "people:emilie-faif-emilie-faif",
+      "title": "Emilie Faif（Émilie Faïf）",
+      "path": "/people/emilie-faif-emilie-faif/",
+      "contentHash": "fd75d248929450a148edad69119bfeb270144e4f71f8ae27d8e14add9e15be89",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "eric-baudelaire",
       "key": "people:eric-baudelaire",
       "title": "Éric Baudelaire",
@@ -2105,6 +2328,23 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "erina-matsui",
+      "key": "people:erina-matsui",
+      "title": "Erina Matsui",
+      "path": "/people/erina-matsui/",
+      "contentHash": "25840255d27119b9882a4b177c07a840dcd1a7b1f928247eca95756cb1f4818d",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "松井えり菜"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -2180,6 +2420,40 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "fram-kitagawa",
+      "key": "people:fram-kitagawa",
+      "title": "Fram Kitagawa",
+      "path": "/people/fram-kitagawa/",
+      "contentHash": "a9fdbbf5ab24a3cedb886c18fd61f4998d0fb3d2f3eb6d8d18e96fcb48552515",
+      "summary": "北川フラム。アートフロントギャラリー会長。瀬戸内国際芸術祭、越後妻有大地の芸術祭ディレクター。",
+      "text": "北川フラム。アートフロントギャラリー会長。瀬戸内国際芸術祭、越後妻有大地の芸術祭ディレクター。",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "北川フラム"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "fumiaki-aono",
+      "key": "people:fumiaki-aono",
+      "title": "Fumiaki Aono",
+      "path": "/people/fumiaki-aono/",
+      "contentHash": "412a85939e4f23c943baae68ba71ccd789b2ff7501546910faf2c759d23a8af7",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "青野文昭"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -2316,6 +2590,23 @@
     },
     {
       "type": "people",
+      "id": "goro-murayama",
+      "key": "people:goro-murayama",
+      "title": "Goro Murayama",
+      "path": "/people/goro-murayama/",
+      "contentHash": "86a20514b4f248118490a5a466bcb9d75afc72f41b49b1fd3599217432285700",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "村山悟郎"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "guely-morato-loredo",
       "key": "people:guely-morato-loredo",
       "title": "Guely Morató Loredo",
@@ -2326,6 +2617,23 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "haegue-yang",
+      "key": "people:haegue-yang",
+      "title": "Haegue Yang",
+      "path": "/people/haegue-yang/",
+      "contentHash": "5e4512ca39b6bd7d85acd6d196415b3c5c1fed2655d36a5d9620b3a232acb051",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "양혜규"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -2496,6 +2804,23 @@
     },
     {
       "type": "people",
+      "id": "hiroshi-sugimoto",
+      "key": "people:hiroshi-sugimoto",
+      "title": "Hiroshi Sugimoto",
+      "path": "/people/hiroshi-sugimoto/",
+      "contentHash": "86fa16962247acb538183fee423c14838ac1c2a2ef375f757b7a1ac312ee939e",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "杉本博司"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "hiroyuki-oki",
       "key": "people:hiroyuki-oki",
       "title": "Hiroyuki Oki",
@@ -2556,6 +2881,23 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "iku-harada",
+      "key": "people:iku-harada",
+      "title": "Iku Harada",
+      "path": "/people/iku-harada/",
+      "contentHash": "2dcb50e955d3545a969f4f94efdffebed1bfb8dd2e61b8c87835ff17c4abfe62",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "原田郁"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -2670,6 +3012,21 @@
     },
     {
       "type": "people",
+      "id": "jacob-dahlgren",
+      "key": "people:jacob-dahlgren",
+      "title": "Jacob Dahlgren",
+      "path": "/people/jacob-dahlgren/",
+      "contentHash": "d067fe8c72d99db2701ddcde700c008fd3b81f59bc0b271ef8cf0b78b4ca06ef",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "jacob-silkin",
       "key": "people:jacob-silkin",
       "title": "Jacob Silkin",
@@ -2690,6 +3047,21 @@
       "title": "Jacqueline Kiyomi Gork",
       "path": "/people/jacqueline-kiyomi-gork/",
       "contentHash": "eba704e2b64c97c20a2c3cac8fe0eb86dea757e56e841a09319ed402f1af319e",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "jakkai-siributr",
+      "key": "people:jakkai-siributr",
+      "title": "Jakkai Siributr（จักกาย ศิริบุตร）",
+      "path": "/people/jakkai-siributr/",
+      "contentHash": "bc877078df68e0163aa55b1530a9dac67aff7c98169625cfbf14169b0ddab397",
       "summary": "",
       "text": "",
       "date": "",
@@ -2732,6 +3104,21 @@
     },
     {
       "type": "people",
+      "id": "james-turrell",
+      "key": "people:james-turrell",
+      "title": "James Turrell",
+      "path": "/people/james-turrell/",
+      "contentHash": "7649f4ff46b6185c9bf4ea265af033075a3f8a6a552092d8b16ee9417f09819e",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "jan-st-werner",
       "key": "people:jan-st-werner",
       "title": "Jan St. Werner",
@@ -2767,6 +3154,21 @@
       "title": "Jean Barth",
       "path": "/people/jean-barth/",
       "contentHash": "66b35149cf09124d3757a99f2367054bab90e28c75a1ba60236421194907c30e",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "jenna-lee",
+      "key": "people:jenna-lee",
+      "title": "Jenna Lee",
+      "path": "/people/jenna-lee/",
+      "contentHash": "6097e15ca6b326be6e962720c34b383e892a1439b1341c97e4d3a9b95c676712",
       "summary": "",
       "text": "",
       "date": "",
@@ -2831,6 +3233,21 @@
       "title": "Joar Songcuya",
       "path": "/people/joar-songcuya/",
       "contentHash": "fd3fbeee1e64961e24d977178e55248621b346535d583d13f6325bf92c34c3b1",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "jompet-kuswidananto",
+      "key": "people:jompet-kuswidananto",
+      "title": "Jompet Kuswidananto",
+      "path": "/people/jompet-kuswidananto/",
+      "contentHash": "5f63dfd038e57fdb11c6b07d091645b7f646c868400fbcb5d2fb464949ba94ae",
       "summary": "",
       "text": "",
       "date": "",
@@ -3221,6 +3638,23 @@
     },
     {
       "type": "people",
+      "id": "keizaburo-okamura",
+      "key": "people:keizaburo-okamura",
+      "title": "Keizaburo Okamura",
+      "path": "/people/keizaburo-okamura/",
+      "contentHash": "d95ed335c4ede941ce03a39ad6700f5e9d2b1d32da142c0f25b64aee6613e4ad",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "岡村桂三郎"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "kelly-akashi",
       "key": "people:kelly-akashi",
       "title": "Kelly Akashi",
@@ -3270,6 +3704,23 @@
     },
     {
       "type": "people",
+      "id": "kengo-sato",
+      "key": "people:kengo-sato",
+      "title": "Kengo Sato",
+      "path": "/people/kengo-sato/",
+      "contentHash": "da0d3342f3b523b19441528e45d4967ec8c696bfd99025748abf7b4508bdf210",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "佐藤研吾"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "kenichi-kanazawa",
       "key": "people:kenichi-kanazawa",
       "title": "Kenichi Kanazawa",
@@ -3302,6 +3753,23 @@
     },
     {
       "type": "people",
+      "id": "kenji-yanobe",
+      "key": "people:kenji-yanobe",
+      "title": "Kenji Yanobe",
+      "path": "/people/kenji-yanobe/",
+      "contentHash": "0d71e12b8449c25ecc47a0bce9243274d4e7a1f729bb9d96b68b707aeb820aa7",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "ヤノベケンジ"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "kenta-ishige",
       "key": "people:kenta-ishige",
       "title": "Kenta Ishige",
@@ -3313,6 +3781,23 @@
       "conceptStage": null,
       "aliases": [
         "石毛健太"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "kentaro-yanagi",
+      "key": "people:kentaro-yanagi",
+      "title": "Kentaro Yanagi",
+      "path": "/people/kentaro-yanagi/",
+      "contentHash": "52643d1559eadeba0b9888ea8193461c2d02767e717d2d82e7bb013268d950dd",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "柳建太郎"
       ],
       "conceptReading": "",
       "mergedInto": null
@@ -3439,6 +3924,40 @@
     },
     {
       "type": "people",
+      "id": "kodue-hibino",
+      "key": "people:kodue-hibino",
+      "title": "Kodue Hibino",
+      "path": "/people/kodue-hibino/",
+      "contentHash": "10d223bf9129fcab1955ca5a1507446fdad45ccbb4a033d75176eac59a6a9861",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "ひびのこづえ"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "kotake-man",
+      "key": "people:kotake-man",
+      "title": "Kotake Man",
+      "path": "/people/kotake-man/",
+      "contentHash": "53897c45a6aee6c308e2be9bed6dc8d50bc797793ad173cd1ce6d24322cb2faf",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "コタケマン"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "kotaro-sekiguchi",
       "key": "people:kotaro-sekiguchi",
       "title": "Kotaro Sekiguchi",
@@ -3535,6 +4054,38 @@
     },
     {
       "type": "people",
+      "id": "leandro-erlich",
+      "key": "people:leandro-erlich",
+      "title": "Leandro Erlich",
+      "path": "/people/leandro-erlich/",
+      "contentHash": "ef384fd6799f53617434c7e0288de9ca1d246470028e1617ce2cb8a90a298a81",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "lee-byungchan",
+      "key": "people:lee-byungchan",
+      "title": "Lee Byungchan",
+      "path": "/people/lee-byungchan/",
+      "contentHash": "da7b85dfc087417c2dc589adf4b88d13a31930feadc46cf7b929cd66dc1ee793",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "이병찬"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "lee-dong-keun",
       "key": "people:lee-dong-keun",
       "title": "Lee Dong-Keun",
@@ -3562,6 +4113,36 @@
       "aliases": [
         "リショウエイ"
       ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "lee-ufan",
+      "key": "people:lee-ufan",
+      "title": "Lee Ufan（이우환／李禹煥）",
+      "path": "/people/lee-ufan/",
+      "contentHash": "bfc57ebdabc68fa58059cb6d9f1969e3ff29a292af108e3efb37cbbede37300e",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "leeroy-new",
+      "key": "people:leeroy-new",
+      "title": "Leeroy New",
+      "path": "/people/leeroy-new/",
+      "contentHash": "13c6cdb2e066c1bedfbab7c20daf36475da678b70d1d5275a72b5e4507aa7b58",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -3599,6 +4180,21 @@
     },
     {
       "type": "people",
+      "id": "leonid-tishkov",
+      "key": "people:leonid-tishkov",
+      "title": "Leonid Tishkov（Леонид Тишков）",
+      "path": "/people/leonid-tishkov/",
+      "contentHash": "d73e7c85817947e1e3d63b55980a451badd318108d59b110ea0eed5226c352b6",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "li-bochen",
       "key": "people:li-bochen",
       "title": "LI BOCHEN",
@@ -3610,6 +4206,23 @@
       "conceptStage": null,
       "aliases": [
         "リハクシン"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "lin-shuen-long",
+      "key": "people:lin-shuen-long",
+      "title": "Lin Shuen Long",
+      "path": "/people/lin-shuen-long/",
+      "contentHash": "d5c14bd22dbebf705d6a2cc1438549704aadbd7cf08471aa8680b3f2373efd65",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "林舜龍"
       ],
       "conceptReading": "",
       "mergedInto": null
@@ -3727,6 +4340,21 @@
     },
     {
       "type": "people",
+      "id": "mafmadmaf",
+      "key": "people:mafmadmaf",
+      "title": "mafmadmaf",
+      "path": "/people/mafmadmaf/",
+      "contentHash": "b761fd616992ee83eabc506a1e4f06ef93fdf52358c04070bb9779cf68051a07",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "marie-mcpartlin",
       "key": "people:marie-mcpartlin",
       "title": "Marie McPartlin",
@@ -3749,6 +4377,21 @@
       "contentHash": "78a3256ae7b7038aa9dda5ae05153bb00371643dc83436ca09195e1280274a7e",
       "summary": "出生于贝尔格莱德的行为艺术家，以身体、持续时间、观众参与和耐力为核心展开创作。",
       "text": "出生于贝尔格莱德的行为艺术家，以身体、持续时间、观众参与和耐力为核心展开创作。",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "marina-moskvina",
+      "key": "people:marina-moskvina",
+      "title": "Marina Moskvina（Марина Москвина）",
+      "path": "/people/marina-moskvina/",
+      "contentHash": "83de2f0e1e90002dafe30b11cb3a268a1d435adfb47077bf8577ff723c6daff6",
+      "summary": "",
+      "text": "",
       "date": "",
       "conceptStage": null,
       "aliases": [],
@@ -4032,6 +4675,23 @@
     },
     {
       "type": "people",
+      "id": "min-tanaka",
+      "key": "people:min-tanaka",
+      "title": "Min Tanaka",
+      "path": "/people/min-tanaka/",
+      "contentHash": "6f9bf4f2ba32f561d2c9ba1821d9f977bfc2afddcc006a8207a821034c00d27c",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "田中泯"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "mineko-kato-ayako-suwa",
       "key": "people:mineko-kato-ayako-suwa",
       "title": "Mineko Kato + Ayako Suwa（加藤峰子＋諏訪綾子）",
@@ -4173,6 +4833,23 @@
         "MOON & JEON",
         "Moon Kyungwon & Jeon Joonho",
         "문경원 & 전준호"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "motoi-yamamoto",
+      "key": "people:motoi-yamamoto",
+      "title": "Motoi Yamamoto",
+      "path": "/people/motoi-yamamoto/",
+      "contentHash": "c1c569d15fb68240b4fae26337491a00ae066dfa1f6bccba72a0ddef474961db",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "山本基"
       ],
       "conceptReading": "",
       "mergedInto": null
@@ -4322,11 +4999,41 @@
     },
     {
       "type": "people",
+      "id": "neil-mendoza",
+      "key": "people:neil-mendoza",
+      "title": "Neil Mendoza",
+      "path": "/people/neil-mendoza/",
+      "contentHash": "5c1f045dcc42e2f1cc43966396550018ad31d3ee04d1cdb597ae454b4787af33",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "nexus-studios",
       "key": "people:nexus-studios",
       "title": "Nexus Studios",
       "path": "/people/nexus-studios/",
       "contentHash": "8a11bd7d2fd93cf39536a423ba75d5a1b6c339fae43462a875b1395c3a79149e",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "nguyen-trinh-thi-nguyen-trinh-thi",
+      "key": "people:nguyen-trinh-thi-nguyen-trinh-thi",
+      "title": "Nguyen Trinh Thi（Nguyễn Trinh Thi）",
+      "path": "/people/nguyen-trinh-thi-nguyen-trinh-thi/",
+      "contentHash": "323ba26866a4acd6558bf8b6d00583a4805be18198b8ba6d87a7639626b1c4f5",
       "summary": "",
       "text": "",
       "date": "",
@@ -4367,6 +5074,21 @@
     },
     {
       "type": "people",
+      "id": "nikita-kadan",
+      "key": "people:nikita-kadan",
+      "title": "Nikita Kadan（Микита Кадан）",
+      "path": "/people/nikita-kadan/",
+      "contentHash": "ad1357df8b83de261fd98609b14a57b093bdd66e1b92094492241f858c3c276c",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "nina-canell",
       "key": "people:nina-canell",
       "title": "Nina Canell",
@@ -4392,6 +5114,23 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "nobuho-nagasawa",
+      "key": "people:nobuho-nagasawa",
+      "title": "Nobuho Nagasawa",
+      "path": "/people/nobuho-nagasawa/",
+      "contentHash": "732df9c22a426f8f1d2f4c6a492cdd291dfb4f1dd15a1e841db3c8cebc39fb81",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "長澤伸穂"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -4450,6 +5189,36 @@
     },
     {
       "type": "people",
+      "id": "olaf-holzapfel",
+      "key": "people:olaf-holzapfel",
+      "title": "Olaf Holzapfel",
+      "path": "/people/olaf-holzapfel/",
+      "contentHash": "3cadcffc81b6797d67778c6cb17492605aee805e4836a30ddcd4b786709f4803",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "olafur-eliasson-olafur-eliasson",
+      "key": "people:olafur-eliasson-olafur-eliasson",
+      "title": "Olafur Eliasson（Ólafur Elíasson）",
+      "path": "/people/olafur-eliasson-olafur-eliasson/",
+      "contentHash": "a8dbdd1cc1fd5d4c0e3c870424bd78190a36e8af7c98eda31e6c55f7878cf7e5",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "orm-project",
       "key": "people:orm-project",
       "title": "orm project",
@@ -4457,6 +5226,38 @@
       "contentHash": "182db51975ff9fd7e70b2e163aa65f0e2de393561ad4449e8db7a4ff3976fb7f",
       "summary": "orm 是由藤井智也与高橋ちかや组成的艺术家组合，自2024年起以组合形式开展创作，关注日常生活与家庭环境中的经验，以及个人与集体身份之间的关系。 ### 相关记录 二人与位于**香川县高松市**的艺术家运营空间 [SYNDICATE](/institutions/syndicate-takamatsu/) 有直接联系。空间自2021年起开展展览与艺术活动。这里的地理背景是高松，而非福冈。",
       "text": "orm 是由藤井智也与高橋ちかや组成的艺术家组合，自2024年起以组合形式开展创作，关注日常生活与家庭环境中的经验，以及个人与集体身份之间的关系。\n\n### 相关记录\n\n二人与位于**香川县高松市**的艺术家运营空间 [SYNDICATE](/institutions/syndicate-takamatsu/) 有直接联系。空间自2021年起开展展览与艺术活动。这里的地理背景是高松，而非福冈。",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "oscar-oiwa",
+      "key": "people:oscar-oiwa",
+      "title": "Oscar Oiwa",
+      "path": "/people/oscar-oiwa/",
+      "contentHash": "eb2dce0935b20c5e7124f09adbf5609eca88c8b8a40f0247d8354bad194ed113",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "大岩オスカール"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "pangrok-sulap",
+      "key": "people:pangrok-sulap",
+      "title": "Pangrok Sulap",
+      "path": "/people/pangrok-sulap/",
+      "contentHash": "cbab36c82ceffeee50456879353dc6ebcb7082b16b05a196b852001fcd7134f6",
+      "summary": "",
+      "text": "",
       "date": "",
       "conceptStage": null,
       "aliases": [],
@@ -4497,6 +5298,21 @@
     },
     {
       "type": "people",
+      "id": "ph-studio",
+      "key": "people:ph-studio",
+      "title": "PH STUDIO",
+      "path": "/people/ph-studio/",
+      "contentHash": "9bb8edc420186469070e90b731441be782cefcadbd297762c2e5ca65511ec55c",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "pixie-dust-technologies",
       "key": "people:pixie-dust-technologies",
       "title": "Pixie Dust Technologies",
@@ -4532,6 +5348,21 @@
       "title": "Rafik Greiss",
       "path": "/people/rafik-greiss/",
       "contentHash": "1916dea86ce51d01bc824b9c9b67f8cc5717cabdd34b6527ac5a00b8f2a2f42f",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "raqs-media-collective",
+      "key": "people:raqs-media-collective",
+      "title": "Raqs Media Collective",
+      "path": "/people/raqs-media-collective/",
+      "contentHash": "02dbb740ade73b23efacc4a4d7fbc38cf803c3d7ed6df5cad54bc6b562bbc148",
       "summary": "",
       "text": "",
       "date": "",
@@ -4638,6 +5469,21 @@
     },
     {
       "type": "people",
+      "id": "roosmarijn-pallandt",
+      "key": "people:roosmarijn-pallandt",
+      "title": "Roosmarijn Pallandt",
+      "path": "/people/roosmarijn-pallandt/",
+      "contentHash": "f368696d2c6e67c96a59086938d907779792e82cb757cb107810a751c7d8a478",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "rossella-biscotti",
       "key": "people:rossella-biscotti",
       "title": "Rossella Biscotti",
@@ -4696,6 +5542,23 @@
       "conceptStage": null,
       "aliases": [
         "松本涼"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "ryo-toyofuku",
+      "key": "people:ryo-toyofuku",
+      "title": "Ryo Toyofuku",
+      "path": "/people/ryo-toyofuku/",
+      "contentHash": "9a6e0b289d7f6e66ef7f26981400dafadfd8085773e1c4c0d5685aa96ef0f5f8",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "豊福亮"
       ],
       "conceptReading": "",
       "mergedInto": null
@@ -4881,6 +5744,21 @@
     },
     {
       "type": "people",
+      "id": "sarah-hudson",
+      "key": "people:sarah-hudson",
+      "title": "Sarah Hudson",
+      "path": "/people/sarah-hudson/",
+      "contentHash": "a3a3ed45f2a4d97079d5d2a70e3bb5904b9ad58513b55a62ea55f5c2056d2d83",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "sasaki-ken",
       "key": "people:sasaki-ken",
       "title": "Sasaki Ken",
@@ -4928,6 +5806,40 @@
         "志賀理江子",
         "しがりえこ",
         "Shiga Lieko"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "shigeru-ban",
+      "key": "people:shigeru-ban",
+      "title": "Shigeru Ban",
+      "path": "/people/shigeru-ban/",
+      "contentHash": "5ab40d5c0cd8d53eb73e21d236808c895adf771a14910d97a53995b4d6eb0f3a",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "坂茂"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "shinji-ohmaki",
+      "key": "people:shinji-ohmaki",
+      "title": "Shinji Ohmaki",
+      "path": "/people/shinji-ohmaki/",
+      "contentHash": "e2a6a6fd25080bf19fb5b6400c0a10b3618ba98d64625ca2c02812ec1340c1da",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "大巻伸嗣"
       ],
       "conceptReading": "",
       "mergedInto": null
@@ -5015,6 +5927,53 @@
     },
     {
       "type": "people",
+      "id": "shugo-kashiwagi",
+      "key": "people:shugo-kashiwagi",
+      "title": "Shugo Kashiwagi",
+      "path": "/people/shugo-kashiwagi/",
+      "contentHash": "cf8be2b8065632d1a19d9196aa0f41efbc99abed009b28dc2f5af396e2d745eb",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "柏木崇吾"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "sigalit-landau",
+      "key": "people:sigalit-landau",
+      "title": "Sigalit Landau（סיגלית לנדאו）",
+      "path": "/people/sigalit-landau/",
+      "contentHash": "534f837646ec3f9280ca1c3fc52ffde44959d041f3fe7f3ae42b9f4f10be54ee",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "silt",
+      "key": "people:silt",
+      "title": "SILT",
+      "path": "/people/silt/",
+      "contentHash": "5865233690c05ff4974e2d56ffdab93389c78beb199e25b8e80ab4daeb59a0ad",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "sohrab-hura",
       "key": "people:sohrab-hura",
       "title": "Sohrab Hura",
@@ -5040,6 +5999,70 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "sopheap-pich",
+      "key": "people:sopheap-pich",
+      "title": "Sopheap Pich",
+      "path": "/people/sopheap-pich/",
+      "contentHash": "33f28049dea73e5610e5952706453aaa99b8b867e4c80c43a7f9a575eed6185d",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "sou-fujimoto",
+      "key": "people:sou-fujimoto",
+      "title": "Sou Fujimoto",
+      "path": "/people/sou-fujimoto/",
+      "contentHash": "80229aff0a280562cb651fceb8a4e4209abf314e5d41c190083191ef217c3993",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "藤本壮介"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "stasys-eidrigevicius-stasys-eidrigevicius",
+      "key": "people:stasys-eidrigevicius-stasys-eidrigevicius",
+      "title": "Stasys Eidrigevicius（Stasys Eidrigevičius）",
+      "path": "/people/stasys-eidrigevicius-stasys-eidrigevicius/",
+      "contentHash": "0aadfce4e43542dfe5572e42457b06f3f357d6ef5fd8f8f85d7c5cc0eee779b9",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "su-mei-tse",
+      "key": "people:su-mei-tse",
+      "title": "Su-Mei Tse",
+      "path": "/people/su-mei-tse/",
+      "contentHash": "135e7e83495929ade1c1f1793844a183079a30f97f67a9737ca331d2bc4fef48",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "謝素梅"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -5156,6 +6179,40 @@
     },
     {
       "type": "people",
+      "id": "tadanori-yokoo",
+      "key": "people:tadanori-yokoo",
+      "title": "Tadanori Yokoo",
+      "path": "/people/tadanori-yokoo/",
+      "contentHash": "3378842377e3bda7e677f5f78a733102e6086d9f628f23b737307badd68327b9",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "横尾忠則"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "tadao-ando",
+      "key": "people:tadao-ando",
+      "title": "Tadao Ando",
+      "path": "/people/tadao-ando/",
+      "contentHash": "1d77cebde2a0b3c1e2c5196d8755b3e5bc5fceae057b2c28851b1e66539ced4c",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "安藤忠雄"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "tadashi-kawamata",
       "key": "people:tadashi-kawamata",
       "title": "Tadashi Kawamata",
@@ -5233,6 +6290,23 @@
       "conceptStage": null,
       "aliases": [
         "藤田貴大"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "takashi-homma",
+      "key": "people:takashi-homma",
+      "title": "Takashi Homma",
+      "path": "/people/takashi-homma/",
+      "contentHash": "8ddd0b3244a6e97415daf42e7409363db4fdc4162c04db9df304cd7e626bdfd7",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "ホンマタカシ"
       ],
       "conceptReading": "",
       "mergedInto": null
@@ -5341,6 +6415,38 @@
     },
     {
       "type": "people",
+      "id": "taorige-sarina",
+      "key": "people:taorige-sarina",
+      "title": "Taorige Sarina",
+      "path": "/people/taorige-sarina/",
+      "contentHash": "506e2220faa965503d0479be060ec2c55c30957f51836afe0fa2e28fe19e04ed",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "taro-kitagawa",
+      "key": "people:taro-kitagawa",
+      "title": "Taro Kitagawa",
+      "path": "/people/taro-kitagawa/",
+      "contentHash": "b6f3726f04e3d4bddf29a96e06a748cba99b47375761ac938b14d3877b841001",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "北川太郎"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "taro-shinoda",
       "key": "people:taro-shinoda",
       "title": "Taro Shinoda",
@@ -5368,6 +6474,23 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "tatsuo-miyajima",
+      "key": "people:tatsuo-miyajima",
+      "title": "Tatsuo Miyajima",
+      "path": "/people/tatsuo-miyajima/",
+      "contentHash": "74a554a99bbe4cb7c590c791d6414ca58db5bd9506726fb01c77d8187720f1b8",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "宮島達男"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -5405,6 +6528,23 @@
     },
     {
       "type": "people",
+      "id": "teppei-kaneuji",
+      "key": "people:teppei-kaneuji",
+      "title": "Teppei Kaneuji",
+      "path": "/people/teppei-kaneuji/",
+      "contentHash": "9d124f289ac99d2a11e814bff57ef1649869aa400c606fc4a39877a6a3519363",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "金氏徹平"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "tetsuo-azuma",
       "key": "people:tetsuo-azuma",
       "title": "Tetsuo Azuma",
@@ -5416,6 +6556,23 @@
       "conceptStage": null,
       "aliases": [
         "東鉄雄"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "the-cabin-company",
+      "key": "people:the-cabin-company",
+      "title": "The Cabin Company",
+      "path": "/people/the-cabin-company/",
+      "contentHash": "50312687c0be27c849bb657ef1834abec5a5cb94e19f5db77326df78b5fb12dd",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "ザ・キャビンカンパニー"
       ],
       "conceptReading": "",
       "mergedInto": null
@@ -5469,6 +6626,23 @@
     },
     {
       "type": "people",
+      "id": "tohru-nakazaki",
+      "key": "people:tohru-nakazaki",
+      "title": "Tohru Nakazaki",
+      "path": "/people/tohru-nakazaki/",
+      "contentHash": "b4968de809840d16c527d0eb8bd3a75c71f9ae180b39f5b9b437f7d2e42afbb4",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "中﨑透"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "tokuyama-hirokazu",
       "key": "people:tokuyama-hirokazu",
       "title": "Tokuyama Hirokazu",
@@ -5501,11 +6675,58 @@
     },
     {
       "type": "people",
+      "id": "tomoaki-shibata",
+      "key": "people:tomoaki-shibata",
+      "title": "Tomoaki Shibata",
+      "path": "/people/tomoaki-shibata/",
+      "contentHash": "01cf9342a7fa08c140df473d25e25073ce896e16ce7431a4e93ebe1ff894ca03",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "芝田知明"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "torus-vil",
+      "key": "people:torus-vil",
+      "title": "Torus Vil.",
+      "path": "/people/torus-vil/",
+      "contentHash": "b071be2203ac5b36d97e6b03b90958fc0f2dd58d2f943ecef7892a3f51544353",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "trans-voices",
       "key": "people:trans-voices",
       "title": "TRANS VOICES",
       "path": "/people/trans-voices/",
       "contentHash": "406f69c933c9ba19b1624b5ed2c2f3ed136a76ad7f6e735cdcc4ccec3bb1edea",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "tuan-mami-tuan-mami",
+      "key": "people:tuan-mami-tuan-mami",
+      "title": "Tuan Mami（Tuấn Mami）",
+      "path": "/people/tuan-mami-tuan-mami/",
+      "contentHash": "8207c2b2fb632f3e992d0aaea9fac621a2bbb78de4ded1acc0a59a04eea8e454",
       "summary": "",
       "text": "",
       "date": "",
@@ -5682,6 +6903,23 @@
     },
     {
       "type": "people",
+      "id": "wang-wen-chih",
+      "key": "people:wang-wen-chih",
+      "title": "Wang Wen-Chih",
+      "path": "/people/wang-wen-chih/",
+      "contentHash": "2fea314bd9203c8cc957a18fbba8dcebb0600bc5f0df49cafcccf904fece1331",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "王文志"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "wolfgang-tillmans",
       "key": "people:wolfgang-tillmans",
       "title": "Wolfgang Tillmans",
@@ -5786,6 +7024,23 @@
     },
     {
       "type": "people",
+      "id": "yasuaki-igarashi",
+      "key": "people:yasuaki-igarashi",
+      "title": "Yasuaki Igarashi",
+      "path": "/people/yasuaki-igarashi/",
+      "contentHash": "ddf19cd65cc14ae1a7f629decc78484b0b4914105da4f965e5fb9dbf3c51a347",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "五十嵐靖晃"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "yayoi-kusama",
       "key": "people:yayoi-kusama",
       "title": "Yayoi Kusama",
@@ -5852,6 +7107,23 @@
     },
     {
       "type": "people",
+      "id": "yoh-yasuda",
+      "key": "people:yoh-yasuda",
+      "title": "Yoh Yasuda",
+      "path": "/people/yoh-yasuda/",
+      "contentHash": "fd922155a45bd65746088efa7af617d7842a9b875ed3c6be792fd14686a0df11",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "安田葉"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "yoichi-ochiai",
       "key": "people:yoichi-ochiai",
       "title": "Yoichi Ochiai",
@@ -5863,6 +7135,23 @@
       "conceptStage": null,
       "aliases": [
         "落合陽一"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "yoichiro-yoda",
+      "key": "people:yoichiro-yoda",
+      "title": "Yoichiro Yoda",
+      "path": "/people/yoichiro-yoda/",
+      "contentHash": "fd4690531260c507a80d1dd6cd2d7396b471c96601108f6a5c3ecc67d9228252",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "依田洋一朗"
       ],
       "conceptReading": "",
       "mergedInto": null
@@ -5952,6 +7241,23 @@
     },
     {
       "type": "people",
+      "id": "yu-hara",
+      "key": "people:yu-hara",
+      "title": "Yu Hara",
+      "path": "/people/yu-hara/",
+      "contentHash": "0904f72bee3a9a05340382f984ca924b1b26f48edbd0cf8c09e31e3418813dc7",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "原游"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "yuan-fangzhou",
       "key": "people:yuan-fangzhou",
       "title": "YUAN FANGZHOU",
@@ -5981,6 +7287,23 @@
       "aliases": [
         "竹岡雄二",
         "たけおか ゆうじ"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "yuka-numata",
+      "key": "people:yuka-numata",
+      "title": "Yuka Numata",
+      "path": "/people/yuka-numata/",
+      "contentHash": "7f4f8685459099ab22b0b720f71070f2795486b24244d720d8494b61dc3f0bf0",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "沼田侑香"
       ],
       "conceptReading": "",
       "mergedInto": null
@@ -6093,6 +7416,23 @@
     },
     {
       "type": "people",
+      "id": "yusuke-asai",
+      "key": "people:yusuke-asai",
+      "title": "Yusuke Asai",
+      "path": "/people/yusuke-asai/",
+      "contentHash": "9cfb7f50ba6bb79fcf3bab48aca85226387cf32ce15b4a33937b19d86046d432",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "淺井裕介"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "yusuke-takada",
       "key": "people:yusuke-takada",
       "title": "Yusuke Takada",
@@ -6130,6 +7470,21 @@
       "title": "Zahra Malkani",
       "path": "/people/zahra-malkani/",
       "contentHash": "b1edd88d9df951f877086b768b01457d3d06d4c1fd118b49dd16aa49207e1d4f",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "zen-teh",
+      "key": "people:zen-teh",
+      "title": "Zen Teh",
+      "path": "/people/zen-teh/",
+      "contentHash": "630d2eae8808a3bfe65f3e7d91163ee73d9b1e0146b1a5c9969acd230e791de0",
       "summary": "",
       "text": "",
       "date": "",
@@ -6525,6 +7880,23 @@
     },
     {
       "type": "institutions",
+      "id": "fukutake-foundation",
+      "key": "institutions:fukutake-foundation",
+      "title": "Fukutake Foundation",
+      "path": "/institutions/fukutake-foundation/",
+      "contentHash": "5014fa144c053b4f4cc15e7b3d9cf7a1faab683f00d43ad5f0bf90416094348d",
+      "summary": "福武财团是日本公益财团法人，由福武總一郎（Soichiro Fukutake）于2004年伴随地中美术馆的开馆而设立，2012年经财团合并后采用现名。与 Benesse Corporation 共同推动 Benesse Art Site Naoshima，以直岛、丰岛及犬岛为主要活动区域，通过当代艺术、建筑、自然环境与地方社区之间的结合，促进地域再生与文化发展。",
+      "text": "福武财团是日本公益财团法人，由福武總一郎（Soichiro Fukutake）于2004年伴随地中美术馆的开馆而设立，2012年经财团合并后采用现名。与 Benesse Corporation 共同推动 Benesse Art Site Naoshima，以直岛、丰岛及犬岛为主要活动区域，通过当代艺术、建筑、自然环境与地方社区之间的结合，促进地域再生与文化发展。",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "ja: 公益財団法人福武財団"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "institutions",
       "id": "gallery-soap",
       "key": "institutions:gallery-soap",
       "title": "GALLERY SOAP",
@@ -6709,14 +8081,16 @@
       "type": "institutions",
       "id": "institutions-3e3a079cf327c4b4",
       "key": "institutions:institutions-3e3a079cf327c4b4",
-      "title": "柳瀬荘",
+      "title": "Yanase-so",
       "path": "/institutions/institutions-3e3a079cf327c4b4/",
-      "contentHash": "b4e55087e661a4fd4dc3b2334f349c92a9271c7cdddb95d774db9b077eda70ac",
+      "contentHash": "6d2cd668fb29eb4a22d9e658d187c119ade44d3718fd35a78a8caffcaf3be41d",
       "summary": "柳瀬荘は埼玉県所沢市にある、松永安左エ門氏（耳庵）の旧別荘です。昭和23年（1948）3月、当館に寄贈され、その後諸施設の補修や整備が図られつつ現在に至っています。 敷地面積は17,235平方メートル。江戸時代・天保期の民家の特色をよく示すものとして重要文化財に指定されている「黄林閣（おうりんかく）」、書院造りの「斜月亭（しゃげつてい）」と茶室の「久木庵（きゅうぼくあん）」などが残されています。当館の庭園にある茶室春草廬（しゅんそうろ）も、もとはこの柳瀬荘にあったものです。 毎週木曜日、外観のみ無料で公開しています。",
       "text": "柳瀬荘は埼玉県所沢市にある、松永安左エ門氏（耳庵）の旧別荘です。昭和23年（1948）3月、当館に寄贈され、その後諸施設の補修や整備が図られつつ現在に至っています。\n敷地面積は17,235平方メートル。江戸時代・天保期の民家の特色をよく示すものとして重要文化財に指定されている「黄林閣（おうりんかく）」、書院造りの「斜月亭（しゃげつてい）」と茶室の「久木庵（きゅうぼくあん）」などが残されています。当館の庭園にある茶室春草廬（しゅんそうろ）も、もとはこの柳瀬荘にあったものです。\n毎週木曜日、外観のみ無料で公開しています。",
       "date": "",
       "conceptStage": null,
-      "aliases": [],
+      "aliases": [
+        "柳瀬荘"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -6724,14 +8098,16 @@
       "type": "institutions",
       "id": "institutions-5c2f1de3ba2005a8",
       "key": "institutions:institutions-5c2f1de3ba2005a8",
-      "title": "日本大学芸術学部",
+      "title": "Nihon University College of Art",
       "path": "/institutions/institutions-5c2f1de3ba2005a8/",
-      "contentHash": "85e3c71f0cda9b911dd6da5791a526a9884bf3912a10ff412a49297fa6a2fede",
+      "contentHash": "af9a79821fea4c841ff4db7169a3459dc920bae47f67ddb51ff39ea3b16ed8f5",
       "summary": "简称「日藝（Nichigei）」，位于东京都练马区江古田，历史可追溯至1921年成立的日本大学美学科。作为综合性大学中的艺术教育与研究机构，设有摄影、电影、美术、音乐、文艺、戏剧、广播及设计八个学科，强调艺术理论与创作实践的结合，以及不同艺术媒介之间的跨学科交流。",
       "text": "简称「日藝（Nichigei）」，位于东京都练马区江古田，历史可追溯至1921年成立的日本大学美学科。作为综合性大学中的艺术教育与研究机构，设有摄影、电影、美术、音乐、文艺、戏剧、广播及设计八个学科，强调艺术理论与创作实践的结合，以及不同艺术媒介之间的跨学科交流。",
       "date": "",
       "conceptStage": null,
-      "aliases": [],
+      "aliases": [
+        "日本大学芸術学部"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -7053,6 +8429,23 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "institutions",
+      "id": "setouchi-triennale-executive-committee",
+      "key": "institutions:setouchi-triennale-executive-committee",
+      "title": "Setouchi Triennale Executive Committee",
+      "path": "/institutions/setouchi-triennale-executive-committee/",
+      "contentHash": "3ad22659ba0d73073261637f4ebc67abfa98466e917bc4e74eb91669fa010b10",
+      "summary": "瀬戸内国際芸術祭実行委員会",
+      "text": "瀬戸内国際芸術祭実行委員会",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "ja: 瀬戸内国際芸術祭実行委員会"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -7853,6 +9246,1008 @@
           "method": "frontmatter",
           "source": "institutions:tokyo-node",
           "field": "linkedConcepts"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "institutions:fukutake-foundation",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "institutions:setouchi-triennale-executive-committee",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:aki-yamamoto",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:alicja-kwade",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:ayumi-shibata",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:bankart1929",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:boo-jihyun",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:bounpaul-phothyzan",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:chiharu-shiota",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:christiaan-bastiaans",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:christian-boltanski",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:cloud-gate-dance-theatre-of-taiwan",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:eat-art-taro",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:ekaterina-muromtseva",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:emilie-faif-emilie-faif",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:erina-matsui",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:fram-kitagawa",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+          "field": "curators"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:fumiaki-aono",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:goro-murayama",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:haegue-yang",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:hiroshi-sugimoto",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:iku-harada",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:jacob-dahlgren",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:jakkai-siributr",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:james-turrell",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:jenna-lee",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:jompet-kuswidananto",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:keizaburo-okamura",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:kengo-sato",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:kenji-yanobe",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:kentaro-yanagi",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:kodue-hibino",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:kotake-man",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:leandro-erlich",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:lee-byungchan",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:lee-ufan",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:leeroy-new",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:leonid-tishkov",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:lin-shuen-long",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:mafmadmaf",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:marina-moskvina",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:min-tanaka",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:motoi-yamamoto",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:nawa-kohei",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:neil-mendoza",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:nguyen-trinh-thi-nguyen-trinh-thi",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:nikita-kadan",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:nobuho-nagasawa",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:noe-aoki",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:olaf-holzapfel",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:olafur-eliasson-olafur-eliasson",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:oscar-oiwa",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:pangrok-sulap",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:ph-studio",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:raqs-media-collective",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:roosmarijn-pallandt",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:ryo-toyofuku",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:sarah-hudson",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:shigeru-ban",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:shinji-ohmaki",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:shugo-kashiwagi",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:sigalit-landau",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:silt",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:sopheap-pich",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:sou-fujimoto",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:stasys-eidrigevicius-stasys-eidrigevicius",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:su-mei-tse",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:tadanori-yokoo",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:tadao-ando",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:takashi-homma",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:taorige-sarina",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:taro-kitagawa",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:tatsuo-miyajima",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:teppei-kaneuji",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:the-cabin-company",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:tohru-nakazaki",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:tomoaki-shibata",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:torus-vil",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:tuan-mami-tuan-mami",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:umeda-tetsuya",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:wang-wen-chih",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:yang02",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:yasuaki-igarashi",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:yayoi-kusama",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:yoh-yasuda",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:yoichiro-yoda",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:yu-hara",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:yuka-numata",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:yukinori-yanagi",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:yusuke-asai",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:zen-teh",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2025-04-01-setouchi-triennale-2025"
         }
       ]
     },
@@ -13768,6 +16163,98 @@
     "people:hiroyuki-oki": 3,
     "concepts:sound-and-technology": 10,
     "institutions:tokyo-node": 3,
+    "exhibitions:2025-04-01-setouchi-triennale-2025": 91,
+    "institutions:fukutake-foundation": 1,
+    "institutions:setouchi-triennale-executive-committee": 1,
+    "people:aki-yamamoto": 1,
+    "people:alicja-kwade": 1,
+    "people:ayumi-shibata": 1,
+    "people:bankart1929": 1,
+    "people:boo-jihyun": 1,
+    "people:bounpaul-phothyzan": 1,
+    "people:chiharu-shiota": 1,
+    "people:christiaan-bastiaans": 1,
+    "people:christian-boltanski": 1,
+    "people:cloud-gate-dance-theatre-of-taiwan": 1,
+    "people:eat-art-taro": 1,
+    "people:ekaterina-muromtseva": 1,
+    "people:emilie-faif-emilie-faif": 1,
+    "people:erina-matsui": 1,
+    "people:fram-kitagawa": 1,
+    "people:fumiaki-aono": 1,
+    "people:goro-murayama": 1,
+    "people:haegue-yang": 1,
+    "people:hiroshi-sugimoto": 1,
+    "people:iku-harada": 1,
+    "people:jacob-dahlgren": 1,
+    "people:jakkai-siributr": 1,
+    "people:james-turrell": 1,
+    "people:jenna-lee": 1,
+    "people:jompet-kuswidananto": 1,
+    "people:keizaburo-okamura": 1,
+    "people:kengo-sato": 1,
+    "people:kenji-yanobe": 1,
+    "people:kentaro-yanagi": 1,
+    "people:kodue-hibino": 1,
+    "people:kotake-man": 1,
+    "people:leandro-erlich": 1,
+    "people:lee-byungchan": 1,
+    "people:lee-ufan": 1,
+    "people:leeroy-new": 1,
+    "people:leonid-tishkov": 1,
+    "people:lin-shuen-long": 1,
+    "people:mafmadmaf": 1,
+    "people:marina-moskvina": 1,
+    "people:min-tanaka": 1,
+    "people:motoi-yamamoto": 1,
+    "people:nawa-kohei": 2,
+    "people:neil-mendoza": 1,
+    "people:nguyen-trinh-thi-nguyen-trinh-thi": 1,
+    "people:nikita-kadan": 1,
+    "people:nobuho-nagasawa": 1,
+    "people:noe-aoki": 2,
+    "people:olaf-holzapfel": 1,
+    "people:olafur-eliasson-olafur-eliasson": 1,
+    "people:oscar-oiwa": 1,
+    "people:pangrok-sulap": 1,
+    "people:ph-studio": 1,
+    "people:raqs-media-collective": 1,
+    "people:roosmarijn-pallandt": 1,
+    "people:ryo-toyofuku": 1,
+    "people:sarah-hudson": 1,
+    "people:shigeru-ban": 1,
+    "people:shinji-ohmaki": 1,
+    "people:shugo-kashiwagi": 1,
+    "people:sigalit-landau": 1,
+    "people:silt": 1,
+    "people:sopheap-pich": 1,
+    "people:sou-fujimoto": 1,
+    "people:stasys-eidrigevicius-stasys-eidrigevicius": 1,
+    "people:su-mei-tse": 1,
+    "people:tadanori-yokoo": 1,
+    "people:tadao-ando": 1,
+    "people:takashi-homma": 1,
+    "people:taorige-sarina": 1,
+    "people:taro-kitagawa": 1,
+    "people:tatsuo-miyajima": 1,
+    "people:teppei-kaneuji": 1,
+    "people:the-cabin-company": 1,
+    "people:tohru-nakazaki": 1,
+    "people:tomoaki-shibata": 1,
+    "people:torus-vil": 1,
+    "people:tuan-mami-tuan-mami": 1,
+    "people:umeda-tetsuya": 2,
+    "people:wang-wen-chih": 1,
+    "people:yang02": 2,
+    "people:yasuaki-igarashi": 1,
+    "people:yayoi-kusama": 2,
+    "people:yoh-yasuda": 1,
+    "people:yoichiro-yoda": 1,
+    "people:yu-hara": 1,
+    "people:yuka-numata": 1,
+    "people:yukinori-yanagi": 2,
+    "people:yusuke-asai": 1,
+    "people:zen-teh": 1,
     "exhibitions:2026-01-02-01": 28,
     "concepts:curatorial-practices": 16,
     "concepts:institutional-studies": 20,
@@ -13832,11 +16319,9 @@
     "institutions:national-art-center-tokyo": 1,
     "exhibitions:2026-03-04-12": 4,
     "institutions:museum-of-contemporary-art-tokyo-mot": 3,
-    "people:umeda-tetsuya": 1,
     "people:wu-xiazhi": 1,
     "exhibitions:2026-03-14-13": 3,
     "institutions:bug": 2,
-    "people:yang02": 1,
     "exhibitions:2026-03-14-14": 2,
     "institutions:art-fair-tokyo": 1,
     "exhibitions:2026-03-14-15": 3,
@@ -13900,7 +16385,6 @@
     "exhibitions:2026-07-12-36": 6,
     "institutions:fukuoka-asian-art-museum": 2,
     "institutions:m-plus": 1,
-    "people:yukinori-yanagi": 1,
     "exhibitions:2026-07-12-37": 12,
     "institutions:biennale-jatim": 1,
     "institutions:gallery-soap": 1,
@@ -13915,7 +16399,6 @@
     "institutions:hiroshima-moca": 1,
     "people:henry-moore": 1,
     "people:mel-chin": 1,
-    "people:noe-aoki": 1,
     "exhibitions:2026-08-02-38": 3,
     "exhibitions:2026-08-12-39": 6,
     "institutions:rencontres-arles": 1,
@@ -14057,7 +16540,6 @@
     "people:takagi-yuriko": 1,
     "exhibitions:2026-11-06-61": 3,
     "institutions:seeen": 1,
-    "people:nawa-kohei": 1,
     "exhibitions:2026-11-08-62": 10,
     "institutions:space-un": 1,
     "people:ekow-eshun": 1,
@@ -14143,7 +16625,6 @@
     "people:muhannad-shono": 1,
     "people:rui-mizuki": 1,
     "people:taro-shinoda": 1,
-    "people:yayoi-kusama": 1,
     "people:yuji-takeoka": 1,
     "people:yuriko-sasaoka": 1,
     "people:zhao-yao": 1,

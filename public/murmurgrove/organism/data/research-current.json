@@ -1,8 +1,8 @@
 {
   "schema": "murmurgrove.read-only-research-optics.1",
   "mode": "DERIVED_CURRENT_SOURCE_READING",
-  "graphHash": "7c5e3f2fe937de8695da79be861951277fce75e5451877a75368893e0b3e11d0",
-  "generatedAt": "2026-11-30T06:04:03.867Z",
+  "graphHash": "5abd79c7f81b911f365110327b305eed7f71f98f7df5bf26f565300d75e9def2",
+  "generatedAt": "2026-11-30T07:11:07.141Z",
   "links": [
     {
       "source": "concepts:archival-practices",
@@ -28,6 +28,461 @@
       "source": "concepts:sound-and-technology",
       "target": "institutions:tokyo-node",
       "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "institutions:fukutake-foundation",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "institutions:setouchi-triennale-executive-committee",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:aki-yamamoto",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:alicja-kwade",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:ayumi-shibata",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:bankart1929",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:boo-jihyun",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:bounpaul-phothyzan",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:chiharu-shiota",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:christiaan-bastiaans",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:christian-boltanski",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:cloud-gate-dance-theatre-of-taiwan",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:eat-art-taro",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:ekaterina-muromtseva",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:emilie-faif-emilie-faif",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:erina-matsui",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:fram-kitagawa",
+      "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:fumiaki-aono",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:goro-murayama",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:haegue-yang",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:hiroshi-sugimoto",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:iku-harada",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:jacob-dahlgren",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:jakkai-siributr",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:james-turrell",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:jenna-lee",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:jompet-kuswidananto",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:keizaburo-okamura",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:kengo-sato",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:kenji-yanobe",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:kentaro-yanagi",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:kodue-hibino",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:kotake-man",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:leandro-erlich",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:lee-byungchan",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:lee-ufan",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:leeroy-new",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:leonid-tishkov",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:lin-shuen-long",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:mafmadmaf",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:marina-moskvina",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:min-tanaka",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:motoi-yamamoto",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:nawa-kohei",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:neil-mendoza",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:nguyen-trinh-thi-nguyen-trinh-thi",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:nikita-kadan",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:nobuho-nagasawa",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:noe-aoki",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:olaf-holzapfel",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:olafur-eliasson-olafur-eliasson",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:oscar-oiwa",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:pangrok-sulap",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:ph-studio",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:raqs-media-collective",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:roosmarijn-pallandt",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:ryo-toyofuku",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:sarah-hudson",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:shigeru-ban",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:shinji-ohmaki",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:shugo-kashiwagi",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:sigalit-landau",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:silt",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:sopheap-pich",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:sou-fujimoto",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:stasys-eidrigevicius-stasys-eidrigevicius",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:su-mei-tse",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:tadanori-yokoo",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:tadao-ando",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:takashi-homma",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:taorige-sarina",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:taro-kitagawa",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:tatsuo-miyajima",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:teppei-kaneuji",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:the-cabin-company",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:tohru-nakazaki",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:tomoaki-shibata",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:torus-vil",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:tuan-mami-tuan-mami",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:umeda-tetsuya",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:wang-wen-chih",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:yang02",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:yasuaki-igarashi",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:yayoi-kusama",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:yoh-yasuda",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:yoichiro-yoda",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:yu-hara",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:yuka-numata",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:yukinori-yanagi",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:yusuke-asai",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
+      "target": "people:zen-teh",
+      "kind": "recorded-link"
     },
     {
       "source": "exhibitions:2026-01-02-01",
@@ -2705,6 +3160,98 @@
     "people:hiroyuki-oki": 3,
     "concepts:sound-and-technology": 10,
     "institutions:tokyo-node": 3,
+    "exhibitions:2025-04-01-setouchi-triennale-2025": 91,
+    "institutions:fukutake-foundation": 1,
+    "institutions:setouchi-triennale-executive-committee": 1,
+    "people:aki-yamamoto": 1,
+    "people:alicja-kwade": 1,
+    "people:ayumi-shibata": 1,
+    "people:bankart1929": 1,
+    "people:boo-jihyun": 1,
+    "people:bounpaul-phothyzan": 1,
+    "people:chiharu-shiota": 1,
+    "people:christiaan-bastiaans": 1,
+    "people:christian-boltanski": 1,
+    "people:cloud-gate-dance-theatre-of-taiwan": 1,
+    "people:eat-art-taro": 1,
+    "people:ekaterina-muromtseva": 1,
+    "people:emilie-faif-emilie-faif": 1,
+    "people:erina-matsui": 1,
+    "people:fram-kitagawa": 1,
+    "people:fumiaki-aono": 1,
+    "people:goro-murayama": 1,
+    "people:haegue-yang": 1,
+    "people:hiroshi-sugimoto": 1,
+    "people:iku-harada": 1,
+    "people:jacob-dahlgren": 1,
+    "people:jakkai-siributr": 1,
+    "people:james-turrell": 1,
+    "people:jenna-lee": 1,
+    "people:jompet-kuswidananto": 1,
+    "people:keizaburo-okamura": 1,
+    "people:kengo-sato": 1,
+    "people:kenji-yanobe": 1,
+    "people:kentaro-yanagi": 1,
+    "people:kodue-hibino": 1,
+    "people:kotake-man": 1,
+    "people:leandro-erlich": 1,
+    "people:lee-byungchan": 1,
+    "people:lee-ufan": 1,
+    "people:leeroy-new": 1,
+    "people:leonid-tishkov": 1,
+    "people:lin-shuen-long": 1,
+    "people:mafmadmaf": 1,
+    "people:marina-moskvina": 1,
+    "people:min-tanaka": 1,
+    "people:motoi-yamamoto": 1,
+    "people:nawa-kohei": 2,
+    "people:neil-mendoza": 1,
+    "people:nguyen-trinh-thi-nguyen-trinh-thi": 1,
+    "people:nikita-kadan": 1,
+    "people:nobuho-nagasawa": 1,
+    "people:noe-aoki": 2,
+    "people:olaf-holzapfel": 1,
+    "people:olafur-eliasson-olafur-eliasson": 1,
+    "people:oscar-oiwa": 1,
+    "people:pangrok-sulap": 1,
+    "people:ph-studio": 1,
+    "people:raqs-media-collective": 1,
+    "people:roosmarijn-pallandt": 1,
+    "people:ryo-toyofuku": 1,
+    "people:sarah-hudson": 1,
+    "people:shigeru-ban": 1,
+    "people:shinji-ohmaki": 1,
+    "people:shugo-kashiwagi": 1,
+    "people:sigalit-landau": 1,
+    "people:silt": 1,
+    "people:sopheap-pich": 1,
+    "people:sou-fujimoto": 1,
+    "people:stasys-eidrigevicius-stasys-eidrigevicius": 1,
+    "people:su-mei-tse": 1,
+    "people:tadanori-yokoo": 1,
+    "people:tadao-ando": 1,
+    "people:takashi-homma": 1,
+    "people:taorige-sarina": 1,
+    "people:taro-kitagawa": 1,
+    "people:tatsuo-miyajima": 1,
+    "people:teppei-kaneuji": 1,
+    "people:the-cabin-company": 1,
+    "people:tohru-nakazaki": 1,
+    "people:tomoaki-shibata": 1,
+    "people:torus-vil": 1,
+    "people:tuan-mami-tuan-mami": 1,
+    "people:umeda-tetsuya": 2,
+    "people:wang-wen-chih": 1,
+    "people:yang02": 2,
+    "people:yasuaki-igarashi": 1,
+    "people:yayoi-kusama": 2,
+    "people:yoh-yasuda": 1,
+    "people:yoichiro-yoda": 1,
+    "people:yu-hara": 1,
+    "people:yuka-numata": 1,
+    "people:yukinori-yanagi": 2,
+    "people:yusuke-asai": 1,
+    "people:zen-teh": 1,
     "exhibitions:2026-01-02-01": 28,
     "concepts:curatorial-practices": 16,
     "concepts:institutional-studies": 20,
@@ -2769,11 +3316,9 @@
     "institutions:national-art-center-tokyo": 1,
     "exhibitions:2026-03-04-12": 4,
     "institutions:museum-of-contemporary-art-tokyo-mot": 3,
-    "people:umeda-tetsuya": 1,
     "people:wu-xiazhi": 1,
     "exhibitions:2026-03-14-13": 3,
     "institutions:bug": 2,
-    "people:yang02": 1,
     "exhibitions:2026-03-14-14": 2,
     "institutions:art-fair-tokyo": 1,
     "exhibitions:2026-03-14-15": 3,
@@ -2837,7 +3382,6 @@
     "exhibitions:2026-07-12-36": 6,
     "institutions:fukuoka-asian-art-museum": 2,
     "institutions:m-plus": 1,
-    "people:yukinori-yanagi": 1,
     "exhibitions:2026-07-12-37": 12,
     "institutions:biennale-jatim": 1,
     "institutions:gallery-soap": 1,
@@ -2852,7 +3396,6 @@
     "institutions:hiroshima-moca": 1,
     "people:henry-moore": 1,
     "people:mel-chin": 1,
-    "people:noe-aoki": 1,
     "exhibitions:2026-08-02-38": 3,
     "exhibitions:2026-08-12-39": 6,
     "institutions:rencontres-arles": 1,
@@ -2994,7 +3537,6 @@
     "people:takagi-yuriko": 1,
     "exhibitions:2026-11-06-61": 3,
     "institutions:seeen": 1,
-    "people:nawa-kohei": 1,
     "exhibitions:2026-11-08-62": 10,
     "institutions:space-un": 1,
     "people:ekow-eshun": 1,
@@ -3080,7 +3622,6 @@
     "people:muhannad-shono": 1,
     "people:rui-mizuki": 1,
     "people:taro-shinoda": 1,
-    "people:yayoi-kusama": 1,
     "people:yuji-takeoka": 1,
     "people:yuriko-sasaoka": 1,
     "people:zhao-yao": 1,
