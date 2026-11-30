@@ -1,0 +1,8 @@
+---
+const {kind}=Astro.props;
+---
+<svg class="trace-mark" width="10" height="10" viewBox="0 0 12 12" aria-hidden="true">
+ {kind==='engaged'&&<circle cx="6" cy="6" r="4.6" fill="none" stroke="currentColor" stroke-width=".8"/>}
+ <circle cx="6" cy="6" r="2.5" fill={kind==='encountered'||kind==='engaged'?'currentColor':'none'} stroke="currentColor" stroke-width="1" stroke-dasharray={kind==='unspecified'?'1.4 1.4':undefined} opacity={kind==='unspecified'?'.48':kind==='documented'?'.72':'1'}/>
+</svg>
+<style>.trace-mark{display:inline-block;flex:none;color:var(--ink);vertical-align:middle}</style>

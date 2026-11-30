@@ -1,4 +1,5 @@
 ---
+// MURMURGROVE_LATENT_ENCOUNTERS_V1
 import {recordNames} from '../../lib/record-names.mjs';
 import ArchiveProfile from "../../components/ArchiveProfile.astro";
 import ArchiveSources from "../../components/ArchiveSources.astro";
@@ -9,13 +10,16 @@ import ResearchContinuity from '../../components/ResearchContinuity.astro';
 import { getCollection, render } from 'astro:content';
 import {currentGraph} from '../../lib/current-research.mjs';
 import {buildPeopleTraces} from '../../lib/people-encounters.mjs';
+import {peopleEvidenceSource} from '../../lib/people-evidence-source.mjs';
+import {evidenceLabels} from '../../../murmurgrove-editor/assets/people-evidence.mjs';
+import TraceMark from '../../components/TraceMark.astro';
 export async function getStaticPaths(){return (await getCollection('people')).map(item=>({params:{slug:item.id},props:{item}}));}
 const {item}=Astro.props;
 const names=recordNames(item.data,'people',item.id);
 const {Content}=await render(item);
 // MURMURGROVE_ENCOUNTERS_V1
-const traces=buildPeopleTraces(currentGraph).get(item.id)||[];
+const traces=buildPeopleTraces(currentGraph,peopleEvidenceSource).get(item.id)||[];
 ---
-<Base title={`${names.primary} | murmurgrove`} description={`Archive notes and related exhibitions for ${names.primary} in murmurgrove.`}><article class="article"><nav class="record-nav" aria-label="Record navigation"><a class="eyebrow" href="/people/">← People & Collectives</a><OrganismLink path={`/people/${item.id}/`}/></nav><h1>{names.primary}</h1>{names.native && <p class="lead">{names.native}</p>}{names.aliases.length>0 && <p class="note">{names.aliases.join(" · ")}</p>}{item.data.researchContext&&<p class="research-context">{item.data.researchContext}</p>}<ArchiveProfile data={item.data} type="people"/><div class="prose"><Content/></div><ArchiveSources sources={item.data.sources}/>{traces.length>0 && <section><h2>Research traces</h2><p class="note">Recorded works, exhibitions and writing; not necessarily personal meetings.</p><ol class="archive-list">{traces.map(e=><li class="archive-entry"><span class="trace-date">{e.day&&<time datetime={e.day}>{e.day}</time>}<small>{e.engagement}</small></span><a href={e.path}>{e.title}</a></li>)}</ol></section>}<ResearchContinuity type="people" id={item.id}/></article></Base>
+<Base title={`${names.primary} | murmurgrove`} description={`Archive notes and related exhibitions for ${names.primary} in murmurgrove.`}><article class="article"><nav class="record-nav" aria-label="Record navigation"><a class="eyebrow" href="/people/">← People & Collectives</a><OrganismLink path={`/people/${item.id}/`}/></nav><h1>{names.primary}</h1>{names.native && <p class="lead">{names.native}</p>}{names.aliases.length>0 && <p class="note">{names.aliases.join(" · ")}</p>}{item.data.researchContext&&<p class="research-context">{item.data.researchContext}</p>}<ArchiveProfile data={item.data} type="people"/><div class="prose"><Content/></div><ArchiveSources sources={item.data.sources}/>{traces.length>0 && <section><h2>Research traces</h2><p class="note">Documented participation, recorded impressions and explicit writing links. Earlier unclassified links are retained. Not necessarily personal meetings.</p><ol class="archive-list">{traces.map(e=><li class="archive-entry"><span class="trace-date">{e.day&&<time datetime={e.day}>{e.day}</time>}<small><TraceMark kind={e.evidence}/> {evidenceLabels[e.evidence]} · {e.engagement}</small></span><a href={e.path}>{e.title}</a></li>)}</ol></section>}<ResearchContinuity type="people" id={item.id}/></article></Base>
 
 <style>.research-context{color:var(--quiet);font-size:14px;line-height:1.6}.trace-date small{display:block;color:var(--quiet);font-size:11px}</style>

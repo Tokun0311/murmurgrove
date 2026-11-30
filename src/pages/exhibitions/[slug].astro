@@ -1,4 +1,5 @@
 ---
+// MURMURGROVE_LATENT_ENCOUNTERS_V1
 import ArchiveProfile from "../../components/ArchiveProfile.astro";
 import ArchiveSources from "../../components/ArchiveSources.astro";
 import {archiveDay,engagementOf,engagementLabel} from '../../lib/exhibition-engagement.mjs';
@@ -19,6 +20,9 @@ const relatedInst = item.data.relatedInstitutions.map(id=>institutions.find(x=>x
 const conceptById = new Map(concepts.map(x=>[x.id,x]));
 const curatorLinks=item.data.curators.map(id=>personById.get(id)).filter(Boolean);
 const artistLinks=item.data.artists.map(id=>personById.get(id)).filter(Boolean);
+const documentedLinks=artistLinks.filter(p=>item.data.participantSources.length&&item.data.documentedArtists.includes(p.id));
+const encounteredLinks=artistLinks.filter(p=>item.data.engagement!=='planned'&&item.data.encounteredArtists.includes(p.id));
+const otherPeople=artistLinks.filter(p=>!documentedLinks.includes(p)&&!encounteredLinks.includes(p));
 const activeConceptIds=currentConceptIds(item.id);
 const conceptLinks=activeConceptIds.map(id=>conceptById.get(id)).filter(Boolean);
 const earlierConcepts=item.data.concepts.filter(id=>!activeConceptIds.includes(id)).map(id=>conceptById.get(id)).filter(Boolean);
@@ -43,7 +47,9 @@ const day=archiveDay(item.data);
     </dl>
     {relatedInst.length > 0 && <section class="record-relations" aria-label="Related institutions"><h2>Institutions</h2><div class="tags">{relatedInst.map(i=><a class="tag" href={`/institutions/${i.id}/`}>{i.data.name}</a>)}</div></section>}
     {curatorLinks.length > 0 && <section class="record-relations"><h2>Curators</h2><div class="tags">{curatorLinks.map(p=><a class="tag" href={`/people/${p.id}/`}>{p.data.name}</a>)}</div></section>}
-    {artistLinks.length > 0 && <section class="record-relations" aria-label="People and collectives"><h2>People</h2><div class="tags">{artistLinks.map(p=><a class="tag" href={`/people/${p.id}/`}>{p.data.name}</a>)}</div></section>}
+    {documentedLinks.length>0 && <section class="record-relations"><h2>Documented participants</h2><div class="tags">{documentedLinks.map(p=><a class="tag" href={`/people/${p.id}/`}>{p.data.name}</a>)}</div><ArchiveSources sources={item.data.participantSources}/></section>}
+    {encounteredLinks.length>0 && <section class="record-relations"><h2>Recorded encounters</h2><div class="tags">{encounteredLinks.map(p=><a class="tag" href={`/people/${p.id}/`}>{p.data.name}</a>)}</div></section>}
+    {otherPeople.length>0 && <section class="record-relations"><h2>Related people · relationship unspecified</h2><div class="tags">{otherPeople.map(p=><a class="tag" href={`/people/${p.id}/`}>{p.data.name}</a>)}</div></section>}
     {conceptLinks.length > 0 && <section class="record-relations" aria-label="Related concepts"><h2>Concepts</h2><div class="tags">{conceptLinks.map(c=><a class="tag" href={`/concepts/${c.id}/`}>{c.data.title}</a>)}</div></section>}
     {earlierConcepts.length>0 && <details class="record-relations"><summary class="note">Earlier recorded classification</summary><div class="tags">{earlierConcepts.map(c=><a class="tag" href={`/concepts/${c.id}/`}>{c.data.title}</a>)}</div></details>}
     <ArchiveProfile data={item.data} type="exhibitions"/><div class="prose"><Content/></div><ArchiveSources sources={item.data.sources}/>

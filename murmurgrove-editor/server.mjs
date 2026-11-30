@@ -1,3 +1,4 @@
+// MURMURGROVE_LATENT_ENCOUNTERS_V1
 /** murmurgrove editor v0.3. Local-only, dependency-free Markdown editor. */
 import http from 'node:http';
 import fs from 'node:fs';
@@ -18,14 +19,14 @@ import {assessClaims,readArchive,buildGraph,answerQuestion,groundedPrompt,readEv
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const TYPE_FIELDS = {
-  exhibitions: { required: ['title','region','location','kind'], optional: ['visitedOn','engagement','researchOn','plannedOn','recordedOn','researchSources','dateLabel','artists','concepts','institution','relatedInstitutions','exhibitionStart','exhibitionEnd','verification','website','curators','sources','linkedPeople','linkedInstitutions','linkedExhibitions','linkedConcepts','linkedWriting'] },
+  exhibitions: { required: ['title','region','location','kind'], optional: ['visitedOn','engagement','researchOn','plannedOn','recordedOn','researchSources','dateLabel','artists','documentedArtists','encounteredArtists','participantSources','concepts','institution','relatedInstitutions','exhibitionStart','exhibitionEnd','verification','website','curators','sources','linkedPeople','linkedInstitutions','linkedExhibitions','linkedConcepts','linkedWriting'] },
   people: { required: ['name'], optional: ['researchContext','kind','reading','sortName','nativeName','alternativeNames','linkedInstitutions','birthYear','deathYear','birthplace','basedIn','practiceFields','website','roles','sources','linkedPeople','linkedExhibitions','linkedConcepts','linkedWriting'] },
   institutions: { required: ['name'], optional: ['city','longitude','latitude','locationType','address','addressStatus','addressSource','venueName','venueAddress','venueStatus','associatedProject','linkedPeople','linkedExhibitions','linkedConcepts','nativeName','alternativeNames','foundedYear','closedYear','country','institutionTypes','website','sources','linkedInstitutions','linkedWriting'] },
   concepts: { required: ['title'], optional: ['nativeName','alternativeNames','theoreticalSource','sources','linkedPeople','linkedInstitutions','linkedExhibitions','linkedConcepts','linkedWriting'] },
   writing: { required: ['title','date','description'], optional: ['type','language','tags','draft','website','sources','linkedPeople','linkedInstitutions','linkedExhibitions','linkedConcepts','linkedWriting'] }
 };
-const RELATIONS = {artists:'people',concepts:'concepts',institution:'institutions',relatedInstitutions:'institutions',linkedInstitutions:'institutions',linkedPeople:'people',linkedExhibitions:'exhibitions',linkedConcepts:'concepts',linkedWriting:'writing',curators:'people'};
-const ARRAY_KEYS = new Set(['artists','concepts','relatedInstitutions','tags','alternativeNames','linkedInstitutions','linkedPeople','linkedExhibitions','linkedConcepts','linkedWriting','curators','practiceFields','roles','institutionTypes','sources']);
+const RELATIONS = {artists:'people',documentedArtists:'people',encounteredArtists:'people',concepts:'concepts',institution:'institutions',relatedInstitutions:'institutions',linkedInstitutions:'institutions',linkedPeople:'people',linkedExhibitions:'exhibitions',linkedConcepts:'concepts',linkedWriting:'writing',curators:'people'};
+const ARRAY_KEYS = new Set(['artists','documentedArtists','encounteredArtists','participantSources','concepts','relatedInstitutions','tags','alternativeNames','linkedInstitutions','linkedPeople','linkedExhibitions','linkedConcepts','linkedWriting','curators','practiceFields','roles','institutionTypes','sources']);
 const BOOL_KEYS = new Set(['draft']);
 const NUMBER_KEYS = new Set(['latitude','longitude']);
 const ALLOWED_TYPES = new Set(Object.keys(TYPE_FIELDS));
@@ -88,7 +89,7 @@ function normalise(type,submitted,{strict=false}={}){
   if(!submitted||typeof submitted!=='object'||Array.isArray(submitted))throw Object.assign(new Error('Invalid form data'),{status:400});
   for(const k of [...f.required,...f.optional]){
     let v=submitted[k];
-    if(ARRAY_KEYS.has(k)){if(v===undefined||v===null)v=[];if(!Array.isArray(v)||v.some(x=>typeof x!=='string'||!slugOk(x)&&!['tags','alternativeNames','practiceFields','roles','institutionTypes','sources'].includes(k)))throw Object.assign(new Error('Invalid '+k+' values'),{status:400});fields[k]=[...new Set(v.map(x=>x.trim()).filter(Boolean))];}
+    if(ARRAY_KEYS.has(k)){if(v===undefined||v===null)v=[];if(!Array.isArray(v)||v.some(x=>typeof x!=='string'||!slugOk(x)&&!['tags','alternativeNames','practiceFields','roles','institutionTypes','sources','participantSources'].includes(k)))throw Object.assign(new Error('Invalid '+k+' values'),{status:400});fields[k]=[...new Set(v.map(x=>x.trim()).filter(Boolean))];}
     else if(BOOL_KEYS.has(k)){fields[k]=v===true;}
     else if(NUMBER_KEYS.has(k)){
       if(v===''||v===null||v===undefined)continue;
@@ -106,6 +107,10 @@ function normalise(type,submitted,{strict=false}={}){
     for(const k of f.required)if(!fields[k])throw Object.assign(new Error('Required: '+k),{status:422});
     if(type==='exhibitions'){
       fields.engagement ||= 'visited';
+      // Explicit evidence belongs to this exhibition only, never to the person globally.
+      for(const k of ['documentedArtists','encounteredArtists'])if(fields[k].some(id=>!fields.artists.includes(id)))throw apiError(422,'Evidence must refer to a linked artist: '+k);
+      if(fields.documentedArtists.length&&!fields.participantSources.length)throw apiError(422,'Provide the participant-list source.');
+      if(fields.engagement==='planned'&&fields.encounteredArtists.length)throw apiError(422,'A planned visit cannot be marked as a recorded encounter. Clear those marks first.');
       if(!['visited','researched','planned'].includes(fields.engagement))throw apiError(422,'Invalid engagement');
       for(const k of ['visitedOn','researchOn','plannedOn','recordedOn'])if(fields[k]&&!isDate(fields[k]))throw apiError(422,'Invalid '+k);
       if(fields.engagement==='visited'&&!fields.visitedOn)throw apiError(422,'Visit date required');
@@ -182,7 +187,7 @@ export async function createEditor({root=path.resolve(here,'..'),port=4317,openB
   let updateQueue=Promise.resolve();
   async function serializeWrite(fn){const prior=updateQueue;let release;updateQueue=new Promise(resolve=>release=resolve);await prior;try{return await fn()}finally{release()}}
   const manager=createRecordManager({root,privateDir,types:[...ALLOWED_TYPES],relations:RELATIONS,requireType,requireSlug,getPaths,splitMd,blocksOf,readFields,renderValue,exists,saveAtomic,sha,syncGraph,apiError});
-  const files={'/':{file:'index.html',mime:'text/html; charset=utf-8'},'/assets/editor.css':{file:'assets/editor.css',mime:'text/css; charset=utf-8'},'/assets/editor.js':{file:'assets/editor.js',mime:'application/javascript; charset=utf-8'},'/assets/bundle-links.mjs':{file:'assets/bundle-links.mjs',mime:'application/javascript; charset=utf-8'},'/assets/research.js':{file:'assets/research.js',mime:'application/javascript; charset=utf-8'}};
+  const files={'/':{file:'index.html',mime:'text/html; charset=utf-8'},'/assets/editor.css':{file:'assets/editor.css',mime:'text/css; charset=utf-8'},'/assets/editor.js':{file:'assets/editor.js',mime:'application/javascript; charset=utf-8'},'/assets/bundle-links.mjs':{file:'assets/bundle-links.mjs',mime:'application/javascript; charset=utf-8'},'/assets/people-evidence.mjs':{file:'assets/people-evidence.mjs',mime:'application/javascript; charset=utf-8'},'/assets/research.js':{file:'assets/research.js',mime:'application/javascript; charset=utf-8'}};
   async function readCatalog(){
     const entries=await Promise.all(['people','institutions','concepts','exhibitions'].map(t=>recordList(root,t)));
     const cmeta=await readConceptMeta(root);

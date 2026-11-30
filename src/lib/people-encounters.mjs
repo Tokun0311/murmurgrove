@@ -1,7 +1,9 @@
+// MURMURGROVE_LATENT_ENCOUNTERS_V1
 // Only published, explicit archive connections. Dates are record dates, not meetings.
+import {personEvidence} from '../../murmurgrove-editor/assets/people-evidence.mjs';
 const cache=new WeakMap();
-export function buildPeopleTraces(graph){
- if(cache.has(graph))return cache.get(graph);
+export function buildPeopleTraces(graph,evidence){
+ const cached=cache.get(graph);if(cached&&cached.evidence===evidence)return cached.result;
  const records=new Map(graph.records.map(r=>[r.key,r]));
  const traces=new Map(graph.records.filter(r=>r.type==='people').map(r=>[r.id,new Map()]));
  for(const edge of graph.relations){
@@ -11,10 +13,10 @@ export function buildPeopleTraces(graph){
   const r=p===a?b:p===b?a:null;
   if(!p||!r||!['exhibitions','writing'].includes(r.type))continue;
   const date=String(r.date||'').slice(0,10);
-  traces.get(p.id).set(r.key,{key:r.key,title:r.title,path:r.path,type:r.type,day:/^\d{4}-\d{2}-\d{2}$/.test(date)&&!isNaN(Date.parse(date))?date:'',engagement:r.type==='writing'?'Writing':r.engagement==='planned'?'Planned':r.engagement==='researched'?'Researched':'Visited'});
+  traces.get(p.id).set(r.key,{key:r.key,title:r.title,path:r.path,type:r.type,evidence:personEvidence(r.type,evidence?.get(r.key),p.id),day:/^\d{4}-\d{2}-\d{2}$/.test(date)&&!isNaN(Date.parse(date))?date:'',engagement:r.type==='writing'?'Writing':r.engagement==='planned'?'Planned':r.engagement==='researched'?'Researched':'Visited'});
  }
  const result=new Map([...traces].map(([id,rows])=>[id,[...rows.values()].sort((a,b)=>b.day.localeCompare(a.day)||a.key.localeCompare(b.key))]));
- cache.set(graph,result);return result;
+ cache.set(graph,{evidence,result});return result;
 }
 export function encounterMeta(id,traces){
  const rows=(traces||[]).filter(r=>r.engagement!=='Planned'&&r.day);

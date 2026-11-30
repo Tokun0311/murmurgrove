@@ -1,3 +1,4 @@
+// MURMURGROVE_LATENT_ENCOUNTERS_V1
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 const entries = defineCollection({
@@ -16,6 +17,7 @@ const exhibitions = defineCollection({
     engagement: z.enum(['visited','researched','planned']).default('visited'), researchOn: z.coerce.date().optional(), plannedOn: z.coerce.date().optional(), recordedOn: z.coerce.date().optional(), researchSources: z.string().optional(),
     region: z.string(), location: z.string(), kind: z.string(),
     artists: z.array(z.string()).default([]),
+    documentedArtists: z.array(z.string()).default([]), encounteredArtists: z.array(z.string()).default([]), participantSources: z.array(z.string()).default([]),
     concepts: z.array(z.string()).default([]),
     directions: z.record(z.string(), z.number().min(0).max(1.6)).optional(),
     institution: z.string().optional(),
