@@ -1,6 +1,6 @@
 ---
 name: "Executive Committee for the Tokyo International Festival of Arts and Culture"
-visitStatus: "researched"
+visitStatus: "visited"
 city: "Tokyo"
 locationType: "city"
 linkedPeople: []

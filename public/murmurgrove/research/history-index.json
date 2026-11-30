@@ -1264,5 +1264,47 @@
     "edgeCount": 629,
     "priorHash": "0f23851afc169821e4e4ba90a1e21f04e492fce1004550009ac7008aaba03fcd",
     "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
+  },
+  {
+    "file": "versions/2026-11-30T07-16-25-992Z-9513be17c9ad.json",
+    "graphHash": "9513be17c9ade590d6f411dca13e00f95497fb1a9d39ecff9588c94267fcae0f",
+    "at": "2026-11-30T07:16:25.971Z",
+    "added": [],
+    "changed": [
+      "institutions:setouchi-triennale-executive-committee"
+    ],
+    "removed": [],
+    "recordCount": 565,
+    "edgeCount": 629,
+    "priorHash": "5abd79c7f81b911f365110327b305eed7f71f98f7df5bf26f565300d75e9def2",
+    "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
+  },
+  {
+    "file": "versions/2026-11-30T07-16-57-857Z-67b411f2a740.json",
+    "graphHash": "67b411f2a740edeeb7abf72fe975b5734b4361d6048f350910985a3b9ab7539f",
+    "at": "2026-11-30T07:16:57.837Z",
+    "added": [],
+    "changed": [
+      "institutions:fukutake-foundation"
+    ],
+    "removed": [],
+    "recordCount": 565,
+    "edgeCount": 629,
+    "priorHash": "9513be17c9ade590d6f411dca13e00f95497fb1a9d39ecff9588c94267fcae0f",
+    "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
+  },
+  {
+    "file": "versions/2026-11-30T07-17-31-738Z-8ad4ec55a27a.json",
+    "graphHash": "8ad4ec55a27aa09017405ae2b4f68765321f09fca68c76a4ddb2aba22f0db96d",
+    "at": "2026-11-30T07:17:31.716Z",
+    "added": [],
+    "changed": [
+      "institutions:executive-committee-for-the-tokyo-international-festival-of-arts-and-cultur"
+    ],
+    "removed": [],
+    "recordCount": 565,
+    "edgeCount": 629,
+    "priorHash": "67b411f2a740edeeb7abf72fe975b5734b4361d6048f350910985a3b9ab7539f",
+    "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
   }
 ]

@@ -9,6 +9,8 @@ institutionTypes: []
 sources: []
 linkedInstitutions: []
 linkedWriting: []
+visitStatus: "visited"
 ---
+
 
 瀬戸内国際芸術祭実行委員会
