@@ -1,10 +1,12 @@
+// MURMURGROVE_COLLABORATION_NAMES_V1
+import {bilingualName} from './bilingual-name.mjs';
 // Local deterministic parser. No translation, identity inference, or network.
 export const nameKey=s=>String(s??'').normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p{S}\p{Cf}]+/gu,'');
 const clean=s=>String(s).trim().replace(/^(?:[-*+]\s+|[•・●]\s*|\d{1,3}[.)、]\s+)/,'').replace(/\*\*([^*]+)\*\*|__([^_]+)__/g,(_,a,b)=>a??b).replace(/\s+/g,' ').trim();
 const latin=s=>/\p{Script=Latin}/u.test(s)&&!/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u.test(s)&&/^[\p{Script=Latin}\p{M}\s.'’ʼ\-]+$/u.test(s);
 const east=s=>/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u.test(s)&&/^[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}\p{M}\s・･ー々]+$/u.test(s);
 export function splitParticipantName(raw){
- const original=clean(raw);const m=original.match(/^([^()（）]+?)\s*[（(]([^()（）]+)[）)]$/u);let name=original,nativeName='',alternativeNames=[];
+ const original=clean(raw);const pair=bilingualName(original);if(pair){const local=pair.local;return {original,name:pair.primary,nativeName:/\p{Script=Han}|\p{Script=Hangul}/u.test(local)?local:'',alternativeNames:/\p{Script=Han}|\p{Script=Hangul}/u.test(local)?[]:[local]};}const m=original.match(/^([^()（）]+?)\s*[（(]([^()（）]+)[）)]$/u);let name=original,nativeName='',alternativeNames=[];
  if(m){const a=clean(m[1]),b=clean(m[2]);if((latin(a)&&east(b))||(east(a)&&latin(b))){name=latin(a)?a:b;const local=east(a)?a:b;if(/\p{Script=Han}|\p{Script=Hangul}/u.test(local)){nativeName=local;}else{alternativeNames=[local];}}}
  return {original,name,nativeName,alternativeNames};
 }

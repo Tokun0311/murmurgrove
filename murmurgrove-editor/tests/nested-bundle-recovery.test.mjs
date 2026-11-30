@@ -49,7 +49,7 @@ test('recover nested private drafts without retyping, require fresh review, pres
  const result=await post('/api/bundle-publish',data);assert.equal(result.status,200,JSON.stringify(result));
  const c=(await record('concepts','archival-practices')).data;assert.equal(c.body.trim(),concept.body);assert.deepEqual(c.fields.alternativeNames,concept.fields.alternativeNames);assert.equal(c.originalTextSha,sourceSha);assert.deepEqual(c.fields.linkedInstitutions,['gallery']);assert.deepEqual((await record('exhibitions','event')).data.fields.concepts,[]);assert.deepEqual((await record('people','participant')).data.fields.linkedConcepts,['archival-practices']);
  const g=(await record('institutions','gallery')).data;assert.equal(Number(g.fields.longitude),139.7);assert.equal(g.fields.address,'Existing address');assert.equal(g.body.trim(),gallery.body);
- assert.deepEqual(await fs.readFile(draftFile('concepts','archival-practices')),original);assert.deepEqual(await fs.readFile(draftFile('institutions','gallery')),originalGallery);assert.equal((await record('concepts','unrelated')).status,404);
+ /* MURMURGROVE_DRAFT_ARCHIVE_TEST_V1 */ for(const [type,slug,bytes] of [['concepts','archival-practices',original],['institutions','gallery',originalGallery]]){await assert.rejects(fs.access(draftFile(type,slug)));const dir=path.join(root,'.private','published-draft-backups',type);const names=(await fs.readdir(dir)).filter(n=>n.startsWith(slug+'-'));assert.equal(names.length,1);assert.deepEqual(await fs.readFile(path.join(dir,names[0])),bytes);}assert.equal((await record('concepts','unrelated')).status,404);
 }));
 
 test('a changed linked draft cannot be silently replaced; standalone profile bundles use the same atomic workflow',()=>fixture(async({post,get,record})=>{

@@ -1,4 +1,5 @@
 ---
+// MURMURGROVE_CLEAN_INSTITUTION_INDEX_V1
 // MURMURGROVE_INSTITUTION_VISITS_V1
 import {institutionListNames} from '../../lib/record-names.mjs';
 import Base from '../../layouts/Base.astro';
@@ -149,7 +150,7 @@ const unmapped = items.filter(item => !item.data.city || !cityMeta[item.data.cit
               <section class="institution-city-group" aria-label={`${city} institutions`}>
                 <h3>{city}</h3>
                 <ul class="institution-city-list">
-                  {cityEntries.map(item => <li data-name-terms={[...institutionListNames(item.data,item.id).terms,item.data.venueName||''].join(' ')}><a href={`/institutions/${item.id}/`}><InstitutionVisitMark status={item.data.visitStatus}/>{institutionListNames(item.data,item.id).display}{institutionListNames(item.data,item.id).related && <small class="institution-related-title">{institutionListNames(item.data,item.id).related}</small>}</a></li>)}
+                  {cityEntries.map(item => <li data-name-terms={[...institutionListNames(item.data,item.id).terms,item.data.venueName||''].join(' ')}><a href={`/institutions/${item.id}/`}><InstitutionVisitMark status={item.data.visitStatus}/>{institutionListNames(item.data,item.id).display}</a></li>)}
                 </ul>
               </section>
             ))}
@@ -160,7 +161,7 @@ const unmapped = items.filter(item => !item.data.city || !cityMeta[item.data.cit
         <section class="institution-country-group" data-institution-group="unmapped" aria-label="Unclassified institutions">
           <header class="institution-country-header"><h2>Location not yet specified</h2></header>
           <ul class="institution-city-list institution-ungrouped-list">
-            {unmapped.map(item => <li data-name-terms={[...institutionListNames(item.data,item.id).terms,item.data.venueName||''].join(' ')}><a href={`/institutions/${item.id}/`}><InstitutionVisitMark status={item.data.visitStatus}/>{institutionListNames(item.data,item.id).display}{institutionListNames(item.data,item.id).related && <small class="institution-related-title">{institutionListNames(item.data,item.id).related}</small>}</a></li>)}
+            {unmapped.map(item => <li data-name-terms={[...institutionListNames(item.data,item.id).terms,item.data.venueName||''].join(' ')}><a href={`/institutions/${item.id}/`}><InstitutionVisitMark status={item.data.visitStatus}/>{institutionListNames(item.data,item.id).display}</a></li>)}
           </ul>
         </section>
       )}

@@ -228,3 +228,32 @@ body[data-workspace=research] .sidebar{opacity:.85}.maintenance-label{font-size:
 #research-workspace #archive-search-message:empty,#research-workspace #research-workspace-message:empty{display:none}
 body[data-workspace=research] #publication-progress{display:none}
 @media(max-width:680px){#research-workspace h2{font-size:19px}#research-workspace .research-primary{margin:18px 0 23px}#research-workspace .research-tool>summary span{margin-left:5px}}
+
+/* MURMURGROVE_TASK_WORKSPACE_V1 — one task at a time, one underlying record. */
+#record-workspace #edit-form[data-mg-task]{display:block}
+#mg-task-nav{display:flex;flex-wrap:wrap;gap:10px 24px;padding:9px 0;border-bottom:1px solid var(--line);margin:12px 0}
+#mg-task-nav button,#mg-task-actions button,.mg-task-row button{background:transparent;color:var(--muted);border:0;border-radius:0;padding:7px 0;font:inherit;font-size:13px;text-align:left;box-shadow:none;cursor:pointer}
+#mg-task-nav button[aria-pressed=true]{color:var(--green);border-bottom:1px solid var(--green);font-weight:600}
+#mg-task-nav button:focus-visible,#mg-task-actions button:focus-visible,.mg-task-row button:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+#mg-task-actions{display:flex;flex-wrap:wrap;gap:10px 24px;border-top:1px solid var(--line);margin:16px 0;padding:10px 0}
+#mg-task-actions button{color:var(--green)}#mg-task-actions button:disabled{opacity:.4;cursor:default}
+#mg-tasks{border:0;border-top:1px solid var(--line);margin:0 0 12px;padding:8px 0}
+#mg-tasks>summary{color:var(--green);font-size:13px;cursor:pointer}#mg-task-count{color:var(--muted);font-size:11px;margin-left:8px}
+.mg-task-row{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding:6px 0}.mg-task-row button:first-child{color:var(--green);flex:1;min-width:180px}.mg-task-row button:disabled{opacity:.5}.mg-completed{margin-top:8px;font-size:12px;color:var(--muted)}
+#mg-task-heading{color:var(--green);font-size:15px;font-weight:500;margin:8px 0}#mg-task-hint{color:var(--muted);font-size:12px;margin:0 0 10px}
+#edit-form[data-mg-task] #capture-phase{display:none}#edit-form[data-mg-task]:not([data-mg-task=review]) .v14-publish{display:none!important}
+#edit-form[data-mg-task=capture] #advanced-fields-wrap,#edit-form[data-mg-task=capture] #profile-sources,#edit-form[data-mg-task=capture] .name-translation-fold,#edit-form[data-mg-task=capture] #connect-workspace,#edit-form[data-mg-task=capture] #analysis-fold,#edit-form[data-mg-task=capture] #mg-reflect-reference{display:none!important}
+#edit-form[data-mg-task=capture] #typed-fields>.form-field:not([data-key=title]):not([data-key=name]):not([data-key=region]):not([data-key=city]):not([data-key=location]):not([data-key=kind]):not([data-key=engagement]):not([data-key=visitedOn]):not([data-key=researchOn]):not([data-key=plannedOn]):not([data-key=date]):not([data-key=description]){display:none!important}
+#edit-form[data-mg-task=capture] .body-field textarea{min-height:110px;height:160px}
+#edit-form[data-mg-task=document] .body-field,#edit-form[data-mg-task=document] .source-import,#edit-form[data-mg-task=document] #analysis-fold,#edit-form[data-mg-task=document] #mg-reflect-reference{display:none!important}
+#edit-form[data-mg-task=document][data-mg-collection=exhibitions] #connect-fields>[data-field=concepts],#edit-form[data-mg-task=document][data-mg-collection=exhibitions] #connect-fields>.extra-connections{display:none!important}
+#edit-form[data-mg-task=document]:not([data-mg-collection=exhibitions]) #connect-workspace{display:none!important}
+#edit-form[data-mg-task=reflect] #typed-fields,#edit-form[data-mg-task=reflect] #name-match,#edit-form[data-mg-task=reflect] #advanced-fields-wrap,#edit-form[data-mg-task=reflect] #profile-sources,#edit-form[data-mg-task=reflect] #connect-workspace,#edit-form[data-mg-task=reflect] #analysis-fold{display:none!important}
+#edit-form[data-mg-task=reflect] .body-field textarea{min-height:420px;width:100%}
+#edit-form[data-mg-task=connect] .v14-capture,#edit-form[data-mg-task=review] .v14-capture,#edit-form[data-mg-task=review] #connect-workspace,#edit-form[data-mg-task=review] #analysis-fold{display:none!important}
+#edit-form[data-mg-task=connect][data-mg-collection=exhibitions] #connect-fields>[data-field]:not([data-field=concepts]),#edit-form[data-mg-task=connect][data-mg-collection=exhibitions] #connect-fields>.relation-placeholder:not([data-key=concepts]){display:none!important}
+#mg-reflect-reference{margin:14px 0 4px;padding-top:9px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}.mg-context-list{margin:8px 0}.mg-context-list p{line-height:1.7;overflow-wrap:anywhere}
+#editor-stepnav{display:none!important}
+@media(max-width:760px){#mg-task-nav{gap:5px 15px}#edit-form[data-mg-task=reflect] .body-field textarea{min-height:300px}}
+
+#mg-task-list .mg-task-filter{border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--muted);font:inherit;font-size:12px;padding:6px 0;margin:6px 0 10px;width:auto;max-width:100%}

@@ -1,3 +1,5 @@
+// MURMURGROVE_COLLABORATION_NAMES_V1
+import {bilingualName} from './bilingual-name.mjs';
 import {cleanPersonBoundary} from './people-order.mjs';
 // Display-only compatibility for records predating the explicit language fields.
 // Keys and original names must both match; an editor-supplied en: name takes precedence.
@@ -27,19 +29,20 @@ const norm=v=>clean(v).normalize('NFKC').toLocaleLowerCase();
 const unique=values=>{const seen=new Set();return values.map(clean).filter(v=>v&&!seen.has(norm(v))&&seen.add(norm(v)));};
 const latin=v=>/\p{Script=Latin}/u.test(v)&&!/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}\p{Script=Cyrillic}\p{Script=Arabic}]/u.test(v);
 const tag=v=>clean(v).match(/^(en|zh|ja)\s*[:：]\s*(.+)$/i);
-function parts(name){
+function parts(name,allowBilingual=false){
+  const pair=allowBilingual?bilingualName(name):null;if(pair)return [pair.primary,pair.local];
   const raw=clean(name);const chunks=raw.split(/\s+[\/／]\s+|\s*／\s*/u).map(clean).filter(Boolean);
   if(chunks.length===1){const m=raw.match(/^(.+?)\s*[（(]([^()（）]+)[）)]$/u);if(m&&!latin(m[1])&&latin(m[2])&&m[2].length>4&&/\s/.test(m[2]))return [clean(m[1]),clean(m[2])];}
   return chunks;
 }
 export function recordNames(data={},type='',id=''){
   if(type==='people')data={...data,name:cleanPersonBoundary(data.name),nativeName:cleanPersonBoundary(data.nativeName),sortName:cleanPersonBoundary(data.sortName),reading:cleanPersonBoundary(data.reading),alternativeNames:Array.isArray(data.alternativeNames)?data.alternativeNames.map(v=>typeof v==='string'?cleanPersonBoundary(v).replace(/^((?:zh|ja|en)\s*[:：])[\s\u200B\uFEFF]+/iu,'$1 '):v):data.alternativeNames};
-  const raw=clean(data.name), fragments=parts(raw), tagged={}, other=[];
+  const raw=clean(data.name), fragments=parts(raw,type==='people'), tagged={}, other=[];
   for(const alias of Array.isArray(data.alternativeNames)?data.alternativeNames:[]){const m=tag(alias);if(m)tagged[m[1].toLowerCase()]=clean(m[2]);else other.push(clean(alias));}
   const fallback=type==='institutions'&&legacyInstitutions[id]?.[0]===raw?legacyInstitutions[id][1]:'';
   const primary=tagged.en||fragments.find(latin)||fallback||raw;
   const saka=type==='people'&&id==='ryuichi-sakamoto'&&norm(raw)==='ryuichi sakamoto'?'坂本龍一':'';
-  const native=unique([data.nativeName,...fragments.filter(v=>!latin(v)),tagged.ja,tagged.zh,saka]).find(v=>norm(v)!==norm(primary))||'';
+  const native=unique([type==='people'?(bilingualName(data.nativeName)?.local||data.nativeName):data.nativeName,...fragments.filter(v=>!latin(v)),tagged.ja,tagged.zh,saka]).find(v=>norm(v)!==norm(primary))||'';
   const aliases=unique([raw,...fragments,data.nativeName,tagged.en,tagged.zh,tagged.ja,...other,saka,fallback]).filter(v=>norm(v)!==norm(primary)&&norm(v)!==norm(native)&&!(fragments.length>1&&norm(v)===norm(raw)));
   return {primary,native,aliases,terms:unique([primary,native,...aliases,raw,data.sortName,data.reading,id])};
 }

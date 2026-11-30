@@ -1,3 +1,6 @@
+// MURMURGROVE_TASK_WORKSPACE_V1
+import {workTasks} from './work-tasks.mjs';
+import {archiveAfterPublish,cleanPublishedCopies,fingerprint} from './draft-lifecycle.mjs';
 // MURMURGROVE_MULTILINGUAL_PARTICIPANTS_V1
 // MURMURGROVE_INSTITUTION_VISITS_V1
 // MURMURGROVE_LATENT_ENCOUNTERS_V1
@@ -189,7 +192,7 @@ export async function createEditor({root=path.resolve(here,'..'),port=4317,openB
   let updateQueue=Promise.resolve();
   async function serializeWrite(fn){const prior=updateQueue;let release;updateQueue=new Promise(resolve=>release=resolve);await prior;try{return await fn()}finally{release()}}
   const manager=createRecordManager({root,privateDir,types:[...ALLOWED_TYPES],relations:RELATIONS,requireType,requireSlug,getPaths,splitMd,blocksOf,readFields,renderValue,exists,saveAtomic,sha,syncGraph,apiError});
-  const files={'/':{file:'index.html',mime:'text/html; charset=utf-8'},'/assets/editor.css':{file:'assets/editor.css',mime:'text/css; charset=utf-8'},'/assets/editor.js':{file:'assets/editor.js',mime:'application/javascript; charset=utf-8'},'/assets/participant-names.mjs':{file:'assets/participant-names.mjs',mime:'application/javascript; charset=utf-8'},'/assets/bundle-links.mjs':{file:'assets/bundle-links.mjs',mime:'application/javascript; charset=utf-8'},'/assets/people-evidence.mjs':{file:'assets/people-evidence.mjs',mime:'application/javascript; charset=utf-8'},'/assets/research.js':{file:'assets/research.js',mime:'application/javascript; charset=utf-8'}};
+  const files={'/':{file:'index.html',mime:'text/html; charset=utf-8'},'/assets/editor.css':{file:'assets/editor.css',mime:'text/css; charset=utf-8'},'/assets/editor.js':{file:'assets/editor.js',mime:'application/javascript; charset=utf-8'},'/assets/participant-names.mjs':{file:'assets/participant-names.mjs',mime:'application/javascript; charset=utf-8'},'/assets/bilingual-name.mjs':{file:'assets/bilingual-name.mjs',mime:'application/javascript; charset=utf-8'},'/assets/bundle-links.mjs':{file:'assets/bundle-links.mjs',mime:'application/javascript; charset=utf-8'},'/assets/people-evidence.mjs':{file:'assets/people-evidence.mjs',mime:'application/javascript; charset=utf-8'},'/assets/research.js':{file:'assets/research.js',mime:'application/javascript; charset=utf-8'}};
   async function readCatalog(){
     const entries=await Promise.all(['people','institutions','concepts','exhibitions'].map(t=>recordList(root,t)));
     const cmeta=await readConceptMeta(root);
@@ -241,12 +244,14 @@ export async function createEditor({root=path.resolve(here,'..'),port=4317,openB
       }
       if(req.method==='GET'&&u.pathname==='/api/draft'){
         const type=requireType(u.searchParams.get('type')),slug=requireSlug(u.searchParams.get('slug'));
-        const file=path.join(draftDir,type,`${slug}.json`);if(!await exists(file))throw apiError(404,'Draft not found');return json(res,200,JSON.parse(await fsp.readFile(file,'utf8')));
+        const file=path.join(draftDir,type,`${slug}.json`);if(!await exists(file))throw apiError(404,'Draft not found');const bytes=await fsp.readFile(file);return json(res,200,{...JSON.parse(bytes.toString('utf8')),draftFingerprint:fingerprint(bytes)});
       }
-      if(req.method==='POST'&&['/api/profile-suggestions','/api/record-withdraw','/api/record-delete','/api/record-restore','/api/geography-add','/api/questions-list','/api/question-create','/api/question-append','/api/revision-note','/api/revision-list','/api/recovery-save','/api/recovery-delete','/api/analyze','/api/ai-prompt','/api/ai-review','/api/new-review','/api/candidate-draft','/api/draft','/api/publish','/api/bundle-publish','/api/bundle-inspect','/api/delete-draft','/api/capture-original','/api/import-word','/api/ask','/api/ask-local-ai','/api/grounded-prompt','/api/relation-preview','/api/relation-approve','/api/relation-withdraw','/api/concept-meta','/api/concept-merge','/api/sync-research'].includes(u.pathname)){
+      if(req.method==='POST'&&['/api/research-work-tasks','/api/clean-published-drafts','/api/profile-suggestions','/api/record-withdraw','/api/record-delete','/api/record-restore','/api/geography-add','/api/questions-list','/api/question-create','/api/question-append','/api/revision-note','/api/revision-list','/api/recovery-save','/api/recovery-delete','/api/analyze','/api/ai-prompt','/api/ai-review','/api/new-review','/api/candidate-draft','/api/draft','/api/publish','/api/bundle-publish','/api/bundle-inspect','/api/delete-draft','/api/capture-original','/api/import-word','/api/ask','/api/ask-local-ai','/api/grounded-prompt','/api/relation-preview','/api/relation-approve','/api/relation-withdraw','/api/concept-meta','/api/concept-merge','/api/sync-research'].includes(u.pathname)){
         const expectedOrigin=`http://127.0.0.1:${server.address().port}`;
         if(req.headers.origin!==expectedOrigin||req.headers['x-editor-token']!==token)throw apiError(403,'Untrusted request');
         const p=await readJSON(req,u.pathname==='/api/import-word'?12*1024*1024:1024*1024);
+        if(u.pathname==='/api/research-work-tasks')return await serializeWrite(async()=>json(res,200,await workTasks(root,privateDir,p)));
+        if(u.pathname==='/api/clean-published-drafts')return await serializeWrite(async()=>json(res,200,await cleanPublishedCopies(root,privateDir,[...ALLOWED_TYPES],normalise,raw=>{const d=splitMd(raw);return {fields:readFields(d.yaml),body:d.body};})));
         if(['/api/record-withdraw','/api/record-delete','/api/record-restore'].includes(u.pathname))return await serializeWrite(async()=>json(res,200,await manager.mutate(u.pathname.slice('/api/record-'.length),p)));
         if(u.pathname==='/api/geography-add')return await serializeWrite(async()=>{
           const name=typeof p.name==='string'?p.name.trim().normalize('NFKC'):'',country=typeof p.country==='string'?p.country.trim():'',lat=p.lat,lon=p.lon;
@@ -390,7 +395,7 @@ export async function createEditor({root=path.resolve(here,'..'),port=4317,openB
             try{const bytes=await fsp.readFile(file);items.push({type,slug,status:'draft',candidate:candidateFromDraft(type,slug,bytes,sha)});}catch(e){items.push({type,slug,status:'separate',message:e.status?e.message:'Linked private draft could not be read.'});}
           }return json(res,200,{items});
         }
-        if(u.pathname==='/api/bundle-publish')return await serializeWrite(async()=>{await manager.assertAvailable(p.type,p.slug);for(const n of p.bundle||[])await manager.assertAvailable(n.type,n.slug);return json(res,200,await publishBundle(p,{root,privateDir,draftDir,backupDir,normalise,getPaths,recordList,readCatalog,readConceptMeta,renderMd,saveAtomic,syncGraph,sha,exists}));});
+        if(u.pathname==='/api/bundle-publish')return await serializeWrite(async()=>{await manager.assertAvailable(p.type,p.slug);for(const n of p.bundle||[])await manager.assertAvailable(n.type,n.slug);const result=await publishBundle(p,{root,privateDir,draftDir,backupDir,normalise,getPaths,recordList,readCatalog,readConceptMeta,renderMd,saveAtomic,syncGraph,sha,exists});result.draftCleanup=await archiveAfterPublish(privateDir,p,normalise,cleanBundle);return json(res,200,result);});
         return await serializeWrite(async()=>{
         const type=requireType(p.type),slug=requireSlug(p.slug),paths=getPaths(root,type,slug);
         if(u.pathname==='/api/delete-draft'){
@@ -417,9 +422,9 @@ export async function createEditor({root=path.resolve(here,'..'),port=4317,openB
             const dir=path.dirname(file);await fsp.mkdir(dir,{recursive:true});
             for(const fn of await fsp.readdir(dir)){if(!fn.endsWith('.json'))continue;const old=JSON.parse(await fsp.readFile(path.join(dir,fn),'utf8'));if(old.slug===slug||variants(old.fields||{}).some(v=>keys.has(v)))throw apiError(409,'A matching private draft already exists. Search and link it instead.');}
             try{await fsp.writeFile(file,JSON.stringify(data,null,2)+'\n',{flag:'wx',mode:0o600});}catch(e){if(e.code==='EEXIST')throw apiError(409,'Private draft already exists');throw e;}
-            return json(res,201,{ok:true,kind:'draft',slug});
+            return json(res,201,{ok:true,kind:'draft',slug,draftFingerprint:fingerprint(JSON.stringify(data,null,2)+'\n')});
           }
-          await saveAtomic(file,JSON.stringify(data,null,2)+'\n');return json(res,200,{ok:true,kind:'draft',relativePath:'murmurgrove-editor/.private/drafts/'+type+'/'+slug+'.json'});
+          await saveAtomic(file,JSON.stringify(data,null,2)+'\n');return json(res,200,{ok:true,kind:'draft',draftFingerprint:fingerprint(JSON.stringify(data,null,2)+'\n'),relativePath:'murmurgrove-editor/.private/drafts/'+type+'/'+slug+'.json'});
         }
         await manager.assertAvailable(type,slug);
         if(p.confirmPublic!==true)throw apiError(422,'Please confirm public publication');
@@ -449,7 +454,8 @@ export async function createEditor({root=path.resolve(here,'..'),port=4317,openB
           const link=path.join(privateDir,'source-links',type,`${slug}.json`);
           await saveAtomic(link,JSON.stringify({type,slug,originalTextSha,linkedAt:new Date().toISOString(),privacy:'PRIVATE_LOCAL_REFERENCE'},null,2)+'\n');
         }
-        return json(res,200,{ok:true,kind:'published',relativePath:'src/data/'+type+'/'+slug+'.md',updated:!!old,sha256:sha(raw),research:{graphHash:syncResult.graph.graphHash,changed:syncResult.changed},warning:'Research source index synced. Pinned T0 and historical organism snapshots remain unchanged.'});
+        const draftCleanup=await archiveAfterPublish(privateDir,p,normalise,cleanBundle);
+        return json(res,200,{ok:true,kind:'published',draftCleanup,relativePath:'src/data/'+type+'/'+slug+'.md',updated:!!old,sha256:sha(raw),research:{graphHash:syncResult.graph.graphHash,changed:syncResult.changed},warning:'Research source index synced. Pinned T0 and historical organism snapshots remain unchanged.'});
         });
       }
       return json(res,404,{error:'Not found'});
