@@ -179,5 +179,21 @@
     "source": "https://open-meteo.com/en/docs/geocoding-api",
     "geonamesId": 1854383,
     "retrievedOn": "2026-11-30"
+  },
+  "Beijing": {
+    "lon": 116.39723,
+    "lat": 39.9075,
+    "country": "China",
+    "source": "https://open-meteo.com/en/docs/geocoding-api",
+    "geonamesId": 1816670,
+    "retrievedOn": "2026-12-03"
+  },
+  "Istanbul": {
+    "lon": 28.94966,
+    "lat": 41.01384,
+    "country": "Republic of Türkiye",
+    "source": "https://open-meteo.com/en/docs/geocoding-api",
+    "geonamesId": 745044,
+    "retrievedOn": "2026-12-03"
   }
 }

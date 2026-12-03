@@ -1,8 +1,8 @@
 {
   "schema": "murmurgrove.read-only-research-optics.1",
   "mode": "DERIVED_CURRENT_SOURCE_READING",
-  "graphHash": "04efdf913b44e226f526170d1dc1e65a7daeabfd1fefb39c66df10979db67635",
-  "generatedAt": "2026-11-30T10:05:42.825Z",
+  "graphHash": "b91d2b94a7cead945f22b257951c1a3b6f9a0ecef782a08a1fa98a855500ee3d",
+  "generatedAt": "2026-12-03T02:34:54.188Z",
   "links": [
     {
       "source": "concepts:archival-practices",
@@ -28,6 +28,486 @@
       "source": "concepts:sound-and-technology",
       "target": "institutions:tokyo-node",
       "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "institutions:yokohama-museum",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:akio-kobayashi-and-b-semi-b",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:allan-sekula",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:aneta-grzeszykowska",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:artan-hajrullahu",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:atsuko-tanaka",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:carlomar-arcangel-daoana",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:carol-yinghua-lu",
+      "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:chun-yin-rainbow-chan",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:clement-cogitore",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:damla-kilickiran",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:dirk-braeckman",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:dobai-peter",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:eiko-otake",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:elise-carron-fanny-devaux",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:emmanuel-van-der-auwera",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:energy-waving-collective",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:erik-niedling",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:hajime-matsumoto",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:hakuson-kuriyagawa",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:hide-kawanishi",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:hikaru-yamashita",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:hiroki-tsukuda",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:huang-po-chih",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:ingo-niermann",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:inter-asia-woodcut-mapping-group",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:jens-haaning",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:jeremy-deller",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:jiro-takidaira",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:joar-nango",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:jonathan-horowitz",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:josh-kline",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:kathe-kollwitz",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:keizo-kitajima-yasumasa-morimura",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:kenji-suzuki",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:kiyoshi-hasegawa",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:kiyoshi-nakajima",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:klara-liden",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:koshi-ota",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:larry-clark",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:lewis-hammond",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:li-hua",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:li-pingfan",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:liao-xuan-zhen-huang-i-chieh",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:liu-ding",
+      "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:lostgens-contemporary-art-space",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:lu-xun",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:lungiswa-gqunta",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:margaret-salmon",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:matthew-harris",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:miho-dohi",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:miles-greenberg",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:myrthe-van-der-mark",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:nobuya-iino",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:norm-clasen",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:open-group",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:ozgur-kar",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:pangkerchief",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:pippa-garner",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:pope-l",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:prickly-paper",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:puck-verkade",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:puppies-puppies",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:pyae-phyo-thant-nyo",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:raffaella-crispino",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:rita-siegfried",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:ryuichi-sakamoto",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:s-ren-aagaard",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:salote-tawale",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:sandra-mujinga",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:shiga-lieko",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:sibylle-ruppert",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:side-core",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:sofu-teshigahara",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:south-ho",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:stanya-kahn",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:stephane-mandelbaum",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:susan-cianciolo",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:tadashige-ono",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:taeko-tomiyama",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:takashi-hamaguchi",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:taro-okamoto",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:tomas-rafa",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:treiborlang-lyngdoh-mawlong",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:vunkwan-tam",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:xper-xr",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:yamagata-tweakster",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:yasuhiro-ishimoto",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:yasunori-taninaka",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:yoshinori-niwa",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:your-bros-filmmaking-group",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:zenzaburo-kojima",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:zhao-ruijuan",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:zhao-wenliang",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:zhao-yannian",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
+      "target": "people:zheng-yefu",
+      "kind": "recorded-link"
     },
     {
       "source": "exhibitions:2025-04-01-setouchi-triennale-2025",
@@ -3135,6 +3615,16 @@
       "kind": "recorded-link"
     },
     {
+      "source": "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre",
+      "target": "people:carol-yinghua-lu",
+      "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre",
+      "target": "people:liu-ding",
+      "kind": "archive-association"
+    },
+    {
       "source": "institutions:anomaly",
       "target": "people:hiroyuki-oki",
       "kind": "archive-association"
@@ -3152,6 +3642,11 @@
     {
       "source": "institutions:barbican-centre",
       "target": "people:yuki-anai",
+      "kind": "archive-association"
+    },
+    {
+      "source": "institutions:inside-out-art-museum",
+      "target": "people:carol-yinghua-lu",
       "kind": "archive-association"
     },
     {
@@ -3193,6 +3688,11 @@
       "source": "institutions:yamaguchi-center-for-arts-and-media-ycam",
       "target": "people:ho-tzu-nyen",
       "kind": "archive-association"
+    },
+    {
+      "source": "people:carol-yinghua-lu",
+      "target": "people:liu-ding",
+      "kind": "archive-association"
     }
   ],
   "activity": {
@@ -3205,6 +3705,103 @@
     "people:hiroyuki-oki": 3,
     "concepts:sound-and-technology": 10,
     "institutions:tokyo-node": 3,
+    "exhibitions:2024-05-03-8-yokohama-triennale-2024": 96,
+    "institutions:yokohama-museum": 2,
+    "people:akio-kobayashi-and-b-semi-b": 1,
+    "people:allan-sekula": 1,
+    "people:aneta-grzeszykowska": 1,
+    "people:artan-hajrullahu": 1,
+    "people:atsuko-tanaka": 1,
+    "people:carlomar-arcangel-daoana": 1,
+    "people:carol-yinghua-lu": 4,
+    "people:chun-yin-rainbow-chan": 1,
+    "people:clement-cogitore": 1,
+    "people:damla-kilickiran": 1,
+    "people:dirk-braeckman": 1,
+    "people:dobai-peter": 1,
+    "people:eiko-otake": 1,
+    "people:elise-carron-fanny-devaux": 1,
+    "people:emmanuel-van-der-auwera": 1,
+    "people:energy-waving-collective": 1,
+    "people:erik-niedling": 1,
+    "people:hajime-matsumoto": 1,
+    "people:hakuson-kuriyagawa": 1,
+    "people:hide-kawanishi": 1,
+    "people:hikaru-yamashita": 1,
+    "people:hiroki-tsukuda": 1,
+    "people:huang-po-chih": 1,
+    "people:ingo-niermann": 1,
+    "people:inter-asia-woodcut-mapping-group": 1,
+    "people:jens-haaning": 1,
+    "people:jeremy-deller": 1,
+    "people:jiro-takidaira": 1,
+    "people:joar-nango": 1,
+    "people:jonathan-horowitz": 1,
+    "people:josh-kline": 1,
+    "people:kathe-kollwitz": 1,
+    "people:keizo-kitajima-yasumasa-morimura": 1,
+    "people:kenji-suzuki": 1,
+    "people:kiyoshi-hasegawa": 1,
+    "people:kiyoshi-nakajima": 1,
+    "people:klara-liden": 1,
+    "people:koshi-ota": 1,
+    "people:larry-clark": 1,
+    "people:lewis-hammond": 1,
+    "people:li-hua": 1,
+    "people:li-pingfan": 1,
+    "people:liao-xuan-zhen-huang-i-chieh": 1,
+    "people:liu-ding": 3,
+    "people:lostgens-contemporary-art-space": 1,
+    "people:lu-xun": 1,
+    "people:lungiswa-gqunta": 1,
+    "people:margaret-salmon": 1,
+    "people:matthew-harris": 1,
+    "people:miho-dohi": 1,
+    "people:miles-greenberg": 1,
+    "people:myrthe-van-der-mark": 1,
+    "people:nobuya-iino": 1,
+    "people:norm-clasen": 1,
+    "people:open-group": 1,
+    "people:ozgur-kar": 1,
+    "people:pangkerchief": 1,
+    "people:pippa-garner": 1,
+    "people:pope-l": 1,
+    "people:prickly-paper": 1,
+    "people:puck-verkade": 1,
+    "people:puppies-puppies": 1,
+    "people:pyae-phyo-thant-nyo": 1,
+    "people:raffaella-crispino": 1,
+    "people:rita-siegfried": 1,
+    "people:ryuichi-sakamoto": 2,
+    "people:s-ren-aagaard": 1,
+    "people:salote-tawale": 1,
+    "people:sandra-mujinga": 1,
+    "people:shiga-lieko": 2,
+    "people:sibylle-ruppert": 1,
+    "people:side-core": 1,
+    "people:sofu-teshigahara": 1,
+    "people:south-ho": 1,
+    "people:stanya-kahn": 1,
+    "people:stephane-mandelbaum": 1,
+    "people:susan-cianciolo": 1,
+    "people:tadashige-ono": 1,
+    "people:taeko-tomiyama": 1,
+    "people:takashi-hamaguchi": 1,
+    "people:taro-okamoto": 1,
+    "people:tomas-rafa": 1,
+    "people:treiborlang-lyngdoh-mawlong": 1,
+    "people:vunkwan-tam": 1,
+    "people:xper-xr": 1,
+    "people:yamagata-tweakster": 1,
+    "people:yasuhiro-ishimoto": 1,
+    "people:yasunori-taninaka": 1,
+    "people:yoshinori-niwa": 1,
+    "people:your-bros-filmmaking-group": 1,
+    "people:zenzaburo-kojima": 1,
+    "people:zhao-ruijuan": 1,
+    "people:zhao-wenliang": 1,
+    "people:zhao-yannian": 1,
+    "people:zheng-yefu": 1,
     "exhibitions:2025-04-01-setouchi-triennale-2025": 98,
     "concepts:artist-residency": 4,
     "concepts:concepts-bce9849f3ebf314c": 4,
@@ -3336,7 +3933,6 @@
     "people:carsten-nicolai": 1,
     "exhibitions:2026-01-08-03": 4,
     "institutions:artizon-museum": 1,
-    "people:shiga-lieko": 1,
     "people:yamashiro-chikako": 1,
     "exhibitions:2026-01-11-04": 3,
     "concepts:technology-and-body": 5,
@@ -3359,7 +3955,6 @@
     "people:saeborg": 1,
     "exhibitions:2026-02-14-10": 2,
     "concepts:transcultural-studies": 8,
-    "institutions:yokohama-museum": 1,
     "exhibitions:2026-03-04-11": 2,
     "institutions:national-art-center-tokyo": 1,
     "exhibitions:2026-03-04-12": 4,
@@ -3710,7 +4305,6 @@
     "people:patty-ayukawa": 1,
     "people:pixie-dust-technologies": 1,
     "people:raymond-antrobus": 1,
-    "people:ryuichi-sakamoto": 1,
     "people:tatiana-heuman": 1,
     "people:temporary-pleasure": 1,
     "people:trans-voices": 1,
@@ -3755,9 +4349,11 @@
     "exhibitions:2026-11-30-exhibitions-aad6a9e7519424f9": 5,
     "people:ging-st": 1,
     "people:people-53fa5354f0db9ac7": 1,
+    "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre": 2,
     "institutions:anomaly": 1,
     "institutions:art-basel": 1,
     "institutions:take-ninagawa": 1,
+    "institutions:inside-out-art-museum": 1,
     "institutions:rockbund-art-museum": 1,
     "institutions:shugoarts": 1,
     "institutions:waitingroom": 1,
