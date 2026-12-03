@@ -1,10 +1,10 @@
 {
   "schema": "murmurgrove.current-research.1",
   "provenance": "DERIVED_FROM_PUBLISHED_ARCHIVE_NOT_A_LIVED_BODY",
-  "generatedAt": "2026-12-03T02:49:05.327Z",
-  "sourceDigest": "487734e240fb812aabb82267c884983bce6cae88b0275832661926ad58b6c80c",
+  "generatedAt": "2026-12-03T02:52:35.458Z",
+  "sourceDigest": "faaa0ab5c8e66678e26422cb0df69d444ac198335bf7e301a7bb51b48d0e598c",
   "relationDigest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "graphHash": "f3eaa6ee1cd2e1ec02e9798979054652aa6da04a561c2c3e04c30b4c15a47228",
+  "graphHash": "3ad577b485223040fb189a69ad7bcfe8ab2ecb7507b5f72088cd7ef8c4f346a7",
   "records": [
     {
       "type": "exhibitions",
@@ -1344,7 +1344,7 @@
       "key": "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre",
       "title": "19th Istanbul Biennial—Heart of the Storm: Trembling of Life, Practice of Freedom",
       "path": "/exhibitions/2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre/",
-      "contentHash": "994af0ebdc4d971910da1dc9c5e56c79b1a16d8eab76c818e686ca78dc9a2970",
+      "contentHash": "7da9d1cdaee263050bddc482c6d03d351e02ec12144e8d5b93f9c8a9fbc8e83f",
       "summary": "Curated by Liu Ding and Carol Yinghua Lu. Open call for artists completed Wind and Rain from All Directions: Open Call for Wartime Art was launched, inviting artists to propose new works that critically engage with the subject of war. Running from October 19 to November 22, 2026, the call received 2,051 submissions from 165 countries. Following the evaluation process, applicants are expected to be notified of the results in February 2027. Further informati",
       "text": "Curated by Liu Ding and Carol Yinghua Lu.\n\nOpen call for artists completed\nWind and Rain from All Directions: Open Call for Wartime Art was launched, inviting artists to propose new works that critically engage with the subject of war. Running from October 19 to November 22, 2026, the call received 2,051 submissions from 165 countries. Following the evaluation process, applicants are expected to be notified of the results in February 2027. Further information about the open call is available on the biennial’s website.\n\n19th Istanbul Biennial overview\nOrganised by the Istanbul Foundation for Culture and Arts (İKSV) with the support of 2007–2036 Biennial Sponsor Koç Holding and other supporters, international funders, and funding bodies to be announced, the 19th Istanbul Biennial will take place from September 18 to November 14, 2027, with Artİstanbul Feshane serving as its main venue alongside a number of venues across the city. Further venues will be announced at a later date.",
       "date": "2026-12-03",
@@ -18786,13 +18786,34 @@
     },
     {
       "source": "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre",
-      "target": "institutions:istanbul-foundation-for-culture-and-arts-iksv",
-      "kind": "archive-association",
+      "target": "concepts:curatorial-practices",
+      "kind": "recorded-link",
       "provenance": [
         {
           "method": "frontmatter",
-          "source": "institutions:istanbul-foundation-for-culture-and-arts-iksv",
-          "field": "linkedExhibitions"
+          "source": "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre",
+      "target": "concepts:institutional-studies",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre",
+      "target": "institutions:istanbul-foundation-for-culture-and-arts-iksv",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre"
         }
       ]
     },
@@ -18810,6 +18831,17 @@
     },
     {
       "source": "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre",
+      "target": "people:carol-yinghua-lu",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre",
       "target": "people:liu-ding",
       "kind": "archive-association",
       "provenance": [
@@ -18817,6 +18849,17 @@
           "method": "frontmatter",
           "source": "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre",
           "field": "curators"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre",
+      "target": "people:liu-ding",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre"
         }
       ]
     },
@@ -19037,7 +19080,7 @@
     "people:artan-hajrullahu": 1,
     "people:atsuko-tanaka": 1,
     "people:carlomar-arcangel-daoana": 1,
-    "people:carol-yinghua-lu": 5,
+    "people:carol-yinghua-lu": 6,
     "people:chun-yin-rainbow-chan": 1,
     "people:clement-cogitore": 1,
     "people:damla-kilickiran": 1,
@@ -19074,7 +19117,7 @@
     "people:li-hua": 1,
     "people:li-pingfan": 1,
     "people:liao-xuan-zhen-huang-i-chieh": 1,
-    "people:liu-ding": 4,
+    "people:liu-ding": 5,
     "people:lostgens-contemporary-art-space": 1,
     "people:lu-xun": 1,
     "people:lungiswa-gqunta": 1,
@@ -19129,8 +19172,8 @@
     "exhibitions:2025-04-01-setouchi-triennale-2025": 98,
     "concepts:artist-residency": 4,
     "concepts:concepts-bce9849f3ebf314c": 4,
-    "concepts:curatorial-practices": 17,
-    "concepts:institutional-studies": 21,
+    "concepts:curatorial-practices": 18,
+    "concepts:institutional-studies": 22,
     "concepts:memory-and-place": 8,
     "concepts:performance": 11,
     "concepts:site-specificity": 7,
@@ -19673,7 +19716,7 @@
     "exhibitions:2026-11-30-exhibitions-aad6a9e7519424f9": 5,
     "people:ging-st": 1,
     "people:people-53fa5354f0db9ac7": 1,
-    "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre": 3,
+    "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre": 7,
     "institutions:istanbul-foundation-for-culture-and-arts-iksv": 3,
     "institutions:anomaly": 1,
     "institutions:art-basel": 1,

@@ -5,11 +5,11 @@ location: "Various Locations"
 kind: "biennale"
 engagement: "planned"
 recordedOn: "2026-12-03"
-artists: []
+artists: ["carol-yinghua-lu","liu-ding"]
 documentedArtists: []
 encounteredArtists: []
 participantSources: []
-concepts: []
+concepts: ["institutional-studies","curatorial-practices"]
 relatedInstitutions: []
 verification: "needs-review"
 curators: ["carol-yinghua-lu","liu-ding"]
@@ -22,7 +22,9 @@ linkedWriting: []
 exhibitionStart: "2027-09-18"
 exhibitionEnd: "2027-11-14"
 website: "https://bienal.iksv.org/en/news/19th-istanbul-biennial-announces-title-and-conceptual-framework"
+institution: "istanbul-foundation-for-culture-and-arts-iksv"
 ---
+
 
 Curated by Liu Ding and Carol Yinghua Lu.
 

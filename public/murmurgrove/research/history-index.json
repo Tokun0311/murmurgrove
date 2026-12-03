@@ -1571,5 +1571,19 @@
     "edgeCount": 741,
     "priorHash": "b91d2b94a7cead945f22b257951c1a3b6f9a0ecef782a08a1fa98a855500ee3d",
     "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
+  },
+  {
+    "file": "versions/2026-12-03T02-52-35-492Z-3ad577b48522.json",
+    "graphHash": "3ad577b485223040fb189a69ad7bcfe8ab2ecb7507b5f72088cd7ef8c4f346a7",
+    "at": "2026-12-03T02:52:35.458Z",
+    "added": [],
+    "changed": [
+      "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre"
+    ],
+    "removed": [],
+    "recordCount": 665,
+    "edgeCount": 745,
+    "priorHash": "f3eaa6ee1cd2e1ec02e9798979054652aa6da04a561c2c3e04c30b4c15a47228",
+    "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
   }
 ]
