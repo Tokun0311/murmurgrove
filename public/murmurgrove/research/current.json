@@ -1,11 +1,47 @@
 {
   "schema": "murmurgrove.current-research.1",
   "provenance": "DERIVED_FROM_PUBLISHED_ARCHIVE_NOT_A_LIVED_BODY",
-  "generatedAt": "2026-12-03T02:52:35.458Z",
-  "sourceDigest": "faaa0ab5c8e66678e26422cb0df69d444ac198335bf7e301a7bb51b48d0e598c",
+  "generatedAt": "2026-12-03T03:18:27.824Z",
+  "sourceDigest": "27998308b85e935c35cf98aa00f63d947e1eca62c4d171e7a25cc05fd9e00fb4",
   "relationDigest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "graphHash": "3ad577b485223040fb189a69ad7bcfe8ab2ecb7507b5f72088cd7ef8c4f346a7",
+  "graphHash": "d211d1a9ffd4190038d8bfb2409370f592a95214691f9fc8c9256513ec84a2c9",
   "records": [
+    {
+      "type": "exhibitions",
+      "id": "2024-05-02-theaster-gates-afro-mingei",
+      "key": "exhibitions:2024-05-02-theaster-gates-afro-mingei",
+      "title": "Theaster Gates: Afro-Mingei",
+      "path": "/exhibitions/2024-05-02-theaster-gates-afro-mingei/",
+      "contentHash": "d6273e91ef2f0cf999107056abae22c37c4546f0e791dfac67b79dffaf28a495",
+      "summary": "",
+      "text": "",
+      "date": "2024-05-02",
+      "engagement": "visited",
+      "visitedOn": "2024-05-02",
+      "researchOn": null,
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "exhibitions",
+      "id": "2024-05-02-universal",
+      "key": "exhibitions:2024-05-02-universal",
+      "title": "遠距離現在　Universal / Remote",
+      "path": "/exhibitions/2024-05-02-universal/",
+      "contentHash": "8540c56ee9edb80bfc67c6ef715cdbd4a19b662c19bbe32b40ea17825e1546b4",
+      "summary": "",
+      "text": "",
+      "date": "2024-05-02",
+      "engagement": "visited",
+      "visitedOn": "2024-05-02",
+      "researchOn": null,
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
     {
       "type": "exhibitions",
       "id": "2024-05-03-8-yokohama-triennale-2024",
@@ -1344,7 +1380,7 @@
       "key": "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre",
       "title": "19th Istanbul Biennial—Heart of the Storm: Trembling of Life, Practice of Freedom",
       "path": "/exhibitions/2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre/",
-      "contentHash": "7da9d1cdaee263050bddc482c6d03d351e02ec12144e8d5b93f9c8a9fbc8e83f",
+      "contentHash": "cbdf24f0945e9af2c71a965551d968d8e0a74e49a476a8e02d916aa379dd7958",
       "summary": "Curated by Liu Ding and Carol Yinghua Lu. Open call for artists completed Wind and Rain from All Directions: Open Call for Wartime Art was launched, inviting artists to propose new works that critically engage with the subject of war. Running from October 19 to November 22, 2026, the call received 2,051 submissions from 165 countries. Following the evaluation process, applicants are expected to be notified of the results in February 2027. Further informati",
       "text": "Curated by Liu Ding and Carol Yinghua Lu.\n\nOpen call for artists completed\nWind and Rain from All Directions: Open Call for Wartime Art was launched, inviting artists to propose new works that critically engage with the subject of war. Running from October 19 to November 22, 2026, the call received 2,051 submissions from 165 countries. Following the evaluation process, applicants are expected to be notified of the results in February 2027. Further information about the open call is available on the biennial’s website.\n\n19th Istanbul Biennial overview\nOrganised by the Istanbul Foundation for Culture and Arts (İKSV) with the support of 2007–2036 Biennial Sponsor Koç Holding and other supporters, international funders, and funding bodies to be announced, the 19th Istanbul Biennial will take place from September 18 to November 14, 2027, with Artİstanbul Feshane serving as its main venue alongside a number of venues across the city. Further venues will be announced at a later date.",
       "date": "2026-12-03",
@@ -2249,6 +2285,23 @@
     },
     {
       "type": "people",
+      "id": "daisuke-ida",
+      "key": "people:daisuke-ida",
+      "title": "Daisuke Ida",
+      "path": "/people/daisuke-ida/",
+      "contentHash": "2bd6abb78283c8a905e4dafaad11e1a485af896401840b9f371a3a230d924b70",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "井田大介"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "daisuke-kosugi",
       "key": "people:daisuke-kosugi",
       "title": "Daisuke Kosugi",
@@ -2685,6 +2738,21 @@
     },
     {
       "type": "people",
+      "id": "evan-roth",
+      "key": "people:evan-roth",
+      "title": "Evan Roth",
+      "path": "/people/evan-roth/",
+      "contentHash": "78df3ab08e9aff4fed55931378c7329a6d09ba3b5d53f800c6991f77ab2c8018",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "evelyn-glennie",
       "key": "people:evelyn-glennie",
       "title": "Evelyn Glennie",
@@ -2855,6 +2923,21 @@
       "contentHash": "e289f00eb462f07923d4c3e808662b8260b727f339be0acbdfedf5f7e7391a7c",
       "summary": "2000年代初頭に日本で誕生した音楽プロジェクト。2026年11月23日、TOKYO NODEで開催されたヨシロットン展「彼方との交信／BEYOND EARTH」の関連イベント「エイ・エス・エフ 演奏と交信」において、初の生演奏を披露するプログラムが組まれた。",
       "text": "2000年代初頭に日本で誕生した音楽プロジェクト。2026年11月23日、TOKYO NODEで開催されたヨシロットン展「彼方との交信／BEYOND EARTH」の関連イベント「エイ・エス・エフ 演奏と交信」において、初の生演奏を披露するプログラムが組まれた。",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "giorgi-gago-gagoshidze",
+      "key": "people:giorgi-gago-gagoshidze",
+      "title": "Giorgi Gago Gagoshidze",
+      "path": "/people/giorgi-gago-gagoshidze/",
+      "contentHash": "853b32db1f4e1856a924b6a945c38d6ff96335d97874fd07750daae1ed42e2c1",
+      "summary": "",
+      "text": "",
       "date": "",
       "conceptStage": null,
       "aliases": [],
@@ -3228,6 +3311,21 @@
     },
     {
       "type": "people",
+      "id": "hito-steyerl",
+      "key": "people:hito-steyerl",
+      "title": "Hito Steyerl",
+      "path": "/people/hito-steyerl/",
+      "contentHash": "2eaf91188bd15b9d8d3737c9032e16751004a6391427670583dfab2d875b9f85",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "ho-tzu-nyen",
       "key": "people:ho-tzu-nyen",
       "title": "Ho Tzu Nyen",
@@ -3588,6 +3686,23 @@
     },
     {
       "type": "people",
+      "id": "jeamin-cha",
+      "key": "people:jeamin-cha",
+      "title": "Jeamin Cha",
+      "path": "/people/jeamin-cha/",
+      "contentHash": "d1b646f2a8e73f0834920521d0e2293d8ef5dc4a1546988ad330d649feb51657",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "차재민"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "jean-barth",
       "key": "people:jean-barth",
       "title": "Jean Barth",
@@ -3658,6 +3773,27 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "jihye-yun",
+      "key": "people:jihye-yun",
+      "title": "Jihye Yun",
+      "path": "/people/jihye-yun/",
+      "contentHash": "72cb882f6474eb1e4151079f3cab074eafb07850efa13ef7b36cc328db9060ca",
+      "summary": "韩国出身、以日本为主要活动基地的当代艺术策展人，现任国立新美術館主任研究員（Senior Researcher）。同志社大学美学与艺术学出身。",
+      "text": "韩国出身、以日本为主要活动基地的当代艺术策展人，现任国立新美術館主任研究員（Senior Researcher）。同志社大学美学与艺术学出身。",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "윤지혜",
+        "zh: 尹志慧",
+        "ユン・ジヘ",
+        "ja: 尹志慧",
+        "en: Jihye Yun"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -5152,6 +5288,23 @@
     },
     {
       "type": "people",
+      "id": "maiko-jinushi",
+      "key": "people:maiko-jinushi",
+      "title": "Maiko Jinushi",
+      "path": "/people/maiko-jinushi/",
+      "contentHash": "f7d6356898833ddae2473fa4608f7fc96da15a6ed3dd8b749b6da4c8bc2cc813",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "地主麻衣子"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "margaret-salmon",
       "key": "people:margaret-salmon",
       "title": "Margaret Salmon",
@@ -5534,6 +5687,21 @@
     },
     {
       "type": "people",
+      "id": "milos-trakilovic",
+      "key": "people:milos-trakilovic",
+      "title": "Miloš Trakilović",
+      "path": "/people/milos-trakilovic/",
+      "contentHash": "7ca700dbfd08237aad53dd5610b756a826e9137f92551590938f12b86b87b41f",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "min-tanaka",
       "key": "people:min-tanaka",
       "title": "Min Tanaka",
@@ -5849,6 +6017,23 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "natsuko-kiura",
+      "key": "people:natsuko-kiura",
+      "title": "Natsuko Kiura",
+      "path": "/people/natsuko-kiura/",
+      "contentHash": "077096673cb4f399be87166662f3a3ea219cd95b515b81263d8a8bdd28d72bc4",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "木浦奈津子"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -7921,6 +8106,21 @@
     },
     {
       "type": "people",
+      "id": "tina-enghoff",
+      "key": "people:tina-enghoff",
+      "title": "Tina Enghoff",
+      "path": "/people/tina-enghoff/",
+      "contentHash": "b5e84d2b7653766d371bc945c25f6721bba62e0f9615b8284ae4a48f79a1a7b3",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "tohru-nakazaki",
       "key": "people:tohru-nakazaki",
       "title": "Tohru Nakazaki",
@@ -8037,6 +8237,21 @@
       "title": "Treiborlang Lyngdoh Mawlong",
       "path": "/people/treiborlang-lyngdoh-mawlong/",
       "contentHash": "345ca62b3d362c252ee7d8b624855836eae909127b2ac1c43bd9e460992eed62",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "trevor-paglen",
+      "key": "people:trevor-paglen",
+      "title": "Trevor Paglen",
+      "path": "/people/trevor-paglen/",
+      "contentHash": "afeb2d45f8f6a7498c27a4e8e814a9b93ff2e2951d43ed844ff11ecaae4b5033",
       "summary": "",
       "text": "",
       "date": "",
@@ -8321,6 +8536,23 @@
       "date": "",
       "conceptStage": null,
       "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "xu-bing",
+      "key": "people:xu-bing",
+      "title": "Xu Bing",
+      "path": "/people/xu-bing/",
+      "contentHash": "a2a60f25b6e02f0a013e3eab16dde81d39a383408f2c84588030347438b90367",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "徐冰"
+      ],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -9454,6 +9686,23 @@
     },
     {
       "type": "institutions",
+      "id": "gagosian",
+      "key": "institutions:gagosian",
+      "title": "Gagosian",
+      "path": "/institutions/gagosian/",
+      "contentHash": "d2c62af4822661963504e019e8a9ae797520a60743214ebc4f906e6e1629a787",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "zh: 高古轩"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "institutions",
       "id": "gallery-soap",
       "key": "institutions:gallery-soap",
       "title": "GALLERY SOAP",
@@ -9657,6 +9906,24 @@
     },
     {
       "type": "institutions",
+      "id": "institutions-200ed4560ff351e6",
+      "key": "institutions:institutions-200ed4560ff351e6",
+      "title": "同志社大学",
+      "path": "/institutions/institutions-200ed4560ff351e6/",
+      "contentHash": "f33773fb0480d40a9ae010df433de03f336cbaba6ded07242cc0ddbc7f66f261",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "Doshisha University",
+        "zh: 同志社大学"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "institutions",
       "id": "institutions-3e3a079cf327c4b4",
       "key": "institutions:institutions-3e3a079cf327c4b4",
       "title": "Yanase-so",
@@ -9685,6 +9952,25 @@
       "conceptStage": null,
       "aliases": [
         "日本大学芸術学部"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "institutions",
+      "id": "institutions-ecc59e680a561350",
+      "key": "institutions:institutions-ecc59e680a561350",
+      "title": "国立国際美術館",
+      "path": "/institutions/institutions-ecc59e680a561350/",
+      "contentHash": "8be275b7b14e5e96ae561bcf7da7bd5ffe0208afd39b9b1dca73702fb9d3e6cc",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "National Museum of Art",
+        "Osaka",
+        "zh: 国立国际美术馆"
       ],
       "conceptReading": "",
       "mergedInto": null
@@ -10383,6 +10669,23 @@
     },
     {
       "type": "institutions",
+      "id": "white-cube",
+      "key": "institutions:white-cube",
+      "title": "WHITE CUBE",
+      "path": "/institutions/white-cube/",
+      "contentHash": "be55a093813d98f40354854b2380e28f9d5494354d8b10246f0a692655d83b1a",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "zh: 白立方"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "institutions",
       "id": "yamaguchi-center-for-arts-and-media-ycam",
       "key": "institutions:yamaguchi-center-for-arts-and-media-ycam",
       "title": "Yamaguchi Center for Arts and Media（YCAM）",
@@ -10856,6 +11159,223 @@
           "method": "frontmatter",
           "source": "institutions:tokyo-node",
           "field": "linkedConcepts"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2024-05-02-theaster-gates-afro-mingei",
+      "target": "institutions:gagosian",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2024-05-02-theaster-gates-afro-mingei"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2024-05-02-theaster-gates-afro-mingei",
+      "target": "institutions:mori-art-museum",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2024-05-02-theaster-gates-afro-mingei"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2024-05-02-theaster-gates-afro-mingei",
+      "target": "institutions:white-cube",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2024-05-02-theaster-gates-afro-mingei"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2024-05-02-theaster-gates-afro-mingei",
+      "target": "people:kataoka-mami",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2024-05-02-theaster-gates-afro-mingei",
+          "field": "curators"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2024-05-02-theaster-gates-afro-mingei",
+      "target": "people:theaster-gates",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2024-05-02-theaster-gates-afro-mingei"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2024-05-02-theaster-gates-afro-mingei",
+      "target": "people:tokuyama-hirokazu",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2024-05-02-theaster-gates-afro-mingei",
+          "field": "curators"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "institutions:national-art-center-tokyo",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2024-05-02-universal"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:daisuke-ida",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2024-05-02-universal"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:evan-roth",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2024-05-02-universal"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:giorgi-gago-gagoshidze",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2024-05-02-universal"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:hito-steyerl",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2024-05-02-universal"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:jeamin-cha",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2024-05-02-universal"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:jihye-yun",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2024-05-02-universal",
+          "field": "curators"
+        },
+        {
+          "method": "frontmatter",
+          "source": "people:jihye-yun",
+          "field": "linkedExhibitions"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:maiko-jinushi",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2024-05-02-universal"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:milos-trakilovic",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2024-05-02-universal"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:natsuko-kiura",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2024-05-02-universal"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:tina-enghoff",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2024-05-02-universal"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:trevor-paglen",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2024-05-02-universal"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:xu-bing",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2024-05-02-universal"
         }
       ]
     },
@@ -18912,6 +19432,18 @@
       ]
     },
     {
+      "source": "institutions:gagosian",
+      "target": "people:theaster-gates",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "institutions:gagosian",
+          "field": "linkedPeople"
+        }
+      ]
+    },
+    {
       "source": "institutions:inside-out-art-museum",
       "target": "people:carol-yinghua-lu",
       "kind": "archive-association",
@@ -18919,6 +19451,35 @@
         {
           "method": "frontmatter",
           "source": "institutions:inside-out-art-museum",
+          "field": "linkedPeople"
+        }
+      ]
+    },
+    {
+      "source": "institutions:institutions-200ed4560ff351e6",
+      "target": "people:jihye-yun",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "people:jihye-yun",
+          "field": "linkedInstitutions"
+        }
+      ]
+    },
+    {
+      "source": "institutions:institutions-ecc59e680a561350",
+      "target": "people:jihye-yun",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "people:jihye-yun",
+          "field": "linkedInstitutions"
+        },
+        {
+          "method": "frontmatter",
+          "source": "institutions:institutions-ecc59e680a561350",
           "field": "linkedPeople"
         }
       ]
@@ -18967,6 +19528,18 @@
         {
           "method": "frontmatter",
           "source": "people:che-kyongfa",
+          "field": "linkedInstitutions"
+        }
+      ]
+    },
+    {
+      "source": "institutions:national-art-center-tokyo",
+      "target": "people:jihye-yun",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "people:jihye-yun",
           "field": "linkedInstitutions"
         }
       ]
@@ -19072,6 +19645,27 @@
     "people:hiroyuki-oki": 3,
     "concepts:sound-and-technology": 10,
     "institutions:tokyo-node": 3,
+    "exhibitions:2024-05-02-theaster-gates-afro-mingei": 6,
+    "institutions:gagosian": 2,
+    "institutions:mori-art-museum": 3,
+    "institutions:white-cube": 1,
+    "people:kataoka-mami": 2,
+    "people:theaster-gates": 3,
+    "people:tokuyama-hirokazu": 2,
+    "exhibitions:2024-05-02-universal": 13,
+    "institutions:national-art-center-tokyo": 3,
+    "people:daisuke-ida": 1,
+    "people:evan-roth": 1,
+    "people:giorgi-gago-gagoshidze": 1,
+    "people:hito-steyerl": 1,
+    "people:jeamin-cha": 1,
+    "people:jihye-yun": 4,
+    "people:maiko-jinushi": 1,
+    "people:milos-trakilovic": 1,
+    "people:natsuko-kiura": 1,
+    "people:tina-enghoff": 1,
+    "people:trevor-paglen": 1,
+    "people:xu-bing": 1,
     "exhibitions:2024-05-03-8-yokohama-triennale-2024": 96,
     "institutions:yokohama-museum": 2,
     "people:akio-kobayashi-and-b-semi-b": 1,
@@ -19269,7 +19863,6 @@
     "people:yusuke-asai": 1,
     "people:zen-teh": 1,
     "exhibitions:2026-01-02-01": 28,
-    "institutions:mori-art-museum": 2,
     "people:a-a-murakami": 1,
     "people:amefurashi": 1,
     "people:araki-yu": 1,
@@ -19291,7 +19884,6 @@
     "people:oki-junko": 1,
     "people:shoji-asami": 1,
     "people:shooshie-sulaiman": 1,
-    "people:tokuyama-hirokazu": 1,
     "people:wada-reijiro": 1,
     "people:yahagi-manabu": 1,
     "people:zugakousaku-kurieito": 1,
@@ -19323,7 +19915,6 @@
     "exhibitions:2026-02-14-10": 2,
     "concepts:transcultural-studies": 8,
     "exhibitions:2026-03-04-11": 2,
-    "institutions:national-art-center-tokyo": 1,
     "exhibitions:2026-03-04-12": 4,
     "institutions:museum-of-contemporary-art-tokyo-mot": 3,
     "people:wu-xiazhi": 1,
@@ -19371,13 +19962,11 @@
     "exhibitions:2026-05-23-30": 2,
     "exhibitions:2026-05-29-31": 3,
     "institutions:international-house-of-japan": 1,
-    "people:kataoka-mami": 1,
     "exhibitions:2026-06-07-32": 4,
     "institutions:hinodecho-waikiki-studio": 1,
     "people:fuse-rintaro": 1,
     "exhibitions:2026-06-13-33": 5,
     "concepts:material-and-memory": 3,
-    "people:theaster-gates": 1,
     "exhibitions:2026-06-27-34": 3,
     "concepts:postwar-art": 1,
     "institutions:setagaya-art-museum": 1,
@@ -19722,6 +20311,8 @@
     "institutions:art-basel": 1,
     "institutions:take-ninagawa": 1,
     "institutions:inside-out-art-museum": 1,
+    "institutions:institutions-200ed4560ff351e6": 1,
+    "institutions:institutions-ecc59e680a561350": 1,
     "institutions:rockbund-art-museum": 1,
     "institutions:shugoarts": 1,
     "institutions:waitingroom": 1,

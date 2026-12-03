@@ -1,8 +1,8 @@
 {
   "schema": "murmurgrove.read-only-research-optics.1",
   "mode": "DERIVED_CURRENT_SOURCE_READING",
-  "graphHash": "3ad577b485223040fb189a69ad7bcfe8ab2ecb7507b5f72088cd7ef8c4f346a7",
-  "generatedAt": "2026-12-03T02:52:35.458Z",
+  "graphHash": "d211d1a9ffd4190038d8bfb2409370f592a95214691f9fc8c9256513ec84a2c9",
+  "generatedAt": "2026-12-03T03:18:27.824Z",
   "links": [
     {
       "source": "concepts:archival-practices",
@@ -28,6 +28,101 @@
       "source": "concepts:sound-and-technology",
       "target": "institutions:tokyo-node",
       "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2024-05-02-theaster-gates-afro-mingei",
+      "target": "institutions:gagosian",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-02-theaster-gates-afro-mingei",
+      "target": "institutions:mori-art-museum",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-02-theaster-gates-afro-mingei",
+      "target": "institutions:white-cube",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-02-theaster-gates-afro-mingei",
+      "target": "people:kataoka-mami",
+      "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2024-05-02-theaster-gates-afro-mingei",
+      "target": "people:theaster-gates",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-02-theaster-gates-afro-mingei",
+      "target": "people:tokuyama-hirokazu",
+      "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "institutions:national-art-center-tokyo",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:daisuke-ida",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:evan-roth",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:giorgi-gago-gagoshidze",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:hito-steyerl",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:jeamin-cha",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:jihye-yun",
+      "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:maiko-jinushi",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:milos-trakilovic",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:natsuko-kiura",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:tina-enghoff",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:trevor-paglen",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2024-05-02-universal",
+      "target": "people:xu-bing",
+      "kind": "recorded-link"
     },
     {
       "source": "exhibitions:2024-05-03-8-yokohama-triennale-2024",
@@ -3670,8 +3765,23 @@
       "kind": "archive-association"
     },
     {
+      "source": "institutions:gagosian",
+      "target": "people:theaster-gates",
+      "kind": "archive-association"
+    },
+    {
       "source": "institutions:inside-out-art-museum",
       "target": "people:carol-yinghua-lu",
+      "kind": "archive-association"
+    },
+    {
+      "source": "institutions:institutions-200ed4560ff351e6",
+      "target": "people:jihye-yun",
+      "kind": "archive-association"
+    },
+    {
+      "source": "institutions:institutions-ecc59e680a561350",
+      "target": "people:jihye-yun",
       "kind": "archive-association"
     },
     {
@@ -3692,6 +3802,11 @@
     {
       "source": "institutions:museum-of-contemporary-art-tokyo-mot",
       "target": "people:che-kyongfa",
+      "kind": "archive-association"
+    },
+    {
+      "source": "institutions:national-art-center-tokyo",
+      "target": "people:jihye-yun",
       "kind": "archive-association"
     },
     {
@@ -3740,6 +3855,27 @@
     "people:hiroyuki-oki": 3,
     "concepts:sound-and-technology": 10,
     "institutions:tokyo-node": 3,
+    "exhibitions:2024-05-02-theaster-gates-afro-mingei": 6,
+    "institutions:gagosian": 2,
+    "institutions:mori-art-museum": 3,
+    "institutions:white-cube": 1,
+    "people:kataoka-mami": 2,
+    "people:theaster-gates": 3,
+    "people:tokuyama-hirokazu": 2,
+    "exhibitions:2024-05-02-universal": 13,
+    "institutions:national-art-center-tokyo": 3,
+    "people:daisuke-ida": 1,
+    "people:evan-roth": 1,
+    "people:giorgi-gago-gagoshidze": 1,
+    "people:hito-steyerl": 1,
+    "people:jeamin-cha": 1,
+    "people:jihye-yun": 4,
+    "people:maiko-jinushi": 1,
+    "people:milos-trakilovic": 1,
+    "people:natsuko-kiura": 1,
+    "people:tina-enghoff": 1,
+    "people:trevor-paglen": 1,
+    "people:xu-bing": 1,
     "exhibitions:2024-05-03-8-yokohama-triennale-2024": 96,
     "institutions:yokohama-museum": 2,
     "people:akio-kobayashi-and-b-semi-b": 1,
@@ -3937,7 +4073,6 @@
     "people:yusuke-asai": 1,
     "people:zen-teh": 1,
     "exhibitions:2026-01-02-01": 28,
-    "institutions:mori-art-museum": 2,
     "people:a-a-murakami": 1,
     "people:amefurashi": 1,
     "people:araki-yu": 1,
@@ -3959,7 +4094,6 @@
     "people:oki-junko": 1,
     "people:shoji-asami": 1,
     "people:shooshie-sulaiman": 1,
-    "people:tokuyama-hirokazu": 1,
     "people:wada-reijiro": 1,
     "people:yahagi-manabu": 1,
     "people:zugakousaku-kurieito": 1,
@@ -3991,7 +4125,6 @@
     "exhibitions:2026-02-14-10": 2,
     "concepts:transcultural-studies": 8,
     "exhibitions:2026-03-04-11": 2,
-    "institutions:national-art-center-tokyo": 1,
     "exhibitions:2026-03-04-12": 4,
     "institutions:museum-of-contemporary-art-tokyo-mot": 3,
     "people:wu-xiazhi": 1,
@@ -4039,13 +4172,11 @@
     "exhibitions:2026-05-23-30": 2,
     "exhibitions:2026-05-29-31": 3,
     "institutions:international-house-of-japan": 1,
-    "people:kataoka-mami": 1,
     "exhibitions:2026-06-07-32": 4,
     "institutions:hinodecho-waikiki-studio": 1,
     "people:fuse-rintaro": 1,
     "exhibitions:2026-06-13-33": 5,
     "concepts:material-and-memory": 3,
-    "people:theaster-gates": 1,
     "exhibitions:2026-06-27-34": 3,
     "concepts:postwar-art": 1,
     "institutions:setagaya-art-museum": 1,
@@ -4390,6 +4521,8 @@
     "institutions:art-basel": 1,
     "institutions:take-ninagawa": 1,
     "institutions:inside-out-art-museum": 1,
+    "institutions:institutions-200ed4560ff351e6": 1,
+    "institutions:institutions-ecc59e680a561350": 1,
     "institutions:rockbund-art-museum": 1,
     "institutions:shugoarts": 1,
     "institutions:waitingroom": 1,

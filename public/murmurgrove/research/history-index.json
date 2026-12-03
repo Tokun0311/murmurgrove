@@ -1585,5 +1585,108 @@
     "edgeCount": 745,
     "priorHash": "f3eaa6ee1cd2e1ec02e9798979054652aa6da04a561c2c3e04c30b4c15a47228",
     "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
+  },
+  {
+    "file": "versions/2026-12-03T02-55-00-724Z-a7bc8171ba48.json",
+    "graphHash": "a7bc8171ba48a813568b714ce122fc5a99e6d5363fe341b2d3af467aa6258589",
+    "at": "2026-12-03T02:55:00.701Z",
+    "added": [],
+    "changed": [
+      "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre"
+    ],
+    "removed": [],
+    "recordCount": 665,
+    "edgeCount": 745,
+    "priorHash": "3ad577b485223040fb189a69ad7bcfe8ab2ecb7507b5f72088cd7ef8c4f346a7",
+    "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
+  },
+  {
+    "file": "versions/2026-12-03T02-56-48-677Z-9838869b2680.json",
+    "graphHash": "9838869b26802cb2e404e923f5db5bf08a60957b77048e8ef83167d60910e25f",
+    "at": "2026-12-03T02:56:48.658Z",
+    "added": [
+      "exhibitions:2024-05-02-theaster-gates-afro-mingei"
+    ],
+    "changed": [],
+    "removed": [],
+    "recordCount": 666,
+    "edgeCount": 745,
+    "priorHash": "a7bc8171ba48a813568b714ce122fc5a99e6d5363fe341b2d3af467aa6258589",
+    "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
+  },
+  {
+    "file": "versions/2026-12-03T03-02-48-224Z-c3f18db69c97.json",
+    "graphHash": "c3f18db69c9778a899cbcae6fb2a273cb6f410a016fc9d6ad01737c9f9f095f1",
+    "at": "2026-12-03T03:02:48.212Z",
+    "added": [
+      "institutions:gagosian",
+      "institutions:white-cube"
+    ],
+    "changed": [
+      "exhibitions:2024-05-02-theaster-gates-afro-mingei"
+    ],
+    "removed": [],
+    "recordCount": 668,
+    "edgeCount": 752,
+    "priorHash": "9838869b26802cb2e404e923f5db5bf08a60957b77048e8ef83167d60910e25f",
+    "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
+  },
+  {
+    "file": "versions/2026-12-03T03-04-14-026Z-717d1bc4164b.json",
+    "graphHash": "717d1bc4164ba6718ce77eb9a3754434893cbde63fb88e5ad4e9780801fdb964",
+    "at": "2026-12-03T03:04:14.005Z",
+    "added": [
+      "exhibitions:2024-05-02-universal"
+    ],
+    "changed": [],
+    "removed": [],
+    "recordCount": 669,
+    "edgeCount": 752,
+    "priorHash": "c3f18db69c9778a899cbcae6fb2a273cb6f410a016fc9d6ad01737c9f9f095f1",
+    "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
+  },
+  {
+    "file": "versions/2026-12-03T03-13-08-471Z-f83165d0bc29.json",
+    "graphHash": "f83165d0bc29800b001080949dd74d1589aec079785c78b04f8f6cb7c1e0f14e",
+    "at": "2026-12-03T03:13:08.466Z",
+    "added": [
+      "people:daisuke-ida",
+      "people:evan-roth",
+      "people:giorgi-gago-gagoshidze",
+      "people:hito-steyerl",
+      "people:jeamin-cha",
+      "people:jihye-yun",
+      "people:maiko-jinushi",
+      "people:milos-trakilovic",
+      "people:natsuko-kiura",
+      "people:tina-enghoff",
+      "people:trevor-paglen",
+      "people:xu-bing"
+    ],
+    "changed": [
+      "exhibitions:2024-05-02-universal"
+    ],
+    "removed": [],
+    "recordCount": 681,
+    "edgeCount": 765,
+    "priorHash": "717d1bc4164ba6718ce77eb9a3754434893cbde63fb88e5ad4e9780801fdb964",
+    "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
+  },
+  {
+    "file": "versions/2026-12-03T03-18-27-841Z-d211d1a9ffd4.json",
+    "graphHash": "d211d1a9ffd4190038d8bfb2409370f592a95214691f9fc8c9256513ec84a2c9",
+    "at": "2026-12-03T03:18:27.824Z",
+    "added": [
+      "institutions:institutions-200ed4560ff351e6",
+      "institutions:institutions-ecc59e680a561350"
+    ],
+    "changed": [
+      "people:jihye-yun"
+    ],
+    "removed": [],
+    "recordCount": 683,
+    "edgeCount": 768,
+    "priorHash": "f83165d0bc29800b001080949dd74d1589aec079785c78b04f8f6cb7c1e0f14e",
+    "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
   }
 ]

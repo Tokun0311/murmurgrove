@@ -23,7 +23,9 @@ exhibitionStart: "2027-09-18"
 exhibitionEnd: "2027-11-14"
 website: "https://bienal.iksv.org/en/news/19th-istanbul-biennial-announces-title-and-conceptual-framework"
 institution: "istanbul-foundation-for-culture-and-arts-iksv"
+plannedOn: "2027-09-17"
 ---
+
 
 
 Curated by Liu Ding and Carol Yinghua Lu.

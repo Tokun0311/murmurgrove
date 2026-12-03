@@ -195,5 +195,21 @@
     "source": "https://open-meteo.com/en/docs/geocoding-api",
     "geonamesId": 745044,
     "retrievedOn": "2026-12-03"
+  },
+  "New York": {
+    "lon": -74.00597,
+    "lat": 40.71427,
+    "country": "United States",
+    "source": "https://open-meteo.com/en/docs/geocoding-api",
+    "geonamesId": 5128581,
+    "retrievedOn": "2026-12-03"
+  },
+  "Osaka": {
+    "lon": 135.50107,
+    "lat": 34.69379,
+    "country": "Japan",
+    "source": "https://open-meteo.com/en/docs/geocoding-api",
+    "geonamesId": 1853909,
+    "retrievedOn": "2026-12-03"
   }
 }
