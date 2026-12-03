@@ -1,10 +1,10 @@
 {
   "schema": "murmurgrove.current-research.1",
   "provenance": "DERIVED_FROM_PUBLISHED_ARCHIVE_NOT_A_LIVED_BODY",
-  "generatedAt": "2026-12-03T02:34:54.188Z",
-  "sourceDigest": "a74ba873c9ead1937182315779c567e938aad43e2894277d4e9a88592d11600b",
+  "generatedAt": "2026-12-03T02:49:05.327Z",
+  "sourceDigest": "487734e240fb812aabb82267c884983bce6cae88b0275832661926ad58b6c80c",
   "relationDigest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "graphHash": "b91d2b94a7cead945f22b257951c1a3b6f9a0ecef782a08a1fa98a855500ee3d",
+  "graphHash": "f3eaa6ee1cd2e1ec02e9798979054652aa6da04a561c2c3e04c30b4c15a47228",
   "records": [
     {
       "type": "exhibitions",
@@ -9706,6 +9706,23 @@
     },
     {
       "type": "institutions",
+      "id": "istanbul-foundation-for-culture-and-arts-iksv",
+      "key": "institutions:istanbul-foundation-for-culture-and-arts-iksv",
+      "title": "Istanbul Foundation for Culture and Arts (İKSV)",
+      "path": "/institutions/istanbul-foundation-for-culture-and-arts-iksv/",
+      "contentHash": "b6718170c0ae771c47546385a3714b520a5f2195f8d6f7e70450b54e48125389",
+      "summary": "伊斯坦布尔文化艺术基金会（İKSV）成立于1972年，是一家非营利文化艺术机构。通过双年展、电影节、音乐节、戏剧节、艺术委托、国际文化交流及文化政策研究，参与土耳其及国际文化艺术生态的建设。自1987年起负责组织伊斯坦布尔双年展。",
+      "text": "伊斯坦布尔文化艺术基金会（İKSV）成立于1972年，是一家非营利文化艺术机构。通过双年展、电影节、音乐节、戏剧节、艺术委托、国际文化交流及文化政策研究，参与土耳其及国际文化艺术生态的建设。自1987年起负责组织伊斯坦布尔双年展。",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "İstanbul Kültür Sanat Vakfı"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "institutions",
       "id": "jewish-museum-berlin",
       "key": "institutions:jewish-museum-berlin",
       "title": "Jewish Museum Berlin",
@@ -18769,6 +18786,18 @@
     },
     {
       "source": "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre",
+      "target": "institutions:istanbul-foundation-for-culture-and-arts-iksv",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "institutions:istanbul-foundation-for-culture-and-arts-iksv",
+          "field": "linkedExhibitions"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre",
       "target": "people:carol-yinghua-lu",
       "kind": "archive-association",
       "provenance": [
@@ -18847,6 +18876,30 @@
         {
           "method": "frontmatter",
           "source": "institutions:inside-out-art-museum",
+          "field": "linkedPeople"
+        }
+      ]
+    },
+    {
+      "source": "institutions:istanbul-foundation-for-culture-and-arts-iksv",
+      "target": "people:carol-yinghua-lu",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "institutions:istanbul-foundation-for-culture-and-arts-iksv",
+          "field": "linkedPeople"
+        }
+      ]
+    },
+    {
+      "source": "institutions:istanbul-foundation-for-culture-and-arts-iksv",
+      "target": "people:liu-ding",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "institutions:istanbul-foundation-for-culture-and-arts-iksv",
           "field": "linkedPeople"
         }
       ]
@@ -18984,7 +19037,7 @@
     "people:artan-hajrullahu": 1,
     "people:atsuko-tanaka": 1,
     "people:carlomar-arcangel-daoana": 1,
-    "people:carol-yinghua-lu": 4,
+    "people:carol-yinghua-lu": 5,
     "people:chun-yin-rainbow-chan": 1,
     "people:clement-cogitore": 1,
     "people:damla-kilickiran": 1,
@@ -19021,7 +19074,7 @@
     "people:li-hua": 1,
     "people:li-pingfan": 1,
     "people:liao-xuan-zhen-huang-i-chieh": 1,
-    "people:liu-ding": 3,
+    "people:liu-ding": 4,
     "people:lostgens-contemporary-art-space": 1,
     "people:lu-xun": 1,
     "people:lungiswa-gqunta": 1,
@@ -19620,7 +19673,8 @@
     "exhibitions:2026-11-30-exhibitions-aad6a9e7519424f9": 5,
     "people:ging-st": 1,
     "people:people-53fa5354f0db9ac7": 1,
-    "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre": 2,
+    "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre": 3,
+    "institutions:istanbul-foundation-for-culture-and-arts-iksv": 3,
     "institutions:anomaly": 1,
     "institutions:art-basel": 1,
     "institutions:take-ninagawa": 1,

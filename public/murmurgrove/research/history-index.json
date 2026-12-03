@@ -1557,5 +1557,19 @@
     "edgeCount": 738,
     "priorHash": "8191e39c6cf54f5089519edb504d9b51f69c090a1f9d603f852efdf589c5a96a",
     "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
+  },
+  {
+    "file": "versions/2026-12-03T02-49-05-344Z-f3eaa6ee1cd2.json",
+    "graphHash": "f3eaa6ee1cd2e1ec02e9798979054652aa6da04a561c2c3e04c30b4c15a47228",
+    "at": "2026-12-03T02:49:05.327Z",
+    "added": [
+      "institutions:istanbul-foundation-for-culture-and-arts-iksv"
+    ],
+    "changed": [],
+    "removed": [],
+    "recordCount": 665,
+    "edgeCount": 741,
+    "priorHash": "b91d2b94a7cead945f22b257951c1a3b6f9a0ecef782a08a1fa98a855500ee3d",
+    "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
   }
 ]
