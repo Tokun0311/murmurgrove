@@ -1688,5 +1688,97 @@
     "edgeCount": 768,
     "priorHash": "f83165d0bc29800b001080949dd74d1589aec079785c78b04f8f6cb7c1e0f14e",
     "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
+  },
+  {
+    "file": "versions/2026-12-18T06-08-40-105Z-fba27badef2c.json",
+    "graphHash": "fba27badef2c705060be751a46c370588f853ffca895920fd119e27c7c37b799",
+    "at": "2026-12-18T06:08:40.057Z",
+    "added": [],
+    "changed": [
+      "exhibitions:2026-11-27-feel-the-sound-sound-reaches-the-body-before-it-reaches-the-ear"
+    ],
+    "removed": [],
+    "recordCount": 683,
+    "edgeCount": 768,
+    "priorHash": "d211d1a9ffd4190038d8bfb2409370f592a95214691f9fc8c9256513ec84a2c9",
+    "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
+  },
+  {
+    "file": "versions/2026-12-18T06-17-04-871Z-5e9a48ddbc90.json",
+    "graphHash": "5e9a48ddbc90a7e701e6a82e047375c446eb921cc2d86b97481fef85f387ee12",
+    "at": "2026-12-18T06:17:04.846Z",
+    "added": [],
+    "changed": [
+      "exhibitions:2026-10-27-57"
+    ],
+    "removed": [],
+    "recordCount": 683,
+    "edgeCount": 768,
+    "priorHash": "fba27badef2c705060be751a46c370588f853ffca895920fd119e27c7c37b799",
+    "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
+  },
+  {
+    "file": "versions/2026-12-18T06-24-04-779Z-6d5b43997624.json",
+    "graphHash": "6d5b43997624a19b566f4ddb81f8faa74ebf4a59481f5d7cf6e5e98ec153bd2d",
+    "at": "2026-12-18T06:24:04.760Z",
+    "added": [],
+    "changed": [
+      "exhibitions:2026-10-25-53"
+    ],
+    "removed": [],
+    "recordCount": 683,
+    "edgeCount": 768,
+    "priorHash": "5e9a48ddbc90a7e701e6a82e047375c446eb921cc2d86b97481fef85f387ee12",
+    "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
+  },
+  {
+    "file": "versions/2026-12-18T06-38-21-210Z-de4fce09d8b1.json",
+    "graphHash": "de4fce09d8b1a4a3012435ce931e967f8ffd411f919bebc6adf19bcdf95e6337",
+    "at": "2026-12-18T06:38:21.198Z",
+    "added": [
+      "people:aleksandra-kasuba",
+      "people:andrea-lissoni",
+      "people:judy-chicago",
+      "people:jung-kangja",
+      "people:laura-grisi",
+      "people:lea-lublin",
+      "people:marian-zazeela",
+      "people:marina-pugliese",
+      "people:marta-minujin",
+      "people:nanda-vigo",
+      "people:tania-mouraud",
+      "people:tsuruko-yamazaki",
+      "institutions:haus-der-kunst-munchen",
+      "concepts:environmental-art",
+      "concepts:feminist-art-history"
+    ],
+    "changed": [
+      "exhibitions:2026-10-25-53"
+    ],
+    "removed": [],
+    "recordCount": 698,
+    "edgeCount": 785,
+    "priorHash": "6d5b43997624a19b566f4ddb81f8faa74ebf4a59481f5d7cf6e5e98ec153bd2d",
+    "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
+  },
+  {
+    "file": "versions/2026-12-18T07-08-02-110Z-d7d085d61efc.json",
+    "graphHash": "d7d085d61efc8736c53e89ff7452099a871593ff1a9af1d1f83fcf9d1798a23b",
+    "at": "2026-12-18T07:08:02.097Z",
+    "added": [
+      "people:cai-guo-qiang",
+      "institutions:naoshima-new-museum-of-art",
+      "concepts:architectural-decontextualisation",
+      "concepts:notions-of-home",
+      "concepts:spectacularisation"
+    ],
+    "changed": [
+      "exhibitions:2026-10-26-56"
+    ],
+    "removed": [],
+    "recordCount": 703,
+    "edgeCount": 798,
+    "priorHash": "de4fce09d8b1a4a3012435ce931e967f8ffd411f919bebc6adf19bcdf95e6337",
+    "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
   }
 ]

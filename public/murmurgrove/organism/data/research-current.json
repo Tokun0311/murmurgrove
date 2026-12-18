@@ -1,8 +1,8 @@
 {
   "schema": "murmurgrove.read-only-research-optics.1",
   "mode": "DERIVED_CURRENT_SOURCE_READING",
-  "graphHash": "d211d1a9ffd4190038d8bfb2409370f592a95214691f9fc8c9256513ec84a2c9",
-  "generatedAt": "2026-12-03T03:18:27.824Z",
+  "graphHash": "d7d085d61efc8736c53e89ff7452099a871593ff1a9af1d1f83fcf9d1798a23b",
+  "generatedAt": "2026-12-18T07:08:02.097Z",
   "links": [
     {
       "source": "concepts:archival-practices",
@@ -2016,12 +2016,97 @@
     },
     {
       "source": "exhibitions:2026-10-25-53",
+      "target": "concepts:curatorial-practices",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "concepts:environmental-art",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "concepts:feminist-art-history",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
       "target": "concepts:institutional-studies",
       "kind": "recorded-link"
     },
     {
       "source": "exhibitions:2026-10-25-53",
+      "target": "institutions:haus-der-kunst-munchen",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
       "target": "institutions:leeum",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:aleksandra-kasuba",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:andrea-lissoni",
+      "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:judy-chicago",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:jung-kangja",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:laura-grisi",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:lea-lublin",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:lygia-clark",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:marian-zazeela",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:marina-pugliese",
+      "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:marta-minujin",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:nanda-vigo",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:tania-mouraud",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:tsuruko-yamazaki",
       "kind": "recorded-link"
     },
     {
@@ -2051,7 +2136,57 @@
     },
     {
       "source": "exhibitions:2026-10-26-56",
+      "target": "concepts:architectural-decontextualisation",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
+      "target": "concepts:concepts-bce9849f3ebf314c",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
+      "target": "concepts:identity-and-representation",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
+      "target": "concepts:institutional-studies",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
+      "target": "concepts:material-and-memory",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
       "target": "concepts:memory-and-place",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
+      "target": "concepts:notions-of-home",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
+      "target": "concepts:politics-of-representation",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
+      "target": "concepts:site-specificity",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
+      "target": "concepts:spectacularisation",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
+      "target": "concepts:transcultural-studies",
       "kind": "recorded-link"
     },
     {
@@ -2061,7 +2196,22 @@
     },
     {
       "source": "exhibitions:2026-10-26-56",
+      "target": "institutions:naoshima-new-museum-of-art",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
+      "target": "people:cai-guo-qiang",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
       "target": "people:do-ho-suh",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
+      "target": "people:yayoi-kusama",
       "kind": "recorded-link"
     },
     {
@@ -3975,12 +4125,12 @@
     "people:zheng-yefu": 1,
     "exhibitions:2025-04-01-setouchi-triennale-2025": 98,
     "concepts:artist-residency": 4,
-    "concepts:concepts-bce9849f3ebf314c": 4,
-    "concepts:curatorial-practices": 18,
-    "concepts:institutional-studies": 22,
+    "concepts:concepts-bce9849f3ebf314c": 5,
+    "concepts:curatorial-practices": 19,
+    "concepts:institutional-studies": 23,
     "concepts:memory-and-place": 8,
     "concepts:performance": 11,
-    "concepts:site-specificity": 7,
+    "concepts:site-specificity": 8,
     "institutions:fukutake-foundation": 1,
     "institutions:setouchi-triennale-executive-committee": 1,
     "people:aki-yamamoto": 1,
@@ -4064,7 +4214,7 @@
     "people:wang-wen-chih": 1,
     "people:yang02": 2,
     "people:yasuaki-igarashi": 1,
-    "people:yayoi-kusama": 2,
+    "people:yayoi-kusama": 3,
     "people:yoh-yasuda": 1,
     "people:yoichiro-yoda": 1,
     "people:yu-hara": 1,
@@ -4110,7 +4260,7 @@
     "exhibitions:2026-01-24-05": 2,
     "institutions:curation-fair": 1,
     "exhibitions:2026-01-24-06": 2,
-    "concepts:identity-and-representation": 2,
+    "concepts:identity-and-representation": 3,
     "institutions:ota-fine-arts": 1,
     "exhibitions:2026-02-01-07": 3,
     "concepts:photography": 5,
@@ -4123,7 +4273,7 @@
     "institutions:tokyo-metropolitan-theatre": 2,
     "people:saeborg": 1,
     "exhibitions:2026-02-14-10": 2,
-    "concepts:transcultural-studies": 8,
+    "concepts:transcultural-studies": 9,
     "exhibitions:2026-03-04-11": 2,
     "exhibitions:2026-03-04-12": 4,
     "institutions:museum-of-contemporary-art-tokyo-mot": 3,
@@ -4133,7 +4283,7 @@
     "exhibitions:2026-03-14-14": 2,
     "institutions:art-fair-tokyo": 1,
     "exhibitions:2026-03-14-15": 3,
-    "concepts:politics-of-representation": 7,
+    "concepts:politics-of-representation": 8,
     "institutions:tokyo-opera-city": 1,
     "people:alfredo-jaar": 2,
     "exhibitions:2026-03-24-16": 3,
@@ -4176,7 +4326,7 @@
     "institutions:hinodecho-waikiki-studio": 1,
     "people:fuse-rintaro": 1,
     "exhibitions:2026-06-13-33": 5,
-    "concepts:material-and-memory": 3,
+    "concepts:material-and-memory": 4,
     "exhibitions:2026-06-27-34": 3,
     "concepts:postwar-art": 1,
     "institutions:setagaya-art-museum": 1,
@@ -4232,15 +4382,36 @@
     "people:ueda-kana": 1,
     "exhibitions:2026-10-24-52": 2,
     "people:young-boy-dance-group": 1,
-    "exhibitions:2026-10-25-53": 2,
+    "exhibitions:2026-10-25-53": 19,
+    "concepts:environmental-art": 1,
+    "concepts:feminist-art-history": 1,
+    "institutions:haus-der-kunst-munchen": 1,
     "institutions:leeum": 1,
+    "people:aleksandra-kasuba": 1,
+    "people:andrea-lissoni": 1,
+    "people:judy-chicago": 1,
+    "people:jung-kangja": 1,
+    "people:laura-grisi": 1,
+    "people:lea-lublin": 1,
+    "people:lygia-clark": 2,
+    "people:marian-zazeela": 1,
+    "people:marina-pugliese": 1,
+    "people:marta-minujin": 1,
+    "people:nanda-vigo": 1,
+    "people:tania-mouraud": 1,
+    "people:tsuruko-yamazaki": 1,
     "exhibitions:2026-10-25-54": 3,
     "institutions:sema": 1,
     "people:lynn-hershman-leeson": 1,
     "exhibitions:2026-10-25-55": 2,
     "institutions:culture-station-seoul-284": 1,
-    "exhibitions:2026-10-26-56": 3,
+    "exhibitions:2026-10-26-56": 16,
+    "concepts:architectural-decontextualisation": 1,
+    "concepts:notions-of-home": 1,
+    "concepts:spectacularisation": 1,
     "institutions:mmca": 1,
+    "institutions:naoshima-new-museum-of-art": 1,
+    "people:cai-guo-qiang": 1,
     "people:do-ho-suh": 1,
     "exhibitions:2026-10-27-57": 54,
     "concepts:sustainability": 2,
@@ -4268,7 +4439,6 @@
     "people:kiri-dalena-ben-brix": 1,
     "people:kwon-byungjun-and-park-chan-kyong": 1,
     "people:lu-yang": 1,
-    "people:lygia-clark": 1,
     "people:matthew-barney": 1,
     "people:may-mothers-house": 1,
     "people:melvin-moti": 1,

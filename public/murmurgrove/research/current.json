@@ -1,10 +1,10 @@
 {
   "schema": "murmurgrove.current-research.1",
   "provenance": "DERIVED_FROM_PUBLISHED_ARCHIVE_NOT_A_LIVED_BODY",
-  "generatedAt": "2026-12-03T03:18:27.824Z",
-  "sourceDigest": "27998308b85e935c35cf98aa00f63d947e1eca62c4d171e7a25cc05fd9e00fb4",
+  "generatedAt": "2026-12-18T07:08:02.097Z",
+  "sourceDigest": "da1c08b610658daa5c4d08dcc145b5e375d73723318e6e3068a765bf9c6a3ded",
   "relationDigest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "graphHash": "d211d1a9ffd4190038d8bfb2409370f592a95214691f9fc8c9256513ec84a2c9",
+  "graphHash": "d7d085d61efc8736c53e89ff7452099a871593ff1a9af1d1f83fcf9d1798a23b",
   "records": [
     {
       "type": "exhibitions",
@@ -1036,11 +1036,11 @@
       "type": "exhibitions",
       "id": "2026-10-25-53",
       "key": "exhibitions:2026-10-25-53",
-      "title": "Leeum Museum of Art｜参访",
+      "title": "Inside Other Spaces: Environments by Women Artists 1956−1976",
       "path": "/exhibitions/2026-10-25-53/",
-      "contentHash": "cc5c6f3c8b2d62e2017ac42680728844af4cf025728a52efb6b586241dae7372",
-      "summary": "2026年10月25日，参访首尔的 Leeum Museum of Art。此条保留机构访问记录，未附独立展览评论。",
-      "text": "2026年10月25日，参访首尔的 Leeum Museum of Art。此条保留机构访问记录，未附独立展览评论。",
+      "contentHash": "3ccb5431d375d23c7bd4ecbb46e51e61c325eb0acb70cf8edeba16064653dbc4",
+      "summary": "三星财团旗下运营的美术馆，此展览为先前在慕尼黑Haus der Kunst策划展出的巡回展。 以环境艺术和女性艺术家为题目，艺术家和作品数量有限，但都是具有一定体量的体验型作品。 试图打破艺术创作中的性别限制，重新思考艺术资源，女性性和装置艺术的边界。",
+      "text": "三星财团旗下运营的美术馆，此展览为先前在慕尼黑Haus der Kunst策划展出的巡回展。\n以环境艺术和女性艺术家为题目，艺术家和作品数量有限，但都是具有一定体量的体验型作品。\n试图打破艺术创作中的性别限制，重新思考艺术资源，女性性和装置艺术的边界。",
       "date": "2026-10-25",
       "engagement": "visited",
       "visitedOn": "2026-10-25",
@@ -1092,9 +1092,9 @@
       "key": "exhibitions:2026-10-26-56",
       "title": "MMCA Seoul｜Do Ho Suh 展",
       "path": "/exhibitions/2026-10-26-56/",
-      "contentHash": "f17ad5ee6576a1b7c1890eab40e6f986338ac8d2af9cb4d430cf2536b444cc67",
-      "summary": "2026年参观记录。此页面保存观展时间、机构及关联研究对象。",
-      "text": "2026年参观记录。此页面保存观展时间、机构及关联研究对象。",
+      "contentHash": "05cf1cd82da8c12eb4c62b9cdb8984c6df3a76fc77daf5e8b694e90881ee91d4",
+      "summary": "This was the first exhibition people recommended to me when I was planning my trip to Korea. I went to the museum on the morning of my last day in Seoul, hoping to try my luck at getting a ticket. I had spent several days trying to book one online, but every single time slot was sold out. Surprisingly, getting in by simply queuing up at the museum was remarkably easy. The best thing that happened to me that day. To me, Do Ho Suh occupies a similar position",
+      "text": "This was the first exhibition people recommended to me when I was planning my trip to Korea.\n\nI went to the museum on the morning of my last day in Seoul, hoping to try my luck at getting a ticket. I had spent several days trying to book one online, but every single time slot was sold out. Surprisingly, getting in by simply queuing up at the museum was remarkably easy. The best thing that happened to me that day.\n\nTo me, Do Ho Suh occupies a similar position in the international representation of Korean contemporary art as Yayoi Kusama does for Japan and Cai Guo-Qiang for China. Every country seems to have one, perhaps because people need one.\n\nSo despite having heard his name a million times, I knew very little about his work beyond the iconic image of his fabric architecture.\n\nI had, in fact, encountered his work once before, at the Naoshima New Museum of Art. A corridor connecting different domestic spaces, each rendered in a different colour of fabric. The museum also houses a work by Cai Guo-Qiang, not to mention Kusama’s pumpkins scattered across the island.\n\nAnd as it happened, the very first artwork I encountered upon arriving in Korea was also his — a traditional Korean house suspended in the lobby of the airport railway station.\n\nThe immaculate perfection of the neatly pressed, colourful fabric seems to erase every historical trace of a building, leaving behind only its translucent form. There is something uncanny about this loss of context, something that eventually invites us to appreciate what is no longer there.\n\nIt is undeniably beautiful. Visually, at least.\n\nBut it is precisely this beauty that disappointed me.\n\nEverything seems so meticulously designed to produce visual pleasure, yet so little seems to be at stake.\n\nWhy do we need this kind of art today? What is being lost in our contemporary understanding of home?\n\nThe work seems to hold out the promise of addressing these questions. But in the end, I could not help wondering whether it had become just another spectacle designed to fill an expensive space.",
       "date": "2026-10-26",
       "engagement": "visited",
       "visitedOn": "2026-10-26",
@@ -1110,7 +1110,7 @@
       "key": "exhibitions:2026-10-27-57",
       "title": "Gwangju Biennale 2026: You Must Change Your Life",
       "path": "/exhibitions/2026-10-27-57/",
-      "contentHash": "3f2b6aed980ed30a2d1f28404c7fbcff3c535f44d454f6567505d772f149693f",
+      "contentHash": "d818e13607006d1415e22af0e429de112688994a6ab4da7d2ffed30407a596e1",
       "summary": "展览标题取自奥地利诗人莱纳·马利亚·里尔克（Rainer Maria Rilke）1908年的诗歌《古代阿波罗的躯干》（Archaic Torso of Apollo）的最后一句： Du musst dein Leben ändern. 第16届光州双年展将艺术视为一种能够改变感知、身体、物质与社会关系的持续性实践。展览并不试图规定改变的方向，而是将改变本身理解为一种方法。 策展团队尤其关注日常行为、重复、仪式与长期实践所积累的转化力量。艺术不只是对变化的再现，也是一种实际生产变化的技术，能够重新组织个体与集体感知世界、建立关系和参与生活的方式。",
       "text": "展览标题取自奥地利诗人莱纳·马利亚·里尔克（Rainer Maria Rilke）1908年的诗歌《古代阿波罗的躯干》（Archaic Torso of Apollo）的最后一句：\n\nDu musst dein Leben ändern.\n\n第16届光州双年展将艺术视为一种能够改变感知、身体、物质与社会关系的持续性实践。展览并不试图规定改变的方向，而是将改变本身理解为一种方法。\n\n策展团队尤其关注日常行为、重复、仪式与长期实践所积累的转化力量。艺术不只是对变化的再现，也是一种实际生产变化的技术，能够重新组织个体与集体感知世界、建立关系和参与生活的方式。",
       "date": "2026-10-27",
@@ -1308,7 +1308,7 @@
       "key": "exhibitions:2026-11-27-feel-the-sound-sound-reaches-the-body-before-it-reaches-the-ear",
       "title": "Feel the Sound Sound: reaches the body before it reaches the ear",
       "path": "/exhibitions/2026-11-27-feel-the-sound-sound-reaches-the-body-before-it-reaches-the-ear/",
-      "contentHash": "3570a4b76f64ba3a7ab8bf75720253b03ad9ebdf1aea6cbd76c28de7e4c8bd57",
+      "contentHash": "be7afe346d88ee5ba317833ea428b6f429cf0a8466bd570f3eb5ff871d1aba81",
       "summary": "",
       "text": "",
       "date": "2026-11-22",
@@ -1535,6 +1535,21 @@
     },
     {
       "type": "people",
+      "id": "aleksandra-kasuba",
+      "key": "people:aleksandra-kasuba",
+      "title": "Aleksandra Kasuba",
+      "path": "/people/aleksandra-kasuba/",
+      "contentHash": "a9f8000bc040834e2e5a699677e5e7324c382432a45d85ed2141f5f9d6369879",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "alexa-kumiko-hatanaka",
       "key": "people:alexa-kumiko-hatanaka",
       "title": "Alexa Kumiko Hatanaka",
@@ -1664,6 +1679,21 @@
       "contentHash": "050009ef67d909f3ba5deb8e2f8c9e37d1f790a5849acfe3a25a367b52747587",
       "summary": "",
       "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "andrea-lissoni",
+      "key": "people:andrea-lissoni",
+      "title": "Andrea Lissoni",
+      "path": "/people/andrea-lissoni/",
+      "contentHash": "c75c2da9977238225ca50f0bb161cf0b38a3fdd186d891bd07582c442e23e6c1",
+      "summary": "Artistic Director, Haus der Kunst, Munich, Germany",
+      "text": "Artistic Director, Haus der Kunst, Munich, Germany",
       "date": "",
       "conceptStage": null,
       "aliases": [],
@@ -1986,6 +2016,23 @@
       "conceptStage": null,
       "aliases": [
         "穆 柏安 / ブライアン・クアン・ウッド"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "cai-guo-qiang",
+      "key": "people:cai-guo-qiang",
+      "title": "Cai Guo-Qiang",
+      "path": "/people/cai-guo-qiang/",
+      "contentHash": "fa1867a4a71d57f7705c4bb09e9e6a2a96d8dc10414872c99316d4daa1fb7f5e",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "蔡国强"
       ],
       "conceptReading": "",
       "mergedInto": null
@@ -3970,6 +4017,21 @@
     },
     {
       "type": "people",
+      "id": "judy-chicago",
+      "key": "people:judy-chicago",
+      "title": "Judy Chicago",
+      "path": "/people/judy-chicago/",
+      "contentHash": "a718927c2c079409e4efa8b125a0adbaab9285d936b1890a438bbd3d3a242394",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "julian-abraham-togar",
       "key": "people:julian-abraham-togar",
       "title": "Julian Abraham Togar",
@@ -4038,6 +4100,21 @@
       "title": "Július Koller",
       "path": "/people/julius-koller/",
       "contentHash": "e75d5c40adc2158f7dbe02cb0585ae4d95ae317cb7ea8becf860fefd982ac626",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "jung-kangja",
+      "key": "people:jung-kangja",
+      "title": "Jung Kangja",
+      "path": "/people/jung-kangja/",
+      "contentHash": "6da2693136a3f1bd1add9141d2d0b94ad36a8fb1eb1afcae319713d565007474",
       "summary": "",
       "text": "",
       "date": "",
@@ -4834,6 +4911,21 @@
     },
     {
       "type": "people",
+      "id": "laura-grisi",
+      "key": "people:laura-grisi",
+      "title": "Laura Grisi",
+      "path": "/people/laura-grisi/",
+      "contentHash": "de1508d0d9601d518c154b80911be942167936b0f161814faf9d44c3a9b3cacd",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "lea-embeli",
       "key": "people:lea-embeli",
       "title": "Lea Embeli",
@@ -4846,6 +4938,21 @@
       "aliases": [
         "レア・エンベリ"
       ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "lea-lublin",
+      "key": "people:lea-lublin",
+      "title": "Lea Lublin",
+      "path": "/people/lea-lublin/",
+      "contentHash": "9a33dcf48bb85f34d436ccdfb185b817cac438a517a2728ba894c2b4e542d618",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -5320,6 +5427,21 @@
     },
     {
       "type": "people",
+      "id": "marian-zazeela",
+      "key": "people:marian-zazeela",
+      "title": "Marian Zazeela",
+      "path": "/people/marian-zazeela/",
+      "contentHash": "0d2ed80344feba96ec3ec20a5d5a9a849b1d5fce9089bf4d04e1c76a898fcc1a",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "marie-mcpartlin",
       "key": "people:marie-mcpartlin",
       "title": "Marie McPartlin",
@@ -5355,6 +5477,36 @@
       "title": "Marina Moskvina（Марина Москвина）",
       "path": "/people/marina-moskvina/",
       "contentHash": "83de2f0e1e90002dafe30b11cb3a268a1d435adfb47077bf8577ff723c6daff6",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "marina-pugliese",
+      "key": "people:marina-pugliese",
+      "title": "Marina Pugliese",
+      "path": "/people/marina-pugliese/",
+      "contentHash": "7803b585bb0a694623da6bfbb0d0b2a995bca738f654596e3b413e7a34bb5c76",
+      "summary": "Director Mudec (Museum of Cultures), Intercultural Projects and Public Art, City of Milan;Faculty, California College of the Arts",
+      "text": "Director Mudec (Museum of Cultures), Intercultural Projects and Public Art, City of Milan;Faculty, California College of the Arts",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "marta-minujin",
+      "key": "people:marta-minujin",
+      "title": "Marta Minujín",
+      "path": "/people/marta-minujin/",
+      "contentHash": "fdfcc610acf001790151e4b5efb83999eeea9110b4967bce6dfe17b0d5fbf445",
       "summary": "",
       "text": "",
       "date": "",
@@ -5963,6 +6115,21 @@
       "title": "Nam June Paik",
       "path": "/people/nam-june-paik/",
       "contentHash": "17b223615a71b0aee67f0571d2962c1f0d30932b45e7dfb2887d7b9d31f1add2",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "nanda-vigo",
+      "key": "people:nanda-vigo",
+      "title": "Nanda Vigo",
+      "path": "/people/nanda-vigo/",
+      "contentHash": "cff11ca18a58e8ebb79ab0983a07bc91765110f8857547b35c26d62994a9e522",
       "summary": "",
       "text": "",
       "date": "",
@@ -7878,6 +8045,21 @@
     },
     {
       "type": "people",
+      "id": "tania-mouraud",
+      "key": "people:tania-mouraud",
+      "title": "Tania Mouraud",
+      "path": "/people/tania-mouraud/",
+      "contentHash": "ee39c288e3ee6b5805dc3d2ce1c97b0eb282d7ab0bcc4ebd3c9515c03946ab7f",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "taorige-sarina",
       "key": "people:taorige-sarina",
       "title": "Taorige Sarina",
@@ -8252,6 +8434,21 @@
       "title": "Trevor Paglen",
       "path": "/people/trevor-paglen/",
       "contentHash": "afeb2d45f8f6a7498c27a4e8e814a9b93ff2e2951d43ed844ff11ecaae4b5033",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "tsuruko-yamazaki",
+      "key": "people:tsuruko-yamazaki",
+      "title": "Tsuruko Yamazaki",
+      "path": "/people/tsuruko-yamazaki/",
+      "contentHash": "bc71da13abb651cf220c53c68f75d7bbb61f8008ba1393b8fb5780a01e03d4b2",
       "summary": "",
       "text": "",
       "date": "",
@@ -9780,6 +9977,21 @@
     },
     {
       "type": "institutions",
+      "id": "haus-der-kunst-munchen",
+      "key": "institutions:haus-der-kunst-munchen",
+      "title": "Haus der Kunst München",
+      "path": "/institutions/haus-der-kunst-munchen/",
+      "contentHash": "4ecea5b83d36e3d50b0c91b375df939edf08b473391732e5971ee97a8c697d15",
+      "summary": "The Haus der Kunst (German: [ˈhaʊs deːɐ̯ ˈkʊnst], House of Art) is a museum for modern and contemporary art in Munich, Bavaria. It is located at Prinzregentenstraße 1 at the southern edge of the Englischer Garten, Munich's largest park. It was built between 1933 and 1937 at the behest of Adolf Hitler and to a monumental neo-classical design by Paul Troost as Haus der deutschen Kunst.",
+      "text": "The Haus der Kunst (German: [ˈhaʊs deːɐ̯ ˈkʊnst], House of Art) is a museum for modern and contemporary art in Munich, Bavaria. It is located at Prinzregentenstraße 1 at the southern edge of the Englischer Garten, Munich's largest park. It was built between 1933 and 1937 at the behest of Adolf Hitler and to a monumental neo-classical design by Paul Troost as Haus der deutschen Kunst.",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "institutions",
       "id": "hinodecho-waikiki-studio",
       "key": "institutions:hinodecho-waikiki-studio",
       "title": "日ノ出町ワイキキSTUDIO",
@@ -10175,6 +10387,21 @@
         "도쿄도 현대미술관",
         "東京都現代美術館 (MOT)"
       ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "institutions",
+      "id": "naoshima-new-museum-of-art",
+      "key": "institutions:naoshima-new-museum-of-art",
+      "title": "Naoshima New Museum of Art",
+      "path": "/institutions/naoshima-new-museum-of-art/",
+      "contentHash": "063e4551353c7e69c21d6cbd5a0fa3692e47c68b9b1c72e56a1faa65d77af9f8",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -10721,6 +10948,21 @@
     },
     {
       "type": "concepts",
+      "id": "architectural-decontextualisation",
+      "key": "concepts:architectural-decontextualisation",
+      "title": "建筑的去语境化 / Architectural Decontextualisation",
+      "path": "/concepts/architectural-decontextualisation/",
+      "contentHash": "aa6af02a307edf9d4c7f147203b53597d2412fe370e33befffaf3c6678a3b4f4",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": "unclassified",
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "concepts",
       "id": "archival-practices",
       "key": "concepts:archival-practices",
       "title": "Archival Practices",
@@ -10860,6 +11102,36 @@
     },
     {
       "type": "concepts",
+      "id": "environmental-art",
+      "key": "concepts:environmental-art",
+      "title": "环境艺术 / Environmental Art",
+      "path": "/concepts/environmental-art/",
+      "contentHash": "4a9df406e5fdd6cf1534dc3f6bbb702bcf8fa7d8f038331d01fb1085b9530e8e",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": "unclassified",
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "concepts",
+      "id": "feminist-art-history",
+      "key": "concepts:feminist-art-history",
+      "title": "女性主义艺术史 / Feminist Art History",
+      "path": "/concepts/feminist-art-history/",
+      "contentHash": "97b59da2124758443d8373973afce003457372959bc5ce27859617f120df18f0",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": "unclassified",
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "concepts",
       "id": "identity-and-representation",
       "key": "concepts:identity-and-representation",
       "title": "身份与再现",
@@ -10927,6 +11199,21 @@
       "contentHash": "4b6d2fc79386528f8362cbc233b44c94cf8cccf98e52a7d0dd3d22cb32b76c7b",
       "summary": "该概念关联的展览与事件。",
       "text": "该概念关联的展览与事件。",
+      "date": "",
+      "conceptStage": "unclassified",
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "concepts",
+      "id": "notions-of-home",
+      "key": "concepts:notions-of-home",
+      "title": "家的观念 / Notions of Home",
+      "path": "/concepts/notions-of-home/",
+      "contentHash": "01a132dbc10784618545ba789d80c1b6d3cb2f45a52755e0f42eaeff354cf8d3",
+      "summary": "",
+      "text": "",
       "date": "",
       "conceptStage": "unclassified",
       "aliases": [],
@@ -11049,6 +11336,21 @@
       "contentHash": "abff1b824590e2a336ece9186df60ad42b80973f2bbada1f0458641dca60b1dd",
       "summary": "该概念关联的展览与事件。",
       "text": "该概念关联的展览与事件。",
+      "date": "",
+      "conceptStage": "unclassified",
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "concepts",
+      "id": "spectacularisation",
+      "key": "concepts:spectacularisation",
+      "title": "景观化 / Spectacularisation",
+      "path": "/concepts/spectacularisation/",
+      "contentHash": "9da97494efc3658c7488419114e549b770103377453b73f045aed76d730fdacc",
+      "summary": "",
+      "text": "",
       "date": "",
       "conceptStage": "unclassified",
       "aliases": [],
@@ -15560,6 +15862,39 @@
     },
     {
       "source": "exhibitions:2026-10-25-53",
+      "target": "concepts:curatorial-practices",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-25-53"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "concepts:environmental-art",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-25-53"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "concepts:feminist-art-history",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-25-53"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
       "target": "concepts:institutional-studies",
       "kind": "recorded-link",
       "provenance": [
@@ -15571,7 +15906,163 @@
     },
     {
       "source": "exhibitions:2026-10-25-53",
+      "target": "institutions:haus-der-kunst-munchen",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-25-53"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
       "target": "institutions:leeum",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-25-53"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:aleksandra-kasuba",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-25-53"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:andrea-lissoni",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-25-53",
+          "field": "curators"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:judy-chicago",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-25-53"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:jung-kangja",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-25-53"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:laura-grisi",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-25-53"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:lea-lublin",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-25-53"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:lygia-clark",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-25-53"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:marian-zazeela",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-25-53"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:marina-pugliese",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-25-53",
+          "field": "curators"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:marta-minujin",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-25-53"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:nanda-vigo",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-25-53"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:tania-mouraud",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-25-53"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-25-53",
+      "target": "people:tsuruko-yamazaki",
       "kind": "recorded-link",
       "provenance": [
         {
@@ -15637,7 +16128,117 @@
     },
     {
       "source": "exhibitions:2026-10-26-56",
+      "target": "concepts:architectural-decontextualisation",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-26-56"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
+      "target": "concepts:concepts-bce9849f3ebf314c",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-26-56"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
+      "target": "concepts:identity-and-representation",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-26-56"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
+      "target": "concepts:institutional-studies",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-26-56"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
+      "target": "concepts:material-and-memory",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-26-56"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
       "target": "concepts:memory-and-place",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-26-56"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
+      "target": "concepts:notions-of-home",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-26-56"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
+      "target": "concepts:politics-of-representation",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-26-56"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
+      "target": "concepts:site-specificity",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-26-56"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
+      "target": "concepts:spectacularisation",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-26-56"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
+      "target": "concepts:transcultural-studies",
       "kind": "recorded-link",
       "provenance": [
         {
@@ -15659,7 +16260,40 @@
     },
     {
       "source": "exhibitions:2026-10-26-56",
+      "target": "institutions:naoshima-new-museum-of-art",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-26-56"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
+      "target": "people:cai-guo-qiang",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-26-56"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
       "target": "people:do-ho-suh",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-10-26-56"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-10-26-56",
+      "target": "people:yayoi-kusama",
       "kind": "recorded-link",
       "provenance": [
         {
@@ -19765,12 +20399,12 @@
     "people:zheng-yefu": 1,
     "exhibitions:2025-04-01-setouchi-triennale-2025": 98,
     "concepts:artist-residency": 4,
-    "concepts:concepts-bce9849f3ebf314c": 4,
-    "concepts:curatorial-practices": 18,
-    "concepts:institutional-studies": 22,
+    "concepts:concepts-bce9849f3ebf314c": 5,
+    "concepts:curatorial-practices": 19,
+    "concepts:institutional-studies": 23,
     "concepts:memory-and-place": 8,
     "concepts:performance": 11,
-    "concepts:site-specificity": 7,
+    "concepts:site-specificity": 8,
     "institutions:fukutake-foundation": 1,
     "institutions:setouchi-triennale-executive-committee": 1,
     "people:aki-yamamoto": 1,
@@ -19854,7 +20488,7 @@
     "people:wang-wen-chih": 1,
     "people:yang02": 2,
     "people:yasuaki-igarashi": 1,
-    "people:yayoi-kusama": 2,
+    "people:yayoi-kusama": 3,
     "people:yoh-yasuda": 1,
     "people:yoichiro-yoda": 1,
     "people:yu-hara": 1,
@@ -19900,7 +20534,7 @@
     "exhibitions:2026-01-24-05": 2,
     "institutions:curation-fair": 1,
     "exhibitions:2026-01-24-06": 2,
-    "concepts:identity-and-representation": 2,
+    "concepts:identity-and-representation": 3,
     "institutions:ota-fine-arts": 1,
     "exhibitions:2026-02-01-07": 3,
     "concepts:photography": 5,
@@ -19913,7 +20547,7 @@
     "institutions:tokyo-metropolitan-theatre": 2,
     "people:saeborg": 1,
     "exhibitions:2026-02-14-10": 2,
-    "concepts:transcultural-studies": 8,
+    "concepts:transcultural-studies": 9,
     "exhibitions:2026-03-04-11": 2,
     "exhibitions:2026-03-04-12": 4,
     "institutions:museum-of-contemporary-art-tokyo-mot": 3,
@@ -19923,7 +20557,7 @@
     "exhibitions:2026-03-14-14": 2,
     "institutions:art-fair-tokyo": 1,
     "exhibitions:2026-03-14-15": 3,
-    "concepts:politics-of-representation": 7,
+    "concepts:politics-of-representation": 8,
     "institutions:tokyo-opera-city": 1,
     "people:alfredo-jaar": 2,
     "exhibitions:2026-03-24-16": 3,
@@ -19966,7 +20600,7 @@
     "institutions:hinodecho-waikiki-studio": 1,
     "people:fuse-rintaro": 1,
     "exhibitions:2026-06-13-33": 5,
-    "concepts:material-and-memory": 3,
+    "concepts:material-and-memory": 4,
     "exhibitions:2026-06-27-34": 3,
     "concepts:postwar-art": 1,
     "institutions:setagaya-art-museum": 1,
@@ -20022,15 +20656,36 @@
     "people:ueda-kana": 1,
     "exhibitions:2026-10-24-52": 2,
     "people:young-boy-dance-group": 1,
-    "exhibitions:2026-10-25-53": 2,
+    "exhibitions:2026-10-25-53": 19,
+    "concepts:environmental-art": 1,
+    "concepts:feminist-art-history": 1,
+    "institutions:haus-der-kunst-munchen": 1,
     "institutions:leeum": 1,
+    "people:aleksandra-kasuba": 1,
+    "people:andrea-lissoni": 1,
+    "people:judy-chicago": 1,
+    "people:jung-kangja": 1,
+    "people:laura-grisi": 1,
+    "people:lea-lublin": 1,
+    "people:lygia-clark": 2,
+    "people:marian-zazeela": 1,
+    "people:marina-pugliese": 1,
+    "people:marta-minujin": 1,
+    "people:nanda-vigo": 1,
+    "people:tania-mouraud": 1,
+    "people:tsuruko-yamazaki": 1,
     "exhibitions:2026-10-25-54": 3,
     "institutions:sema": 1,
     "people:lynn-hershman-leeson": 1,
     "exhibitions:2026-10-25-55": 2,
     "institutions:culture-station-seoul-284": 1,
-    "exhibitions:2026-10-26-56": 3,
+    "exhibitions:2026-10-26-56": 16,
+    "concepts:architectural-decontextualisation": 1,
+    "concepts:notions-of-home": 1,
+    "concepts:spectacularisation": 1,
     "institutions:mmca": 1,
+    "institutions:naoshima-new-museum-of-art": 1,
+    "people:cai-guo-qiang": 1,
     "people:do-ho-suh": 1,
     "exhibitions:2026-10-27-57": 54,
     "concepts:sustainability": 2,
@@ -20058,7 +20713,6 @@
     "people:kiri-dalena-ben-brix": 1,
     "people:kwon-byungjun-and-park-chan-kyong": 1,
     "people:lu-yang": 1,
-    "people:lygia-clark": 1,
     "people:matthew-barney": 1,
     "people:may-mothers-house": 1,
     "people:melvin-moti": 1,

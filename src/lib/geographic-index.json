@@ -211,5 +211,21 @@
     "source": "https://open-meteo.com/en/docs/geocoding-api",
     "geonamesId": 1853909,
     "retrievedOn": "2026-12-03"
+  },
+  "Munich": {
+    "lon": 11.57549,
+    "lat": 48.13743,
+    "country": "Germany",
+    "source": "https://open-meteo.com/en/docs/geocoding-api",
+    "geonamesId": 2867714,
+    "retrievedOn": "2026-12-18"
+  },
+  "Honmura": {
+    "lon": 133.99718,
+    "lat": 34.46078,
+    "country": "Japan",
+    "source": "https://open-meteo.com/en/docs/geocoding-api",
+    "geonamesId": 1862251,
+    "retrievedOn": "2026-12-18"
   }
 }

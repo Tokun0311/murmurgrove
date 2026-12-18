@@ -21,6 +21,10 @@ linkedInstitutions: []
 linkedExhibitions: []
 linkedConcepts: []
 linkedWriting: []
+documentedArtists: []
+encounteredArtists: []
+participantSources: []
+website: "https://montakanawa.jp/programs/feelthesound2026/"
 ---
 
 
