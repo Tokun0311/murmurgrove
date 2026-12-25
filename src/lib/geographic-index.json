@@ -227,5 +227,21 @@
     "source": "https://open-meteo.com/en/docs/geocoding-api",
     "geonamesId": 1862251,
     "retrievedOn": "2026-12-18"
+  },
+  "Amsterdam": {
+    "lon": 4.88969,
+    "lat": 52.37403,
+    "country": "The Netherlands",
+    "source": "https://open-meteo.com/en/docs/geocoding-api",
+    "geonamesId": 2759794,
+    "retrievedOn": "2026-12-25"
+  },
+  "Ghent": {
+    "lon": 3.71667,
+    "lat": 51.05,
+    "country": "Belgium",
+    "source": "https://open-meteo.com/en/docs/geocoding-api",
+    "geonamesId": 2797656,
+    "retrievedOn": "2026-12-25"
   }
 }

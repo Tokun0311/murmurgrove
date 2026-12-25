@@ -1,8 +1,8 @@
 {
   "schema": "murmurgrove.read-only-research-optics.1",
   "mode": "DERIVED_CURRENT_SOURCE_READING",
-  "graphHash": "d7d085d61efc8736c53e89ff7452099a871593ff1a9af1d1f83fcf9d1798a23b",
-  "generatedAt": "2026-12-18T07:08:02.097Z",
+  "graphHash": "d03a697c4060f54e4bb4c280e3a3632abf0f038d68d11507d6c1819316a5eac6",
+  "generatedAt": "2026-12-25T06:33:37.463Z",
   "links": [
     {
       "source": "concepts:archival-practices",
@@ -1493,6 +1493,11 @@
       "source": "exhibitions:2026-03-27-22",
       "target": "concepts:performance",
       "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-03-27-22",
+      "target": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "kind": "archive-association"
     },
     {
       "source": "exhibitions:2026-03-27-22",
@@ -3895,6 +3900,131 @@
       "kind": "recorded-link"
     },
     {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "concepts:concepts-ec7c21229b78c3f0",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "concepts:printmaking",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "concepts:queer",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "concepts:transcultural-studies",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "institutions:waitingroom",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "people:eyes-of-universe",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "people:multiple-spirits",
+      "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "people:multiple-spirits",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "people:people-94af0c1b2fdcb0f4",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "people:people-a31614ba379a7260",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "people:people-b3045bc6011ea1e3",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "people:people-e69e0e4dbb859025",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "people:rajiogoogoo",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "concepts:curatorial-practices",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "concepts:performance",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "institutions:ntgent",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "people:angelica-liddell",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "people:back-to-back-theatre",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "people:faustin-linyekula",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "people:miet-warlop",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "people:milo-rau",
+      "kind": "archive-association"
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "people:milo-rau",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "people:tiago-rodrigues",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "people:tim-etchells",
+      "kind": "recorded-link"
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "people:trajal-harrell",
+      "kind": "recorded-link"
+    },
+    {
       "source": "institutions:anomaly",
       "target": "people:hiroyuki-oki",
       "kind": "archive-association"
@@ -3998,10 +4128,10 @@
   "activity": {
     "concepts:archival-practices": 2,
     "people:shubigi-rao": 2,
-    "concepts:concepts-ec7c21229b78c3f0": 4,
+    "concepts:concepts-ec7c21229b78c3f0": 5,
     "people:ho-tzu-nyen": 4,
     "people:linda-iha": 2,
-    "concepts:queer": 1,
+    "concepts:queer": 2,
     "people:hiroyuki-oki": 3,
     "concepts:sound-and-technology": 10,
     "institutions:tokyo-node": 3,
@@ -4126,10 +4256,10 @@
     "exhibitions:2025-04-01-setouchi-triennale-2025": 98,
     "concepts:artist-residency": 4,
     "concepts:concepts-bce9849f3ebf314c": 5,
-    "concepts:curatorial-practices": 19,
+    "concepts:curatorial-practices": 20,
     "concepts:institutional-studies": 23,
     "concepts:memory-and-place": 8,
-    "concepts:performance": 11,
+    "concepts:performance": 12,
     "concepts:site-specificity": 8,
     "institutions:fukutake-foundation": 1,
     "institutions:setouchi-triennale-executive-committee": 1,
@@ -4240,7 +4370,7 @@
     "people:maya-watanabe": 2,
     "people:miyata-asuka": 1,
     "people:miyu-hosoi": 2,
-    "people:multiple-spirits": 1,
+    "people:multiple-spirits": 3,
     "people:oki-junko": 1,
     "people:shoji-asami": 1,
     "people:shooshie-sulaiman": 1,
@@ -4273,7 +4403,7 @@
     "institutions:tokyo-metropolitan-theatre": 2,
     "people:saeborg": 1,
     "exhibitions:2026-02-14-10": 2,
-    "concepts:transcultural-studies": 9,
+    "concepts:transcultural-studies": 10,
     "exhibitions:2026-03-04-11": 2,
     "exhibitions:2026-03-04-12": 4,
     "institutions:museum-of-contemporary-art-tokyo-mot": 3,
@@ -4299,8 +4429,9 @@
     "institutions:jewish-museum-berlin": 1,
     "exhibitions:2026-03-27-21": 2,
     "institutions:hamburger-bahnhof": 1,
-    "exhibitions:2026-03-27-22": 2,
-    "people:miet-warlop": 1,
+    "exhibitions:2026-03-27-22": 3,
+    "exhibitions:2026-12-25-histoire-s-du-theatre": 13,
+    "people:miet-warlop": 2,
     "exhibitions:2026-04-19-23": 3,
     "concepts:ecology": 3,
     "institutions:gyre-gallery": 2,
@@ -4378,7 +4509,7 @@
     "exhibitions:2026-10-18-50": 2,
     "institutions:gero-art-discovery": 1,
     "exhibitions:2026-10-23-51": 2,
-    "concepts:printmaking": 1,
+    "concepts:printmaking": 2,
     "people:ueda-kana": 1,
     "exhibitions:2026-10-24-52": 2,
     "people:young-boy-dance-group": 1,
@@ -4687,6 +4818,22 @@
     "people:people-53fa5354f0db9ac7": 1,
     "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre": 7,
     "institutions:istanbul-foundation-for-culture-and-arts-iksv": 3,
+    "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0": 13,
+    "institutions:waitingroom": 2,
+    "people:eyes-of-universe": 1,
+    "people:people-94af0c1b2fdcb0f4": 1,
+    "people:people-a31614ba379a7260": 1,
+    "people:people-b3045bc6011ea1e3": 1,
+    "people:people-e69e0e4dbb859025": 1,
+    "people:rajiogoogoo": 1,
+    "institutions:ntgent": 1,
+    "people:angelica-liddell": 1,
+    "people:back-to-back-theatre": 1,
+    "people:faustin-linyekula": 1,
+    "people:milo-rau": 2,
+    "people:tiago-rodrigues": 1,
+    "people:tim-etchells": 1,
+    "people:trajal-harrell": 1,
     "institutions:anomaly": 1,
     "institutions:art-basel": 1,
     "institutions:take-ninagawa": 1,
@@ -4695,7 +4842,6 @@
     "institutions:institutions-ecc59e680a561350": 1,
     "institutions:rockbund-art-museum": 1,
     "institutions:shugoarts": 1,
-    "institutions:waitingroom": 1,
     "institutions:yamaguchi-center-for-arts-and-media-ycam": 1
   }
 }

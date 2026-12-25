@@ -1,10 +1,10 @@
 {
   "schema": "murmurgrove.current-research.1",
   "provenance": "DERIVED_FROM_PUBLISHED_ARCHIVE_NOT_A_LIVED_BODY",
-  "generatedAt": "2026-12-18T07:08:02.097Z",
-  "sourceDigest": "da1c08b610658daa5c4d08dcc145b5e375d73723318e6e3068a765bf9c6a3ded",
+  "generatedAt": "2026-12-25T06:33:37.463Z",
+  "sourceDigest": "d9c63f2141f14a5a764fda14536351b117e1fa6c37b0006de91f7c76462e04e6",
   "relationDigest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "graphHash": "d7d085d61efc8736c53e89ff7452099a871593ff1a9af1d1f83fcf9d1798a23b",
+  "graphHash": "d03a697c4060f54e4bb4c280e3a3632abf0f038d68d11507d6c1819316a5eac6",
   "records": [
     {
       "type": "exhibitions",
@@ -1393,6 +1393,42 @@
       "mergedInto": null
     },
     {
+      "type": "exhibitions",
+      "id": "2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "key": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "title": "逆立つ翼のパッチワーク / Patchwork of Ruffled Wings",
+      "path": "/exhibitions/2026-12-18-exhibitions-fbb7d9e8360dc7f0/",
+      "contentHash": "213af266a4da755d709ca63ec5ee308ed9b168664c527e162ce40d7d0765edcc",
+      "summary": "Multiple Spiritsがキュレーションした印刷版画や編み物形式を集中した展示。アジア中心の若手作家の集まり、政治、社会、歴史を語る姿勢に印象が深かった。",
+      "text": "Multiple Spiritsがキュレーションした印刷版画や編み物形式を集中した展示。アジア中心の若手作家の集まり、政治、社会、歴史を語る姿勢に印象が深かった。",
+      "date": "2026-12-18",
+      "engagement": "visited",
+      "visitedOn": "2026-12-18",
+      "researchOn": null,
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "exhibitions",
+      "id": "2026-12-25-histoire-s-du-theatre",
+      "key": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "title": "Histoire(s) du théâtre",
+      "path": "/exhibitions/2026-12-25-histoire-s-du-theatre/",
+      "contentHash": "0622d892f3fe3ad256aa1fef04781966cc42ec3f1e5524baae6d76c8f6966d2d",
+      "summary": "2018—至今，Milo Rau 发起的长期国际剧场策展项目。",
+      "text": "2018—至今，Milo Rau 发起的长期国际剧场策展项目。",
+      "date": "2026-12-25",
+      "engagement": "researched",
+      "visitedOn": null,
+      "researchOn": "2026-12-25",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
       "type": "people",
       "id": "5d-sammy-lee-mark-lowe-sarah-shin",
       "key": "people:5d-sammy-lee-mark-lowe-sarah-shin",
@@ -1732,6 +1768,21 @@
     },
     {
       "type": "people",
+      "id": "angelica-liddell",
+      "key": "people:angelica-liddell",
+      "title": "Angélica Liddell",
+      "path": "/people/angelica-liddell/",
+      "contentHash": "83291dd466a5d49db4e5d367a20b9115906e745b44e15901ffd751272d26ff59",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "araki-yu",
       "key": "people:araki-yu",
       "title": "Araki Yu",
@@ -1893,6 +1944,21 @@
       "aliases": [
         "柴田あゆみ"
       ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "back-to-back-theatre",
+      "key": "people:back-to-back-theatre",
+      "title": "Back to Back Theatre",
+      "path": "/people/back-to-back-theatre/",
+      "contentHash": "ee0e252bec6407001af8f4f3a9de4dbfe6a6a99294f41d93e1fd7124fff3e86e",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -2830,11 +2896,41 @@
     },
     {
       "type": "people",
+      "id": "eyes-of-universe",
+      "key": "people:eyes-of-universe",
+      "title": "eyes of universe",
+      "path": "/people/eyes-of-universe/",
+      "contentHash": "1714a5cf8fe16583186630cfc71104d78f7938419cde5b94475635ae0eac412d",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "fatima-kaleem-khan",
       "key": "people:fatima-kaleem-khan",
       "title": "Fatima Kaleem Khan",
       "path": "/people/fatima-kaleem-khan/",
       "contentHash": "7200057d032f462e7b2f6769edf1862f5417ad46e10e1b9ea73762da23ee5fdd",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "faustin-linyekula",
+      "key": "people:faustin-linyekula",
+      "title": "Faustin Linyekula",
+      "path": "/people/faustin-linyekula/",
+      "contentHash": "d5568e81957b5457e3ef25035a42dd43f7ca5cd0b812eb8fa6a3826d0e3d1c4f",
       "summary": "",
       "text": "",
       "date": "",
@@ -5839,6 +5935,21 @@
     },
     {
       "type": "people",
+      "id": "milo-rau",
+      "key": "people:milo-rau",
+      "title": "Milo Rau",
+      "path": "/people/milo-rau/",
+      "contentHash": "4ddc7a4a7d42817e98c911af0f00c053452acd49ce2319455b2471e67674286e",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "milos-trakilovic",
       "key": "people:milos-trakilovic",
       "title": "Miloš Trakilović",
@@ -6601,6 +6712,77 @@
     },
     {
       "type": "people",
+      "id": "people-94af0c1b2fdcb0f4",
+      "key": "people:people-94af0c1b2fdcb0f4",
+      "title": "ステファニー・ミサ",
+      "path": "/people/people-94af0c1b2fdcb0f4/",
+      "contentHash": "b0d2e581777451d92d48850d02f667283c3303a42547627b5e4bf85eafaeec01",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "Stephanie Misa",
+        "en: Stephanie Misa"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "people-a31614ba379a7260",
+      "key": "people:people-a31614ba379a7260",
+      "title": "〇九一四",
+      "path": "/people/people-a31614ba379a7260/",
+      "contentHash": "fe4dc71a3c4c08cb63bc738c64881a62ab89b1c6efdd78f4f4c60575dfa7e183",
+      "summary": "サ世木＋徐美玉によるアーティストユニット",
+      "text": "サ世木＋徐美玉によるアーティストユニット",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "0914",
+        "en: 0914"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "people-b3045bc6011ea1e3",
+      "key": "people:people-b3045bc6011ea1e3",
+      "title": "Marcos Kueh",
+      "path": "/people/people-b3045bc6011ea1e3/",
+      "contentHash": "fcb12591a44813905048775732d667995b56d81de9a040e1a50e62d57a648652",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "en: Marcos Kueh",
+        "ja: マーコス・クエ"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "people-e69e0e4dbb859025",
+      "key": "people:people-e69e0e4dbb859025",
+      "title": "イ・ジュヨン",
+      "path": "/people/people-e69e0e4dbb859025/",
+      "contentHash": "c9532985dcc4bb82f2ff342a507d3a72c99edd48d5d20ce148cb9e35f3f73c04",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [
+        "en: Jooyoung Lee"
+      ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "ph-studio",
       "key": "people:ph-studio",
       "title": "PH STUDIO",
@@ -6758,6 +6940,21 @@
       "title": "Rafik Greiss",
       "path": "/people/rafik-greiss/",
       "contentHash": "1916dea86ce51d01bc824b9c9b67f8cc5717cabdd34b6527ac5a00b8f2a2f42f",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "rajiogoogoo",
+      "key": "people:rajiogoogoo",
+      "title": "rajiogoogoo",
+      "path": "/people/rajiogoogoo/",
+      "contentHash": "e43638241679693acb2dee69d272d88c5573e59edb1df1fba033f20aa108cc63",
       "summary": "",
       "text": "",
       "date": "",
@@ -8271,6 +8468,21 @@
     },
     {
       "type": "people",
+      "id": "tiago-rodrigues",
+      "key": "people:tiago-rodrigues",
+      "title": "Tiago Rodrigues",
+      "path": "/people/tiago-rodrigues/",
+      "contentHash": "ef18c6e2985721741debd848a23c854779eccec1342c2067216216cacd9a21fa",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
       "id": "tianzhuo-chen",
       "key": "people:tianzhuo-chen",
       "title": "Tianzhuo Chen",
@@ -8283,6 +8495,21 @@
       "aliases": [
         "陈天灼"
       ],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "tim-etchells",
+      "key": "people:tim-etchells",
+      "title": "Tim Etchells",
+      "path": "/people/tim-etchells/",
+      "contentHash": "ddbb36b28f87d49f73872f7c99b3c52b5591028fcd3b44ae6d5720a81458bdbe",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
       "conceptReading": "",
       "mergedInto": null
     },
@@ -8389,6 +8616,21 @@
       "title": "Torus Vil.",
       "path": "/people/torus-vil/",
       "contentHash": "b071be2203ac5b36d97e6b03b90958fc0f2dd58d2f943ecef7892a3f51544353",
+      "summary": "",
+      "text": "",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "people",
+      "id": "trajal-harrell",
+      "key": "people:trajal-harrell",
+      "title": "Trajal Harrell",
+      "path": "/people/trajal-harrell/",
+      "contentHash": "4363f4161a12ce5e919314fbc76b17210aae436191785dc2915d13e5b24a215e",
       "summary": "",
       "text": "",
       "date": "",
@@ -10414,6 +10656,21 @@
       "contentHash": "9d14b6bbb7cb09f661ad8dedee08ba8b6934df48e30de6c418aae083c0ccdcb0",
       "summary": "国立新美术馆位于东京六本木，以多种专题展览与艺术活动为特色，不设常设馆藏展。",
       "text": "国立新美术馆位于东京六本木，以多种专题展览与艺术活动为特色，不设常设馆藏展。",
+      "date": "",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "institutions",
+      "id": "ntgent",
+      "key": "institutions:ntgent",
+      "title": "NTGent",
+      "path": "/institutions/ntgent/",
+      "contentHash": "66b00988b521fb4a46145136926131e527dda21e467c0e02b6fb1c2b0a397844",
+      "summary": "",
+      "text": "",
       "date": "",
       "conceptStage": null,
       "aliases": [],
@@ -14709,6 +14966,18 @@
         {
           "method": "frontmatter",
           "source": "exhibitions:2026-03-27-22"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-03-27-22",
+      "target": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+          "field": "linkedExhibitions"
         }
       ]
     },
@@ -20018,6 +20287,287 @@
       ]
     },
     {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "concepts:concepts-ec7c21229b78c3f0",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "concepts:printmaking",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "concepts:queer",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "concepts:transcultural-studies",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "institutions:waitingroom",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "people:eyes-of-universe",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "people:multiple-spirits",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+          "field": "curators"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "people:multiple-spirits",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "people:people-94af0c1b2fdcb0f4",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "people:people-a31614ba379a7260",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "people:people-b3045bc6011ea1e3",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "people:people-e69e0e4dbb859025",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0",
+      "target": "people:rajiogoogoo",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "concepts:curatorial-practices",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-25-histoire-s-du-theatre"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "concepts:performance",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-25-histoire-s-du-theatre"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "institutions:ntgent",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-25-histoire-s-du-theatre"
+        },
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-25-histoire-s-du-theatre"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "people:angelica-liddell",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-25-histoire-s-du-theatre"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "people:back-to-back-theatre",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-25-histoire-s-du-theatre"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "people:faustin-linyekula",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-25-histoire-s-du-theatre"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "people:miet-warlop",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-25-histoire-s-du-theatre"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "people:milo-rau",
+      "kind": "archive-association",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+          "field": "curators"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "people:milo-rau",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-25-histoire-s-du-theatre"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "people:tiago-rodrigues",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-25-histoire-s-du-theatre"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "people:tim-etchells",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-25-histoire-s-du-theatre"
+        }
+      ]
+    },
+    {
+      "source": "exhibitions:2026-12-25-histoire-s-du-theatre",
+      "target": "people:trajal-harrell",
+      "kind": "recorded-link",
+      "provenance": [
+        {
+          "method": "frontmatter",
+          "source": "exhibitions:2026-12-25-histoire-s-du-theatre"
+        }
+      ]
+    },
+    {
       "source": "institutions:anomaly",
       "target": "people:hiroyuki-oki",
       "kind": "archive-association",
@@ -20272,10 +20822,10 @@
   "activity": {
     "concepts:archival-practices": 2,
     "people:shubigi-rao": 2,
-    "concepts:concepts-ec7c21229b78c3f0": 4,
+    "concepts:concepts-ec7c21229b78c3f0": 5,
     "people:ho-tzu-nyen": 4,
     "people:linda-iha": 2,
-    "concepts:queer": 1,
+    "concepts:queer": 2,
     "people:hiroyuki-oki": 3,
     "concepts:sound-and-technology": 10,
     "institutions:tokyo-node": 3,
@@ -20400,10 +20950,10 @@
     "exhibitions:2025-04-01-setouchi-triennale-2025": 98,
     "concepts:artist-residency": 4,
     "concepts:concepts-bce9849f3ebf314c": 5,
-    "concepts:curatorial-practices": 19,
+    "concepts:curatorial-practices": 20,
     "concepts:institutional-studies": 23,
     "concepts:memory-and-place": 8,
-    "concepts:performance": 11,
+    "concepts:performance": 12,
     "concepts:site-specificity": 8,
     "institutions:fukutake-foundation": 1,
     "institutions:setouchi-triennale-executive-committee": 1,
@@ -20514,7 +21064,7 @@
     "people:maya-watanabe": 2,
     "people:miyata-asuka": 1,
     "people:miyu-hosoi": 2,
-    "people:multiple-spirits": 1,
+    "people:multiple-spirits": 3,
     "people:oki-junko": 1,
     "people:shoji-asami": 1,
     "people:shooshie-sulaiman": 1,
@@ -20547,7 +21097,7 @@
     "institutions:tokyo-metropolitan-theatre": 2,
     "people:saeborg": 1,
     "exhibitions:2026-02-14-10": 2,
-    "concepts:transcultural-studies": 9,
+    "concepts:transcultural-studies": 10,
     "exhibitions:2026-03-04-11": 2,
     "exhibitions:2026-03-04-12": 4,
     "institutions:museum-of-contemporary-art-tokyo-mot": 3,
@@ -20573,8 +21123,9 @@
     "institutions:jewish-museum-berlin": 1,
     "exhibitions:2026-03-27-21": 2,
     "institutions:hamburger-bahnhof": 1,
-    "exhibitions:2026-03-27-22": 2,
-    "people:miet-warlop": 1,
+    "exhibitions:2026-03-27-22": 3,
+    "exhibitions:2026-12-25-histoire-s-du-theatre": 13,
+    "people:miet-warlop": 2,
     "exhibitions:2026-04-19-23": 3,
     "concepts:ecology": 3,
     "institutions:gyre-gallery": 2,
@@ -20652,7 +21203,7 @@
     "exhibitions:2026-10-18-50": 2,
     "institutions:gero-art-discovery": 1,
     "exhibitions:2026-10-23-51": 2,
-    "concepts:printmaking": 1,
+    "concepts:printmaking": 2,
     "people:ueda-kana": 1,
     "exhibitions:2026-10-24-52": 2,
     "people:young-boy-dance-group": 1,
@@ -20961,6 +21512,22 @@
     "people:people-53fa5354f0db9ac7": 1,
     "exhibitions:2026-12-03-19th-istanbul-biennial-heart-of-the-storm-trembling-of-life-practice-of-fre": 7,
     "institutions:istanbul-foundation-for-culture-and-arts-iksv": 3,
+    "exhibitions:2026-12-18-exhibitions-fbb7d9e8360dc7f0": 13,
+    "institutions:waitingroom": 2,
+    "people:eyes-of-universe": 1,
+    "people:people-94af0c1b2fdcb0f4": 1,
+    "people:people-a31614ba379a7260": 1,
+    "people:people-b3045bc6011ea1e3": 1,
+    "people:people-e69e0e4dbb859025": 1,
+    "people:rajiogoogoo": 1,
+    "institutions:ntgent": 1,
+    "people:angelica-liddell": 1,
+    "people:back-to-back-theatre": 1,
+    "people:faustin-linyekula": 1,
+    "people:milo-rau": 2,
+    "people:tiago-rodrigues": 1,
+    "people:tim-etchells": 1,
+    "people:trajal-harrell": 1,
     "institutions:anomaly": 1,
     "institutions:art-basel": 1,
     "institutions:take-ninagawa": 1,
@@ -20969,7 +21536,6 @@
     "institutions:institutions-ecc59e680a561350": 1,
     "institutions:rockbund-art-museum": 1,
     "institutions:shugoarts": 1,
-    "institutions:waitingroom": 1,
     "institutions:yamaguchi-center-for-arts-and-media-ycam": 1
   },
   "claims": []
