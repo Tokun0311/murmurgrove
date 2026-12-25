@@ -1880,5 +1880,19 @@
     "edgeCount": 824,
     "priorHash": "c33946412c7a4ad43be3834b9f3385860eb014af442e282fa8c63ba4b618452b",
     "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
+  },
+  {
+    "file": "versions/2026-12-25T07-15-58-897Z-60bc968d2649.json",
+    "graphHash": "60bc968d2649fca9570cf3084413f8c87457beb5576c1a0be678fa6a93e54a0a",
+    "at": "2026-12-25T07:15:58.878Z",
+    "added": [],
+    "changed": [
+      "exhibitions:2026-12-25-histoire-s-du-theatre"
+    ],
+    "removed": [],
+    "recordCount": 719,
+    "edgeCount": 824,
+    "priorHash": "d03a697c4060f54e4bb4c280e3a3632abf0f038d68d11507d6c1819316a5eac6",
+    "kind": "SOURCE_INDEX_REVISION_NOT_LIVED_MORPHOLOGY"
   }
 ]

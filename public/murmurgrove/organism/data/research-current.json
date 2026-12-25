@@ -1,8 +1,8 @@
 {
   "schema": "murmurgrove.read-only-research-optics.1",
   "mode": "DERIVED_CURRENT_SOURCE_READING",
-  "graphHash": "d03a697c4060f54e4bb4c280e3a3632abf0f038d68d11507d6c1819316a5eac6",
-  "generatedAt": "2026-12-25T06:33:37.463Z",
+  "graphHash": "60bc968d2649fca9570cf3084413f8c87457beb5576c1a0be678fa6a93e54a0a",
+  "generatedAt": "2026-12-25T07:15:58.878Z",
   "links": [
     {
       "source": "concepts:archival-practices",
