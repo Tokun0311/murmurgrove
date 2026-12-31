@@ -13,6 +13,8 @@ const lastDate = calendarDates[0] || '2026-01-01';
   <section class="archive exhibition-index">
     <h1 class="sr-only">Exhibitions &amp; Events</h1>
 
+    <input id="ex-query" class="simple-search" type="search" placeholder="Find an exhibition" aria-label="Find an exhibition"/>
+    <details class="fold" id="ex-filter"><summary>Filter<span id="active-filter"></span></summary>
     <button class="mobile-calendar-toggle" id="mobile-calendar-toggle" type="button" aria-expanded="false" aria-controls="mobile-calendar-content">Browse by date <span aria-hidden="true">+</span></button>
     <div class="exhibition-date-explorer" id="mobile-calendar-content">
     <section class="exhibition-calendar" aria-label="Browse exhibitions by date">
@@ -63,6 +65,7 @@ const lastDate = calendarDates[0] || '2026-01-01';
 
     <div class="exhibition-index-divider" aria-hidden="true"></div>
     <div class="filters exhibition-filters">
+      <input class="simple-search" id="region-search" type="search" placeholder="Find a region" aria-label="Find a region"/>
       <div class="filter-languages" aria-label="Region filters">
         <button type="button" data-region="all" aria-pressed="true">All</button>
         {regions.map(r=><button type="button" data-region={r} aria-pressed="false">{r}</button>)}
@@ -70,7 +73,7 @@ const lastDate = calendarDates[0] || '2026-01-01';
       <label class="sort-label"><span class="sr-only">Engagement</span><select id="engagement-filter"><option value="all">All engagement</option><option value="visited">Visited</option><option value="researched">Researched</option><option value="planned">Planned</option></select></label>
       <label class="sort-label"><span class="sr-only">Sort by archive date</span><select id="date-sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></label>
     </div>
-    <p class="exhibition-result-count" id="exhibition-result-count" aria-live="polite"></p>
+    </details><p class="exhibition-result-count" id="exhibition-result-count" aria-live="polite"></p>
     <ol class="archive-list" id="archive-list">
       {items.map(item=><li class="archive-entry" data-region={item.data.region} data-engagement={engagementOf(item.data)} data-date={archiveDay(item.data)}><time datetime={archiveDay(item.data)}>{archiveDay(item.data).slice(5).replaceAll('-', '.')}</time><a href={`/exhibitions/${item.id}/`}>{item.data.title}{engagementOf(item.data)!=='visited'&&<small class="engagement-label"> · {engagementLabel(item.data)}</small>}</a><span class="entry-type">{item.data.region}</span></li>)}
     </ol>
@@ -85,7 +88,7 @@ const lastDate = calendarDates[0] || '2026-01-01';
   const previewCount=document.querySelector<HTMLElement>('#exhibition-preview-count');
   const previewEmpty=document.querySelector<HTMLElement>('#exhibition-preview-empty');
   const list=document.querySelector<HTMLOListElement>('#archive-list');
-  const regionBtns=[...document.querySelectorAll<HTMLButtonElement>('[data-region]')];
+  const regionBtns=[...document.querySelectorAll<HTMLButtonElement>('button[data-region]')];
   const sorter=document.querySelector<HTMLSelectElement>('#date-sort');
   const empty=document.querySelector<HTMLElement>('#empty-message');
   const results=document.querySelector<HTMLElement>('#exhibition-result-count');
@@ -227,9 +230,14 @@ const lastDate = calendarDates[0] || '2026-01-01';
     const d=new Date(Date.UTC(y,m-1+delta,1));
     return `${d.getUTCFullYear()}-${String(d.getUTCMonth()+1).padStart(2,'0')}`;
   };
+  const query=document.querySelector<HTMLInputElement>('#ex-query')!;
+  query.oninput=()=>updateList();
+  const findRegion=document.querySelector<HTMLInputElement>('#region-search')!;
+  findRegion.oninput=()=>regionBtns.forEach(b=>b.hidden=b.dataset.region!=='all'&&!b.textContent?.toLowerCase().includes(findRegion.value.toLowerCase()));
   function updateList(){
     const engagement=(document.getElementById('engagement-filter') as HTMLSelectElement)?.value||'all';
-    const visible=rows.filter(row=>(selectedRegion==='all'||row.dataset.region===selectedRegion)&&(engagement==='all'||row.dataset.engagement===engagement));
+    document.querySelector('#active-filter')!.textContent=[selectedRegion,engagement,sorter?.value].filter(x=>x&&x!=='all'&&x!=='newest').map(x=>' · '+x).join('');
+    const visible=rows.filter(row=>row.textContent?.toLowerCase().includes(query.value.trim().toLowerCase())&&(selectedRegion==='all'||row.dataset.region===selectedRegion)&&(engagement==='all'||row.dataset.engagement===engagement));
     document.querySelectorAll(".archive-year-divider").forEach(el=>el.remove());
     list?.classList.toggle("region-selected",selectedRegion!=="all");
     rows.forEach(row=>{row.hidden=!visible.includes(row)});

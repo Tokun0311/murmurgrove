@@ -806,3 +806,13 @@ html.murmur-preparing body .frame { opacity:0; }
 
 /* Reserve scrollbar space on short and long pages to prevent horizontal layout shift. */
 html { scrollbar-gutter: stable; }
+
+.fold{font-size:14px;margin:1rem 0;border-block:1px solid var(--rule)}
+.fold>summary{list-style:none;cursor:pointer;padding:13px 0;line-height:1.5}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary:after{content:'＋';float:right}
+.fold[open]>summary:after{content:'−'}
+.simple-search{background:transparent;color:inherit;border:none;border-bottom:1px solid var(--rule);width:100%;padding:12px 0;font:inherit;font-size:16px}
+.exhibition-filters{flex-wrap:wrap}
+.exhibition-filters [hidden]{display:none!important}
+.record-meta:not(:has(div)){display:none}

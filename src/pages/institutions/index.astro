@@ -70,6 +70,7 @@ const unmapped = items.filter(item => !item.data.city || !cityMeta[item.data.cit
   <section class="archive institutions-page">
     <h1 class="sr-only">Institutions &amp; Spaces</h1>
 
+    <div id="view-options" hidden><button type="button" aria-pressed="true">Map</button> / <button type="button" aria-pressed="false">Index</button></div>
     <section class="world-map-section" aria-label="Explore institution locations">
       <div class="map-heading"><span class="map-heading-meta">{countryEntries.length} countries · {items.length} entries</span></div>
       <div class="globe-index-layout">
@@ -978,4 +979,24 @@ const unmapped = items.filter(item => !item.data.city || !cityMeta[item.data.cit
 .institutions-page #institution-search{display:block;width:min(100%,420px);padding:9px 0;margin:18px 0 8px;font-size:15px;color:var(--ink)}
 .institutions-page .institution-search-count{font-size:12px;color:var(--quiet);margin:0 0 24px}
 .institutions-page .institution-city-list li[hidden],.institutions-page .institution-city-group[hidden],.institutions-page .institution-country-group[hidden]{display:none!important}
+</style>
+
+<script>
+ const choices=document.querySelector<HTMLElement>('#view-options')!;
+ const mapPanel=document.querySelector<HTMLElement>('.world-map-section')!;
+ function switchMap(show:boolean){
+   if(!show && mapPanel.querySelector('[data-jump-country]:not([data-jump-country="all"])[aria-pressed=true]')) mapPanel.querySelector<HTMLButtonElement>('[data-jump-country="all"]')?.click();
+   mapPanel.hidden=!show;
+   choices.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(show===(i===0))));
+   if(show) requestAnimationFrame(()=>window.dispatchEvent(new Event('resize')));
+   try{localStorage.setItem('mg.map',String(show))}catch{}
+ }
+ choices.hidden=false;
+ choices.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>switchMap(i===0));
+ try{if(localStorage.getItem('mg.map')==='false'&&!location.hash&&!location.search)switchMap(false)}catch{}
+</script>
+<style>
+.world-map-section[hidden]{display:none!important}#view-options{position:relative;z-index:8;width:fit-content;margin-bottom:1rem;font-size:14px}
+#view-options button{background:none;color:inherit;border:none;font:inherit;cursor:pointer;padding:8px}
+#view-options button[aria-pressed=true]{text-decoration:underline;text-underline-offset:5px}
 </style>

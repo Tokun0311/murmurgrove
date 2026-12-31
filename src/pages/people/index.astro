@@ -31,18 +31,17 @@ const traces=buildPeopleTraces(currentGraph,peopleEvidenceSource);
       <div class="people-modes" id="people-modes" hidden>
         <div class="people-mode-options" role="group" aria-label="People ordering">
           <button type="button" data-people-mode="az" aria-pressed="true">A–Z</button>
-          <button type="button" data-people-mode="drift" aria-pressed="false">Drift</button>
+          <button type="button" data-people-mode="drift" aria-pressed="false">Discover someone ↻</button>
         </div>
-        <button type="button" id="people-drift-again" hidden>Drift again <span aria-hidden="true">↻</span></button>
       </div>
-      <div id="people-evidence-filters" class="people-mode-options people-evidence-filters" role="group" aria-label="Research relationship" hidden>
+      <details class="fold"><summary>Filter by relationship</summary><div id="people-evidence-filters" class="people-mode-options people-evidence-filters" role="group" aria-label="Research relationship" hidden>
         <button type="button" data-evidence-filter="all" aria-pressed="true">All records</button>
         <button type="button" data-evidence-filter="documented" aria-pressed="false">Documented only</button>
         <button type="button" data-evidence-filter="encountered" aria-pressed="false">Encountered</button>
         <button type="button" data-evidence-filter="engaged" aria-pressed="false">Engaged</button>
       </div>
       <p id="people-evidence-note" class="people-result-count" hidden>Filters reflect recorded relationships, not a ranking. Encountered and Engaged can overlap.</p>
-      <nav id="people-alphabet" class="people-index-nav" aria-label="Browse people alphabetically">
+      </details><nav id="people-alphabet" class="people-index-nav" aria-label="Browse people alphabetically">
         <div class="filter-languages people-index-buttons" aria-label="Latin alphabet filters">
           <button type="button" data-people-filter="all" aria-pressed="true">All</button>
           {latin.map(letter=><button type="button" data-people-filter={letter} aria-pressed="false" disabled={!usedLatin.has(letter)}>{letter}</button>)}
@@ -137,7 +136,6 @@ const traces=buildPeopleTraces(currentGraph,peopleEvidenceSource);
   const modes=document.querySelector<HTMLElement>('#people-modes');
   const modeButtons=[...document.querySelectorAll<HTMLButtonElement>('[data-people-mode]')];
   const alphabet=document.querySelector<HTMLElement>('#people-alphabet');
-  const again=document.querySelector<HTMLButtonElement>('#people-drift-again');
   const readSession=(key:string)=>{try{return sessionStorage.getItem(key)||'';}catch{return '';}};
   const writeSession=(key:string,value:string)=>{try{sessionStorage.setItem(key,value);}catch{}};
   const modeKey='murmurgrove.people.mode.v2',firstKey='murmurgrove.people.first.v2';
@@ -155,12 +153,10 @@ const traces=buildPeopleTraces(currentGraph,peopleEvidenceSource);
     modeButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.peopleMode===mode)));
     buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.peopleFilter==='all')));
     if(alphabet)alphabet.hidden=mode==='drift';
-    if(again)again.hidden=mode!=='drift'||rows.length<2;
     writeSession(modeKey,mode);reorder();updatePeople();
   }
-  modeButtons.forEach(b=>b.addEventListener('click',()=>{if(b.dataset.peopleMode!==mode)setMode(b.dataset.peopleMode||'az');}));
-  again?.addEventListener('click',()=>{reorder();updatePeople();});
+  modeButtons.forEach(b=>b.addEventListener('click',()=>{setMode(b.dataset.peopleMode||'az');}));
   rows.forEach(row=>{const trace=row.querySelector<HTMLButtonElement>('.people-trace');trace?.addEventListener('click',()=>trace.setAttribute('aria-expanded',String(trace.getAttribute('aria-expanded')!=='true')));});
   if(modes)modes.hidden=false;
-  setMode(readSession(modeKey)==='az'?'az':'drift');
+  setMode(readSession(modeKey)==='drift'?'drift':'az');
 </script>

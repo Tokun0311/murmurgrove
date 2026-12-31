@@ -1064,6 +1064,7 @@ function renderHistoryMonth(month){
 function setHistoryTab(next){
  if(!['visits','versions','frames','acts','life'].includes(next))return;
  if((next==='visits'||next==='acts')&&sourceView)exitSourceReading();
+ if(['versions','frames','acts'].includes(next))expandHistory(true);
  historyTab=next;
  for(const [tab,button,view] of [['visits','historyVisitsTab','historyVisitView'],['versions','historyVersionsTab','historyVersionView'],['frames','historyFramesTab','historyFrameView'],['acts','historyActsTab','historyActsView'],['life','historyLifeTab','historyLifeView']]){
   $(button).setAttribute('aria-selected',String(tab===next));
@@ -1663,3 +1664,14 @@ async function init(){
  }catch(e){$('loading').style.display='none';$('loadingError').style.display='block';$('loadingError').textContent='Integrity check stopped rendering: '+e.message;console.error(e);}
 }
 init();
+
+function expandHistory(on){
+ const more=document.getElementById('moreHistory');
+ document.getElementById('historyPanel').classList.toggle('advanced',on);
+ more.setAttribute('aria-expanded',String(on));more.textContent=on?'Advanced −':'Advanced ＋';
+}
+document.getElementById('moreHistory')?.addEventListener('click',e=>{
+ const open=e.currentTarget.getAttribute('aria-expanded')!=='true';
+ if(!open)document.querySelector('.hp-tabs [aria-selected=true]:not(#historyLifeTab)')&&document.getElementById('historyVisitsTab').click();
+ expandHistory(open);
+});

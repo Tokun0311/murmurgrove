@@ -451,7 +451,11 @@ html body #debugPanel .interaction-guide p{margin:7px 0}
  html body #card .relation-disclosure summary{min-height:32px;}
  html body #card .relation-groups{max-height:min(18dvh,120px);}
 }
-</style><script>document.documentElement.classList.toggle("embedded",new URLSearchParams(location.search).has("embedded"));document.documentElement.classList.add("public-site");</script></head><body>
+</style><script>document.documentElement.classList.toggle("embedded",new URLSearchParams(location.search).has("embedded"));document.documentElement.classList.add("public-site");</script><style>
+#historyPanel #moreHistory{font:inherit;font-size:12px;color:inherit;cursor:pointer;background:none;border:none;align-self:flex-start;padding:5px 0}
+#historyPanel:not(.advanced) .hp-tabs button:not(#historyVisitsTab):not(#historyLifeTab){display:none!important}
+#historyPanel:not(.advanced) .hp-tabs{grid-template-columns:1fr 1fr!important}
+</style></head><body>
 <canvas id="stage" role="img" aria-label="A living network grown from documented archive records. Select a particle to focus, then follow the title in its card to read the source."></canvas>
 <div id="hint" aria-hidden="true"><span class="desktop-hint">Drag to orbit · Scroll to explore · Shift + drag to turn</span><span class="touch-hint">Drag with one finger · Spread both fingers to zoom · Hold one to orbit</span></div>
 <header><div class="inner"><a class="name" href="/">murmurgrove</a><button id="menu" class="menu" aria-label="Viewer information" aria-controls="debugPanel" aria-expanded="false" title="Viewer information"><span></span><span></span><span></span></button></div><div class="rule"></div></header>
@@ -462,7 +466,7 @@ html body #debugPanel .interaction-guide p{margin:7px 0}
 <div id="bottom"><button class="glass" id="history" aria-controls="historyPanel" aria-expanded="false">◴ History</button><div class="glass" id="zoomBox"><button id="minus" aria-label="Zoom out">−</button><span id="zoomLabel">65%</span><button id="plus" aria-label="Zoom in">+</button><span class="divider"></span><button id="about" type="button" aria-label="Viewer information" aria-controls="debugPanel" aria-expanded="false">ⓘ</button></div></div>
 <section id="historyPanel" class="glass" role="region" aria-label="History and source evidence">
 <div class="hp-top"><div><div class="hp-kicker">HISTORY / EVIDENCE</div><div class="hp-count" id="historyCount"></div></div><button id="historyClose" aria-label="Close history" title="Close">×</button></div>
-<div class="hp-tabs" role="tablist" aria-label="Ways of reading history"><button id="historyVisitsTab" role="tab" aria-controls="historyVisitView" aria-selected="true" type="button">Visit traces</button><button id="historyVersionsTab" role="tab" aria-controls="historyVersionView" aria-selected="false" type="button">Archive versions</button><button id="historyFramesTab" role="tab" aria-controls="historyFrameView" aria-selected="false" type="button">Optical frames</button><button id="historyActsTab" role="tab" aria-controls="historyActsView" aria-selected="false" type="button">Lived acts</button><button id="historyLifeTab" role="tab" aria-controls="historyLifeView" aria-selected="false" type="button">Life states</button></div>
+<button id="moreHistory" aria-expanded="false" type="button">Advanced ＋</button><div class="hp-tabs" role="tablist" aria-label="Ways of reading history"><button id="historyVisitsTab" role="tab" aria-controls="historyVisitView" aria-selected="true" type="button">Encounters</button><button id="historyVersionsTab" role="tab" aria-controls="historyVersionView" aria-selected="false" type="button">Archive versions</button><button id="historyFramesTab" role="tab" aria-controls="historyFrameView" aria-selected="false" type="button">Optical frames</button><button id="historyActsTab" role="tab" aria-controls="historyActsView" aria-selected="false" type="button">Lived acts</button><button id="historyLifeTab" role="tab" aria-controls="historyLifeView" aria-selected="false" type="button">Evolution</button></div>
 <div id="historyVisitView" role="tabpanel" aria-labelledby="historyVisitsTab">
 <div class="hp-year"><button id="historyPrevYear" aria-label="Previous year" title="Previous year">‹</button><h2 id="historyHeading">2026 · Observation traces</h2><button id="historyNextYear" aria-label="Next year" title="Next year">›</button></div>
 <div id="historyMonths" role="group" aria-label="Select exhibition month"></div><div id="historyEntries" aria-label="Exhibitions visited this month"></div><p class="hp-note">Dates come from the archive’s occurredOn field. Highlights show exhibitions from that month and their <strong>currently documented</strong> relationships, not a body reconstructed from the past.</p></div>
@@ -548,7 +552,7 @@ html body #debugPanel .interaction-guide p{margin:7px 0}
   document.addEventListener('murmurgrove:close-viewer-panel', () => setPanel(null));
 })();
 </script>
-<script type="module" src="./viewer.mjs?research=11-perf-20261130"></script>
+<script type="module" src="./viewer.mjs?research=12-reading"></script>
 <script>
 // Same-origin event bridge: the murmurgrove masthead keeps its single original
 // cursor trail, even while pointer events are delivered to this iframe.
