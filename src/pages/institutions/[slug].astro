@@ -1,4 +1,5 @@
 ---
+import ReaderTranslation from '../../components/ReaderTranslation.astro';
 // MURMURGROVE_INSTITUTION_VISITS_V1
 import geography from "../../lib/geographic-index.json";
 import {recordNames} from '../../lib/record-names.mjs';
@@ -31,7 +32,7 @@ const exhibitions=(await getCollection('exhibitions')).filter(e=>relatedIds.has(
     {(item.data.city||country) && <p><strong>Location</strong> · {[item.data.city,country].filter(Boolean).join(" · ")}</p>}
     {item.data.address ? <p><strong>Address</strong> · {item.data.address} {item.data.addressSource && <a href={item.data.addressSource} target="_blank" rel="noopener noreferrer">Source</a>}</p> :
       item.data.locationType === 'variable' && <p><strong>Location type</strong> · Multiple / non-fixed venues</p>}
-  </div><ArchiveProfile data={{...item.data,country:undefined,nativeName:undefined,alternativeNames:[]}} type="institutions"/><div class="prose"><Content/></div><ArchiveSources sources={item.data.sources}/>{exhibitions.length>0 && <section><h2>Related exhibitions &amp; events</h2><ol class="archive-list">{exhibitions.map(e=><li class="archive-entry"><time>{archiveDay(e.data)}</time><a href={`/exhibitions/${e.id}/`}>{e.data.title}</a></li>)}</ol></section>}<ResearchContinuity type="institutions" id={item.id}/></article>{/* MURMURGROVE_ASYNC_WORKSPACE_V2 */}
+  </div><ArchiveProfile data={{...item.data,country:undefined,nativeName:undefined,alternativeNames:[]}} type="institutions"/><ReaderTranslation body={item.body} title={item.data.title || item.data.name} sources={item.data.sources} abstract={item.data.abstract}/><div class="prose"><Content/></div><ArchiveSources sources={item.data.sources}/>{exhibitions.length>0 && <section><h2>Related exhibitions &amp; events</h2><ol class="archive-list">{exhibitions.map(e=><li class="archive-entry"><time>{archiveDay(e.data)}</time><a href={`/exhibitions/${e.id}/`}>{e.data.title}</a></li>)}</ol></section>}<ResearchContinuity type="institutions" id={item.id}/></article>{/* MURMURGROVE_ASYNC_WORKSPACE_V2 */}
 {item.data.addressSource==="https://www.geoapify.com/geocoding-api/" && <p style="font-size:10px;opacity:.65">Geocoding: <a href="https://www.geoapify.com/">Geoapify</a> · <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></p>}
 </Base>
 

@@ -108,6 +108,9 @@ const activeSection = Astro.url.pathname.split('/').filter(Boolean)[0] ?? '';
         </details>
       </header>
       <main><slot /></main>
+      <footer style="display:flex;gap:18px;flex-wrap:wrap;padding:20px 0 32px;border-top:1px solid var(--rule);font-size:13px">
+        <a href="/" style="margin-right:auto">murmurgrove</a><a href="/about/">About</a><a href="/about/#translation">Language &amp; Translation</a>
+      </footer>
     </div>
     <script>
       // Subtle luminous cursor path, drawn only while a fine pointer is moving.

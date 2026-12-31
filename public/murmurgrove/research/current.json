@@ -1,10 +1,10 @@
 {
   "schema": "murmurgrove.current-research.1",
   "provenance": "DERIVED_FROM_PUBLISHED_ARCHIVE_NOT_A_LIVED_BODY",
-  "generatedAt": "2026-12-25T07:15:58.878Z",
-  "sourceDigest": "0bdc13ea03e404a4289ed8ee554811d36a8717ae6a8dd96f463be9247cff05fc",
+  "generatedAt": "2026-12-29T01:21:50.105Z",
+  "sourceDigest": "ea56d1ef530df286ac4983bade66acae009b24b644498bc2bd6e13eaccf62c0b",
   "relationDigest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "graphHash": "60bc968d2649fca9570cf3084413f8c87457beb5576c1a0be678fa6a93e54a0a",
+  "graphHash": "edbdbc7acd86daced2715c7a2c8974daa6235b802e5de4a4dd8e969ae913a742",
   "records": [
     {
       "type": "exhibitions",
@@ -1423,6 +1423,24 @@
       "engagement": "researched",
       "visitedOn": null,
       "researchOn": "2026-12-25",
+      "conceptStage": null,
+      "aliases": [],
+      "conceptReading": "",
+      "mergedInto": null
+    },
+    {
+      "type": "exhibitions",
+      "id": "2026-12-29-queer-art-lessons",
+      "key": "exhibitions:2026-12-29-queer-art-lessons",
+      "title": "Queer Art Lessons クィアな生とアートの星座",
+      "path": "/exhibitions/2026-12-29-queer-art-lessons/",
+      "contentHash": "2c7ee4346e80c0d6840a3759366364c18376cde4c6c116255c32a2e49d6b52df",
+      "summary": "",
+      "text": "",
+      "date": "2026-12-29",
+      "engagement": "planned",
+      "visitedOn": null,
+      "researchOn": null,
       "conceptStage": null,
       "aliases": [],
       "conceptReading": "",

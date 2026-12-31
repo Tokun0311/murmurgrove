@@ -1,4 +1,5 @@
 ---
+import ReaderTranslation from '../../components/ReaderTranslation.astro';
 import ArchiveProfile from "../../components/ArchiveProfile.astro";
 import ResearchContinuity from "../../components/ResearchContinuity.astro";
 import ArchiveSources from "../../components/ArchiveSources.astro";
@@ -18,6 +19,6 @@ const {Content}=await render(post);
     <p class="eyebrow">{post.data.date.toISOString().slice(0,10)} / {post.data.type} / {post.data.language}</p>
     <p class="lead">{post.data.description}</p>
     {post.data.tags.length>0&&<div class="tags">{post.data.tags.map(t=><span class="tag">{t}</span>)}</div>}
-    <ArchiveProfile data={post.data} type="writing"/><div class="prose"><Content/></div><ArchiveSources sources={post.data.sources}/><ResearchContinuity type="writing" id={post.id}/>
+    <ArchiveProfile data={post.data} type="writing"/><ReaderTranslation body={post.body} title={post.data.title || post.data.name} sources={post.data.sources} abstract={post.data.abstract}/><div class="prose"><Content/></div><ArchiveSources sources={post.data.sources}/><ResearchContinuity type="writing" id={post.id}/>
   </article>
 </Base>
