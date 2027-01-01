@@ -116,7 +116,9 @@ const activeSection = Astro.url.pathname.split('/').filter(Boolean)[0] ?? '';
       // Subtle luminous cursor path, drawn only while a fine pointer is moving.
       const finePointer = window.matchMedia('(pointer:fine)');
       const reducedMotion = window.matchMedia('(prefers-reduced-motion:reduce)');
-      if (finePointer.matches && !reducedMotion.matches) {
+      // The immersive home uses a native luminous pointer and a separate, lightweight trail.
+      // Keep the original archive cursor on every other page.
+      if (!document.querySelector('.grove-home') && finePointer.matches && !reducedMotion.matches) {
         const canvas = document.createElement('canvas');
         canvas.id = 'cursor-light-trail';
         canvas.setAttribute('aria-hidden', 'true');

@@ -1,0 +1,37 @@
+[
+  {
+    "path": "src/layouts/Base.astro",
+    "original_sha256": "1533ce8f34e36cc67b6ccf5fcb95acae82cc4c738b92aa5cc7c2357b3a0d9187",
+    "patched_sha256": "20e9c6fad880279d7c0bd46d14f1743e45d9b3e463baf91af8bd5c99ee60ca48"
+  },
+  {
+    "path": "src/styles/global.css",
+    "original_sha256": "17955a2a80b687714756c1691795a6b6f2f0caf16c2e962f08e09681131ae332",
+    "patched_sha256": "cde7755f0ca161f301ea5bc558a2055cd96a4a614d35271ddac7e21ccc9f7711"
+  },
+  {
+    "path": "src/pages/index.astro",
+    "original_sha256": "43497f91c18696177e94888d317c24375a7e1121fea457a17b969ee1045b6f04",
+    "patched_sha256": "33a5ab7e2846f2bedcc6ea7876828fddbf92d59620de4031d9a1e462253688dc"
+  },
+  {
+    "path": "public/murmurgrove/organism/index.html",
+    "original_sha256": "acbd3f5d69ff230b32bc4a0de5cb6edfe3966f934479af07e5149920c24d9b87",
+    "patched_sha256": "ebd06ffedf4332c0d4403bd6437371c568efdeb9ed23585117dcc654cc9a8a69"
+  },
+  {
+    "path": "public/cursors/home-light-trail.mjs",
+    "original_sha256": null,
+    "patched_sha256": "63d3f2eee88c0190018744663b5ff24963e45edb6cea942e5cd3d058d637f0d7"
+  },
+  {
+    "path": "public/cursors/home-luminous-v1.png",
+    "original_sha256": null,
+    "patched_sha256": "e6aa720230146de074ae05961fafdd14fb5c104e25ea5b9273d900969d5c648c"
+  },
+  {
+    "path": "tests/home-cursor.test.mjs",
+    "original_sha256": null,
+    "patched_sha256": "5e8a50e3ada8e297d0cf65059c89155bd6c76ff44ea867dc61f3ea4a023f031a"
+  }
+]

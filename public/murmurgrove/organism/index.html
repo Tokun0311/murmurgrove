@@ -108,10 +108,10 @@ html.embedded #sourceReadingBadge,html.embedded #lifeModelBadge{top:122px}
 html.public-site .lived-form,html.public-site #frameCapture,html.public-site #frameCaptureStatus{display:none!important}
 #stage{cursor:grab;overscroll-behavior:none;user-select:none;-webkit-user-select:none}
 #stage:active{cursor:grabbing}
-/* The parent archive uses a luminous cursor, not the browser's grab hand.
-   The iframe is a separate pointer context, so explicitly mirror that rule. */
+/* The iframe uses the same browser-native green light as the parent home.
+   It stays responsive even if the organism's canvas is busy. */
 @media (pointer:fine) and (prefers-reduced-motion:no-preference){
-  html.embedded,html.embedded body,html.embedded body *{cursor:none!important}
+  html.embedded,html.embedded body,html.embedded body *{cursor:url('/cursors/home-luminous-v1.png') 16 16,auto!important}
 }
 
 #hint{z-index:3;bottom:calc(max(19px,env(safe-area-inset-bottom)) + 113px);min-width:0;max-width:min(90vw,500px);text-align:center;white-space:normal;line-height:1.7;letter-spacing:.055em;color:#749588;font-size:10px;text-shadow:0 1px 8px #fff;opacity:0}
@@ -554,12 +554,17 @@ html body #debugPanel .interaction-guide p{margin:7px 0}
 </script>
 <script type="module" src="./viewer.mjs?research=12-reading"></script>
 <script>
-// Same-origin event bridge: the murmurgrove masthead keeps its single original
-// cursor trail, even while pointer events are delivered to this iframe.
+// Send only decorative samples, at most ~30/s. The browser-native pointer
+// never depends on the message queue or the parent canvas.
 (() => {
   if (window.parent === window || !new URLSearchParams(location.search).has('embedded')) return;
+  const enabled = matchMedia('(pointer:fine) and (prefers-reduced-motion:no-preference)');
+  let lastSample = -Infinity;
   document.addEventListener('pointermove', (e) => {
-    if (e.pointerType !== 'mouse') return;
+    if (e.pointerType !== 'mouse' || !enabled.matches) return;
+    const now = performance.now();
+    if (now - lastSample < 33) return;
+    lastSample = now;
     window.parent.postMessage({type:'murmurgrove:pointer-position', x:e.clientX, y:e.clientY}, location.origin);
   }, {capture:true,passive:true});
 })();
