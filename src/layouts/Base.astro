@@ -116,9 +116,7 @@ const activeSection = Astro.url.pathname.split('/').filter(Boolean)[0] ?? '';
       // Subtle luminous cursor path, drawn only while a fine pointer is moving.
       const finePointer = window.matchMedia('(pointer:fine)');
       const reducedMotion = window.matchMedia('(prefers-reduced-motion:reduce)');
-      // The immersive home uses a native luminous pointer and a separate, lightweight trail.
-      // Keep the original archive cursor on every other page.
-      if (!document.querySelector('.grove-home') && finePointer.matches && !reducedMotion.matches) {
+      if (finePointer.matches && !reducedMotion.matches) {
         const canvas = document.createElement('canvas');
         canvas.id = 'cursor-light-trail';
         canvas.setAttribute('aria-hidden', 'true');
@@ -129,17 +127,44 @@ const activeSection = Astro.url.pathname.split('/').filter(Boolean)[0] ?? '';
           let lastPosition: {x:number,y:number,t:number} | null = null;
           let points: {x:number,y:number,t:number}[] = [];
           const lifetime = 580;
+          // The original recipe is unchanged. Only repaint/clearing and idle scheduling differ.
+          let dirty: {x:number,y:number,w:number,h:number} | null = null;
+          let idleTimer = 0;
+          const organism = document.getElementById('murmurgrove-view') as HTMLIFrameElement | null;
+          let organismRect: DOMRect | null = null;
+          const refreshOrganismRect = () => { organismRect = organism?.getBoundingClientRect() ?? null; };
+          function clearDirty() {
+            if (dirty) ctx!.clearRect(dirty.x, dirty.y, dirty.w, dirty.h);
+            dirty = null;
+          }
+          function cancelIdle() {
+            if (idleTimer) window.clearTimeout(idleTimer);
+            idleTimer = 0;
+          }
+          function queueDraw() {
+            cancelIdle();
+            if (!frame) frame = requestAnimationFrame(draw);
+          }
           function resize() {
             dpr = Math.min(window.devicePixelRatio || 1, 2);
             width = window.innerWidth; height = window.innerHeight;
             canvas.width = Math.round(width * dpr);
             canvas.height = Math.round(height * dpr);
             ctx!.setTransform(dpr,0,0,dpr,0,0);
+            dirty = null;
+            refreshOrganismRect();
+            if (lastPosition || points.length) queueDraw();
           }
           function draw(now: number) {
             frame = 0;
-            ctx!.clearRect(0, 0, width, height);
+            clearDirty();
             points = points.filter(p => now - p.t < lifetime);
+            // Conservatively include the full original shadow extent around each path.
+            let minX=Infinity, minY=Infinity, maxX=-Infinity, maxY=-Infinity;
+            function include(x:number,y:number,r:number) {
+              minX=Math.min(minX,x-r); minY=Math.min(minY,y-r);
+              maxX=Math.max(maxX,x+r); maxY=Math.max(maxY,y+r);
+            }
             if (points.length > 1) {
               ctx!.lineCap = 'round'; ctx!.lineJoin = 'round';
               for (let i = 1; i < points.length; i++) {
@@ -147,6 +172,7 @@ const activeSection = Astro.url.pathname.split('/').filter(Boolean)[0] ?? '';
                 const alpha = Math.max(0, 1 - (now - newer.t) / lifetime);
                 const distance = Math.hypot(newer.x-older.x,newer.y-older.y);
                 if (distance > 110) continue;
+                include(older.x,older.y,64); include(newer.x,newer.y,64);
                 ctx!.beginPath();ctx!.moveTo(older.x,older.y);ctx!.lineTo(newer.x,newer.y);
                 ctx!.strokeStyle = `rgba(107,234,117,${(alpha * .18).toFixed(3)})`;
                 ctx!.lineWidth = 9 * alpha + 2; ctx!.shadowColor = '#70ee88'; ctx!.shadowBlur = 12;
@@ -161,30 +187,66 @@ const activeSection = Astro.url.pathname.split('/').filter(Boolean)[0] ?? '';
               const age = Math.max(0, now-lastPosition.t);
               const strength = age < 1600 ? 1 : Math.max(0,(2400-age)/800);
               const x=lastPosition.x, y=lastPosition.y;
+              include(x,y,14);
               const bloom=ctx!.createRadialGradient(x,y,0,x,y,13);
               bloom.addColorStop(0,`rgba(47,189,87,${(.65*strength).toFixed(3)})`);
               bloom.addColorStop(.27,`rgba(93,239,125,${(.38*strength).toFixed(3)})`);
               bloom.addColorStop(1,'rgba(93,239,125,0)');
               ctx!.fillStyle=bloom;ctx!.beginPath();ctx!.arc(x,y,13,0,Math.PI*2);ctx!.fill();
             }
-            if (points.length || (lastPosition && now-lastPosition.t < 2400)) frame = requestAnimationFrame(draw);
+            if (minX !== Infinity) {
+              const x=Math.max(0,Math.floor(minX)), y=Math.max(0,Math.floor(minY));
+              const right=Math.min(width,Math.ceil(maxX)), bottom=Math.min(height,Math.ceil(maxY));
+              if (right>x && bottom>y) dirty={x,y,w:right-x,h:bottom-y};
+            }
+            const age=lastPosition ? now-lastPosition.t : Infinity;
+            if (points.length || (age >= 1600 && age < 2400)) frame = requestAnimationFrame(draw);
+            else if (age < 1600) {
+              // The stationary head is visually constant until 1600 ms. Leave its pixels
+              // alone until its original 800 ms fade begins.
+              idleTimer=window.setTimeout(()=>{idleTimer=0;queueDraw();},Math.max(0,1600-age));
+            }
           }
-          const onMove = (event: PointerEvent) => {
+          const sample = (x:number, y:number) => {
+            if (!Number.isFinite(x) || !Number.isFinite(y) || !finePointer.matches || reducedMotion.matches) return;
             const now = performance.now();
-            lastPosition = {x:event.clientX,y:event.clientY,t:now};
+            lastPosition = {x,y,t:now};
             // Sample the trail without dropping the cursor head's final position.
             if (now - lastMove >= 12) {
               lastMove = now;
               points.push(lastPosition);
               if (points.length > 48) points.shift();
             }
-            if (!frame) frame = requestAnimationFrame(draw);
+            queueDraw();
           };
+          const onMove = (event: PointerEvent) => sample(event.clientX,event.clientY);
+          function reset() {
+            cancelIdle();
+            if(frame) cancelAnimationFrame(frame);
+            frame=0; points=[]; lastPosition=null; lastMove=0;
+            clearDirty();
+          }
+          // Same-origin viewer can pass the real mouse position directly. No queued
+          // message or synthetic PointerEvent is needed on the usual Home path.
+          if (organism) {
+            const host=window as Window & {murmurgroveCursorSample?:(source:Window,x:number,y:number)=>void};
+            host.murmurgroveCursorSample=(source,x,y)=>{
+              if (source!==organism.contentWindow || !Number.isFinite(x) || !Number.isFinite(y)) return;
+              const box=organismRect;
+              if (!box || x<0 || y<0 || x>box.width || y>box.height) return;
+              sample(box.left+x,box.top+y);
+            };
+            organism.addEventListener('load',refreshOrganismRect);
+            if (typeof ResizeObserver!=='undefined') new ResizeObserver(refreshOrganismRect).observe(organism);
+          }
           resize();
           window.addEventListener('resize', resize, {passive:true});
           window.addEventListener('pointermove', onMove, {passive:true});
-          window.addEventListener('blur', () => {points=[];lastPosition=null;ctx.clearRect(0,0,width,height);});
-          document.addEventListener('pointerleave', () => {points=[];lastPosition=null;ctx.clearRect(0,0,width,height);});
+          window.addEventListener('blur', reset);
+          document.addEventListener('pointerleave', reset);
+          document.addEventListener('visibilitychange',()=>{if(document.hidden) reset();});
+          finePointer.addEventListener('change',reset);
+          reducedMotion.addEventListener('change',reset);
         }
       }
     </script>

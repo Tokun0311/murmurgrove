@@ -1,48 +1,58 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {stripTypeScriptTypes} from 'node:module';
 import vm from 'node:vm';
+const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const script=read('src/layouts/Base.astro').match(/<script>\s*(\/\/ Subtle luminous cursor path[\s\S]*?)<\/script>/)[1];
 
-test('home trail samples at a bounded rate, fades and stops; native head is independent', () => {
-  let now=0, id=0, strokes=0, clears=0;
-  const listeners=new Map(), callbacks=new Map();
-  const media={matches:true,addEventListener:(type,fn)=>listeners.set('media:'+type,fn)};
-  const ctx={clearRect(){clears++},beginPath(){},moveTo(){},lineTo(){},stroke(){strokes++}};
+function setup() {
+  let now=0, id=0;
+  const frames = new Map(), timers=new Map(), handlers=new Map(), paints=[], clears=[];
+  const media={matches:true,addEventListener(){}}, motion={matches:false,addEventListener(){}};
+  const iframe={contentWindow:{},getBoundingClientRect:()=>({left:0,top:0,width:1280,height:800}),addEventListener(){}};
+  const ctx={clearRect:(...args)=>clears.push(args),setTransform(){},beginPath(){},moveTo(){},lineTo(){},
+    stroke(){paints.push(['stroke',this.strokeStyle,this.lineWidth,this.shadowColor,this.shadowBlur])},
+    arc(x,y,r){paints.push(['arc',x,y,r])},fill(){},
+    createRadialGradient(x,y,_,x2,y2,r){paints.push(['gradient',x,y,x2,y2,r]);return {addColorStop:(...a)=>paints.push(['stop',...a])}}};
   const canvas={setAttribute(){},getContext(){return ctx}};
-  const document={hidden:false,body:{append(){}},createElement(){return canvas},
-    addEventListener:(type,fn)=>listeners.set('document:'+type,fn)};
-  vm.runInNewContext(readFileSync(new URL('../public/cursors/home-light-trail.mjs',import.meta.url),'utf8'),{
-    document, matchMedia:()=>media, innerWidth:1280, innerHeight:800,performance:{now:()=>now},
-    addEventListener:(type,fn)=>listeners.set(type,fn),
-    requestAnimationFrame:fn=>{callbacks.set(++id,fn);return id},
-    cancelAnimationFrame:key=>callbacks.delete(key)
-  });
-  assert.deepEqual([canvas.width,canvas.height],[1280,800]);
-  const move=(x,y)=>listeners.get('pointermove')({pointerType:'mouse',clientX:x,clientY:y});
-  const step=at=>{now=at;const batch=[...callbacks];callbacks.clear();for(const [,fn] of batch)fn(now)};
-  move(10,10); assert.equal(callbacks.size,0);
-  now=5; move(11,11); assert.equal(callbacks.size,0);
-  now=34; move(30,30); assert.equal(callbacks.size,1);
-  step(50); assert.equal(strokes,2); assert.equal(callbacks.size,1);
-  for(let t=67;t<=500;t+=17)step(t);
-  assert.ok(clears>0); assert.equal(callbacks.size,0);
-  media.matches=false; listeners.get('media:change')();
-  now=600;move(40,40);now=640;move(50,50);assert.equal(callbacks.size,0);
-  media.matches=true;listeners.get('media:change')();
-  now=700;listeners.get('murmurgrove:home-trail-sample')({detail:{x:50,y:50}});
-  now=735;listeners.get('murmurgrove:home-trail-sample')({detail:{x:70,y:70}});
-  assert.equal(callbacks.size,1);listeners.get('blur')();assert.equal(callbacks.size,0);
+  const doc={hidden:false,createElement:()=>canvas,body:{appendChild(){}},getElementById:()=>iframe,
+    addEventListener:(k,v)=>handlers.set('doc:'+k,v)};
+  const win={innerWidth:1280,innerHeight:800,devicePixelRatio:2,matchMedia:q=>q.includes('reduced')?motion:media,
+    addEventListener:(k,v)=>handlers.set(k,v),setTimeout:(fn,delay)=>{timers.set(++id,{fn,delay});return id},
+    clearTimeout:key=>timers.delete(key)};
+  vm.runInNewContext(stripTypeScriptTypes(script),{window:win,document:doc,performance:{now:()=>now},
+    requestAnimationFrame:fn=>{frames.set(++id,fn);return id},cancelAnimationFrame:key=>frames.delete(key)});
+  const step=t=>{now=t; const batch=[...frames];frames.clear();for(const [,fn] of batch)fn(t)};
+  const move=(t,x,y)=>{now=t;handlers.get('pointermove')({clientX:x,clientY:y})};
+  const bridge=(t,x,y)=>{now=t;win.murmurgroveCursorSample(iframe.contentWindow,x,y)};
+  return {step,move,bridge,frames,timers,handlers,paints,clears,canvas};
+}
+test('same green light recipe and full resolution, including iframe samples',()=>{
+  const s=setup();
+  assert.deepEqual([s.canvas.width,s.canvas.height],[2560,1600]);
+  s.move(20,100,100);s.bridge(40,120,120);s.step(50);
+  const alpha=1-10/580;
+  assert.deepEqual(s.paints[0],['stroke','rgba(107,234,117,'+(alpha*.18).toFixed(3)+')',9*alpha+2,'#70ee88',12]);
+  assert.deepEqual(s.paints[1],['stroke','rgba(79,221,106,'+(alpha*.58).toFixed(3)+')',Math.max(.5,1.35*alpha),'#70ee88',5]);
+  assert.deepEqual(s.paints[2],['gradient',120,120,120,120,13]);
+  assert.deepEqual(s.paints.slice(3,6),[['stop',0,'rgba(47,189,87,0.650)'],['stop',.27,'rgba(93,239,125,0.380)'],['stop',1,'rgba(93,239,125,0)']]);
+  s.step(70);
+  assert.ok(s.clears[0][2] < 1280 && s.clears[0][3]<800);
+  s.step(650);
+  assert.equal(s.frames.size,0);assert.equal(s.timers.size,1);
+  const pending=[...s.timers.values()][0];assert.equal(pending.delay,990);
+  pending.fn();s.step(1840);assert.ok(s.frames.size>0);
+  s.step(2500);assert.equal(s.frames.size,0);
+  s.handlers.get('blur')();assert.equal(s.frames.size,0);
 });
-
-test('home and embedded viewer use the same native cursor, archive legacy remains', () => {
-  const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
-  const css=read('src/styles/global.css'), html=read('public/murmurgrove/organism/index.html'),
-      home=read('src/pages/index.astro'), layout=read('src/layouts/Base.astro');
-  assert.match(css,/html:has\(\.grove-home\)[\s\S]*home-luminous-v1\.png/);
-  assert.match(html,/html\.embedded[\s\S]*home-luminous-v1\.png/);
-  assert.match(layout,/!document\.querySelector\('\.grove-home'\)/);
-  assert.match(home,/CustomEvent\('murmurgrove:home-trail-sample'/);
-  assert.doesNotMatch(home,/new PointerEvent/);
-  assert.match(html,/now - lastSample < 33/);
-  assert.match(home,/murmurgrove:first-painted-frame/);
+test('shared original cursor and unmodified visual parameters apply on home and inner pages',()=>{
+  const css=read('src/styles/global.css'),html=read('public/murmurgrove/organism/index.html'),homepage=read('src/pages/index.astro');
+  assert.match(css,/html, body, body \* \{ cursor:none !important; \}/);
+  assert.match(html,/html\.embedded,html\.embedded body,html\.embedded body \*\{cursor:none!important\}/);
+  assert.doesNotMatch(css+html+homepage,/home-luminous-v1|home-light-trail\.mjs/);
+  assert.match(script,/lifetime = 580/);assert.match(script,/now - lastMove >= 12/);assert.match(script,/points.length > 48/);
+  assert.match(html,/host\.murmurgroveCursorSample\(window,e\.clientX,e\.clientY\)/);
+  assert.doesNotMatch(homepage,/new PointerEvent/);
+  assert.match(homepage,/murmurgrove:first-painted-frame/);
 });

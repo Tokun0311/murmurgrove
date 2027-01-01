@@ -69,10 +69,6 @@ button, select, input, textarea { font:inherit }
    The live website uses only the green light trail on desktop pointers. */
 @media (pointer:fine) and (prefers-reduced-motion:no-preference) {
   html, body, body * { cursor:none !important; }
-  /* On Home, the browser positions the luminous head independently of both canvases. */
-  html:has(.grove-home), html:has(.grove-home) body, html:has(.grove-home) body * {
-    cursor:url('/cursors/home-luminous-v1.png') 16 16, auto !important;
-  }
 }
 
 /* Research archive additions */

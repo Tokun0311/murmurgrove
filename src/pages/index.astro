@@ -20,8 +20,9 @@ import Base from '../layouts/Base.astro';
   // Parent stays on its original paper background until the organism reports
   // that its real, source-verified Canvas2D frame has been drawn.
   // This avoids exposing the browser's transient iframe/compositor surface.
-  // Browser-native glow follows the pointer in both documents. Only decorative
-  // trail samples cross the iframe boundary; no synthetic pointer events.
+  // The original shared luminous cursor belongs to Base.astro.
+  // The viewer now uses a direct same-origin call; retain the message fallback
+  // for a viewer cached from an earlier release.
   const organismFrame = document.getElementById('murmurgrove-view');
   const organismHome = document.querySelector('.grove-home');
   // Controls are native buttons inside the viewer. Their painted glyphs and
@@ -41,14 +42,10 @@ import Base from '../layouts/Base.astro';
         !window.matchMedia('(pointer:fine)').matches) return;
     const {x,y} = event.data;
     if (!Number.isFinite(x) || !Number.isFinite(y)) return;
-    const box = organismFrame.getBoundingClientRect();
-    if (x < 0 || y < 0 || x > box.width || y > box.height) return;
-    window.dispatchEvent(new CustomEvent('murmurgrove:home-trail-sample', {
-      detail: { x: box.left + x, y: box.top + y }
-    }));
+    if (typeof window.murmurgroveCursorSample === 'function')
+      window.murmurgroveCursorSample(event.source,x,y);
   });
 </script>
-<script is:inline type="module" src="/cursors/home-light-trail.mjs"></script>
 <style>
   /* Only the immersive HOME is full-viewport; Base.astro remains identical
      to all murmurgrove pages, including its logo, rule and both nav systems. */
